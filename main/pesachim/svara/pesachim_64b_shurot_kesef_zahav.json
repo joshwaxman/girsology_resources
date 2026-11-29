@@ -1,0 +1,308 @@
+{
+ "sugya": "pesachim_64b_shurot_kesef_zahav",
+ "tractate": "Pesachim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Pesachim.64a.12",
+  "end": "Pesachim.64b.12"
+ },
+ "voices": [
+  {
+   "id": "matnitin_64a",
+   "kind": "mishnah",
+   "note": "the mishna 64a.11-64b.2, whose clause is cited at 64b.12"
+  },
+  {
+   "id": "stam_64b",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_shurot_bazichin",
+   "gloss_en": "the priests stood in rows holding bowls of silver and of gold; a row all silver, a row all gold -- they were not mixed",
+   "content": null,
+   "locus": "Pesachim.64a.12",
+   "daf": "64a",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_taam_chiluf",
+   "gloss_en": "(proposed) the rows were not mixed lest [a priest] take a gold one and bring in a silver one",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "shurot_lo_meuravot",
+     "chashash_chiluf_bazichin"
+    ]
+   },
+   "locus": "Pesachim.64b.12",
+   "daf": "64b",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_bar_maatan_bar_meah",
+   "gloss_en": "then likewise [in an all-gold row]: lest they take one worth two hundred and bring in one worth a hundred -- the arrangement would not remove the worry",
+   "content": null,
+   "locus": "Pesachim.64b.12",
+   "daf": "64b",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_taam_shapir",
+   "gloss_en": "rather: because this way is more beautiful",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "shurot_lo_meuravot",
+     "shapir_tfei"
+    ]
+   },
+   "locus": "Pesachim.64b.12",
+   "daf": "64b",
+   "sentenceId": 11
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_64a",
+   "prop": "p_shurot_bazichin",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.64a.12",
+   "daf": "64a",
+   "sentenceId": 11
+  },
+  {
+   "holder": "stam_64b",
+   "prop": "p_taam_chiluf",
+   "stance": "entertain",
+   "ctx": "hyp(h_chiluf)",
+   "locus": "Pesachim.64b.12",
+   "daf": "64b",
+   "sentenceId": 11
+  },
+  {
+   "holder": "stam_64b",
+   "prop": "p_bar_maatan_bar_meah",
+   "stance": "assert",
+   "ctx": "hyp(h_chiluf)",
+   "locus": "Pesachim.64b.12",
+   "daf": "64b",
+   "sentenceId": 11
+  },
+  {
+   "holder": "stam_64b",
+   "prop": "p_taam_shapir",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.64b.12",
+   "daf": "64b",
+   "sentenceId": 11
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "h_chiluf",
+   "assumes": "p_taam_chiluf",
+   "verdict": "abandoned",
+   "opened_by": "stam_64b",
+   "discharge_locus": "Pesachim.64b.12",
+   "discharge_concludes": "p_taam_shapir",
+   "entails_identity": null,
+   "quarantined": [
+    "p_bar_maatan_bar_meah",
+    "p_taam_chiluf"
+   ],
+   "locus": "Pesachim.64b.12",
+   "daf": "64b",
+   "sentenceId": 11
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/pesachim_64b_shurot_kesef_zahav.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_shurot_bazichin",
+    "type": "prop",
+    "label_he": "הכהנים עומדים שורות שורות ובידיהם בזיכי כסף ובזיכי זהב; שורה שכולה כסף כסף ושורה שכולה זהב זהב, לא היו מעורבין",
+    "label_en": "the priests stood in rows holding bowls of silver and of gold; a row all silver, a row all gold --…",
+    "locus": "Pesachim.64a.12",
+    "daf": "64a",
+    "sentenceId": 11,
+    "data": {},
+    "skel": [
+     0,
+     89
+    ]
+   },
+   {
+    "id": "prop:p_taam_chiluf",
+    "type": "prop",
+    "label_he": "אילימא: דילמא שקלי דדהבא ומעיילי דכספא",
+    "label_en": "(proposed) the rows were not mixed lest [a priest] take a gold one and bring in a silver one",
+    "locus": "Pesachim.64b.12",
+    "daf": "64b",
+    "sentenceId": 11,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "shurot_lo_meuravot",
+       "chashash_chiluf_bazichin"
+      ]
+     }
+    },
+    "skel": [
+     26,
+     58
+    ]
+   },
+   {
+    "id": "prop:p_bar_maatan_bar_meah",
+    "type": "prop",
+    "label_he": "הכי נמי, דילמא שקלי בר מאתן ומעיילי בר מאה",
+    "label_en": "then likewise [in an all-gold row]: lest they take one worth two hundred and bring in one worth a h…",
+    "locus": "Pesachim.64b.12",
+    "daf": "64b",
+    "sentenceId": 11,
+    "data": {},
+    "skel": [
+     58,
+     91
+    ]
+   },
+   {
+    "id": "prop:p_taam_shapir",
+    "type": "prop",
+    "label_he": "אלא: דהכי שפיר טפי",
+    "label_en": "rather: because this way is more beautiful",
+    "locus": "Pesachim.64b.12",
+    "daf": "64b",
+    "sentenceId": 11,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "shurot_lo_meuravot",
+       "shapir_tfei"
+      ]
+     }
+    },
+    "skel": [
+     91,
+     105
+    ]
+   },
+   {
+    "id": "hypothesis:h_chiluf",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: (proposed) the rows were not mixed lest [a priest] take a gold one and bring in a silver o…",
+    "locus": "Pesachim.64b.12",
+    "daf": "64b",
+    "sentenceId": 11,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_64b",
+     "discharge_locus": "Pesachim.64b.12"
+    }
+   },
+   {
+    "id": "voice:matnitin_64a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 64a",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_64b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 64b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:h_chiluf",
+    "target": "prop:p_taam_chiluf",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_chiluf",
+    "target": "prop:p_bar_maatan_bar_meah",
+    "type": "quarantines",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_chiluf",
+    "target": "prop:p_taam_shapir",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_64b",
+    "target": "hypothesis:h_chiluf",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin_64a",
+    "target": "prop:p_shurot_bazichin",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_64b",
+    "target": "prop:p_taam_chiluf",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_chiluf)"
+   },
+   {
+    "source": "voice:stam_64b",
+    "target": "prop:p_bar_maatan_bar_meah",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert",
+    "ctx": "hyp(h_chiluf)"
+   },
+   {
+    "source": "voice:stam_64b",
+    "target": "prop:p_taam_shapir",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-2ecf047b0993b4f9"
+}

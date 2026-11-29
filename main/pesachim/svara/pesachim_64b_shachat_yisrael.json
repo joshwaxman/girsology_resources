@@ -1,0 +1,198 @@
+{
+ "sugya": "pesachim_64b_shachat_yisrael",
+ "tractate": "Pesachim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Pesachim.64a.13",
+  "end": "Pesachim.64b.14"
+ },
+ "voices": [
+  {
+   "id": "matnitin_64a",
+   "kind": "mishnah",
+   "note": "the mishna 64a.11-64b.2, whose clause is cited at 64b.14"
+  },
+  {
+   "id": "stam_64b",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_shachat_yisrael",
+   "gloss_en": "an Israelite slaughtered and a priest received; he passed it to his fellow and his fellow to his",
+   "content": null,
+   "locus": "Pesachim.64a.13",
+   "daf": "64a",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_shechita_bezar",
+   "gloss_en": "this itself it teaches us: slaughter by a non-priest is valid",
+   "content": {
+    "pred": "kasher",
+    "args": [
+     "shechita_bezar"
+    ]
+   },
+   "locus": "Pesachim.64b.14",
+   "daf": "64b",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_kabbala_kehuna",
+   "gloss_en": "'and the priest received' teaches us: from receiving [the blood] onward it is a mitzva of the priesthood",
+   "content": {
+    "pred": "din",
+    "args": [
+     "kabbala_veeilach",
+     "mitzvat_kehuna"
+    ]
+   },
+   "locus": "Pesachim.64b.14",
+   "daf": "64b",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_64a",
+   "prop": "p_shachat_yisrael",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.64a.13",
+   "daf": "64a",
+   "sentenceId": 12
+  },
+  {
+   "holder": "matnitin_64a",
+   "prop": "p_shechita_bezar",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.64b.14",
+   "daf": "64b",
+   "sentenceId": 13
+  },
+  {
+   "holder": "matnitin_64a",
+   "prop": "p_kabbala_kehuna",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.64b.14",
+   "daf": "64b",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/pesachim_64b_shachat_yisrael.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_shachat_yisrael",
+    "type": "prop",
+    "label_he": "שחט ישראל וקיבל הכהן, נותנו לחבירו וחבירו לחבירו",
+    "label_en": "an Israelite slaughtered and a priest received; he passed it to his fellow and his fellow to his",
+    "locus": "Pesachim.64a.13",
+    "daf": "64a",
+    "sentenceId": 12,
+    "data": {}
+   },
+   {
+    "id": "prop:p_shechita_bezar",
+    "type": "prop",
+    "label_he": "היא גופא קא משמע לן, דשחיטה בזר כשירה",
+    "label_en": "this itself it teaches us: slaughter by a non-priest is valid",
+    "locus": "Pesachim.64b.14",
+    "daf": "64b",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "kasher",
+      "args": [
+       "shechita_bezar"
+      ]
+     }
+    },
+    "skel": [
+     34,
+     63
+    ]
+   },
+   {
+    "id": "prop:p_kabbala_kehuna",
+    "type": "prop",
+    "label_he": "וקבל הכהן — הא קמשמע לן, מקבלה ואילך מצות כהונה",
+    "label_en": "'and the priest received' teaches us: from receiving [the blood] onward it is a mitzva of the pries…",
+    "locus": "Pesachim.64b.14",
+    "daf": "64b",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "kabbala_veeilach",
+       "mitzvat_kehuna"
+      ]
+     }
+    },
+    "skel": [
+     63,
+     99
+    ]
+   },
+   {
+    "id": "voice:matnitin_64a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 64a",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_64a",
+    "target": "prop:p_shachat_yisrael",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:matnitin_64a",
+    "target": "prop:p_shechita_bezar",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:matnitin_64a",
+    "target": "prop:p_kabbala_kehuna",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-2ecf047b0993b4f9"
+}

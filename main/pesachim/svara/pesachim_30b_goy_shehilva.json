@@ -1,0 +1,162 @@
+{
+ "sugya": "pesachim_30b_goy_shehilva",
+ "tractate": "Pesachim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Pesachim.30b.12",
+  "end": "Pesachim.30b.12"
+ },
+ "voices": [
+  {
+   "id": "matnitin_30b",
+   "kind": "mishnah",
+   "note": "the anonymous mishnah at 30b.12"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_goy_shehilva_yisrael_mutar",
+   "gloss_en": "a gentile who lent to a Jew on his chametz: after Pesach it is permitted for benefit",
+   "content": {
+    "pred": "din",
+    "args": [
+     "goy_shehilva_yisrael_al_chametzo_achar_hapesach",
+     "mutar_behanaa"
+    ]
+   },
+   "locus": "Pesachim.30b.12",
+   "daf": "30b",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_yisrael_shehilva_goy_asur",
+   "gloss_en": "and a Jew who lent to a gentile on his chametz: after Pesach it is forbidden for benefit",
+   "content": {
+    "pred": "din",
+    "args": [
+     "yisrael_shehilva_goy_al_chametzo_achar_hapesach",
+     "asur_behanaa"
+    ]
+   },
+   "locus": "Pesachim.30b.12",
+   "daf": "30b",
+   "sentenceId": 11
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_30b",
+   "prop": "p_goy_shehilva_yisrael_mutar",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.30b.12",
+   "daf": "30b",
+   "sentenceId": 11
+  },
+  {
+   "holder": "matnitin_30b",
+   "prop": "p_yisrael_shehilva_goy_asur",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.30b.12",
+   "daf": "30b",
+   "sentenceId": 11
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/pesachim_30b_goy_shehilva.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_goy_shehilva_yisrael_mutar",
+    "type": "prop",
+    "label_he": "גוי שהלוה את ישראל על חמצו, אחר הפסח -- מותר בהנאה",
+    "label_en": "a gentile who lent to a Jew on his chametz: after Pesach it is permitted for benefit",
+    "locus": "Pesachim.30b.12",
+    "daf": "30b",
+    "sentenceId": 11,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "goy_shehilva_yisrael_al_chametzo_achar_hapesach",
+       "mutar_behanaa"
+      ]
+     }
+    },
+    "skel": [
+     4,
+     32
+    ]
+   },
+   {
+    "id": "prop:p_yisrael_shehilva_goy_asur",
+    "type": "prop",
+    "label_he": "וישראל שהלוה את גוי על חמצו, אחר הפסח -- אסור בהנאה",
+    "label_en": "and a Jew who lent to a gentile on his chametz: after Pesach it is forbidden for benefit",
+    "locus": "Pesachim.30b.12",
+    "daf": "30b",
+    "sentenceId": 11,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "yisrael_shehilva_goy_al_chametzo_achar_hapesach",
+       "asur_behanaa"
+      ]
+     }
+    },
+    "skel": [
+     41,
+     70
+    ]
+   },
+   {
+    "id": "voice:matnitin_30b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 30b",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_30b",
+    "target": "prop:p_goy_shehilva_yisrael_mutar",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:matnitin_30b",
+    "target": "prop:p_yisrael_shehilva_goy_asur",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-2ecf047b0993b4f9"
+}

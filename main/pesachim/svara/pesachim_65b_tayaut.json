@@ -1,0 +1,175 @@
+{
+ "sugya": "pesachim_65b_tayaut",
+ "tractate": "Pesachim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Pesachim.65b.8",
+  "end": "Pesachim.65b.8"
+ },
+ "voices": [
+  {
+   "id": "baraita_mafshil",
+   "kind": "baraita",
+   "note": "the תנא at 65b.8"
+  },
+  {
+   "id": "rav_ilish",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_noten_pischo_beoro",
+   "gloss_en": "each and every one places his pesach in its hide and slings it behind him",
+   "content": {
+    "pred": "din_baraita",
+    "args": [
+     "hafshalat_pesach_beoro",
+     "mafshil_leachorav"
+    ]
+   },
+   "locus": "Pesachim.65b.8",
+   "daf": "65b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_tayaut",
+   "gloss_en": "Rav Ilish: [that slinging is done] in the manner of tayya'ei (Arab merchants, per Steinsaltz)",
+   "content": {
+    "pred": "defined_as",
+    "args": [
+     "hafshalat_pesach_beoro",
+     "tayaut"
+    ]
+   },
+   "locus": "Pesachim.65b.8",
+   "daf": "65b",
+   "sentenceId": 7
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_mafshil",
+   "prop": "p_noten_pischo_beoro",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.65b.8",
+   "daf": "65b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "rav_ilish",
+   "prop": "p_tayaut",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.65b.8",
+   "daf": "65b",
+   "sentenceId": 7
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/pesachim_65b_tayaut.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_noten_pischo_beoro",
+    "type": "prop",
+    "label_he": "כל אחד ואחד נותן פסחו בעורו, ומפשיל לאחוריו",
+    "label_en": "each and every one places his pesach in its hide and slings it behind him",
+    "locus": "Pesachim.65b.8",
+    "daf": "65b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "din_baraita",
+      "args": [
+       "hafshalat_pesach_beoro",
+       "mafshil_leachorav"
+      ]
+     }
+    },
+    "skel": [
+     18,
+     53
+    ]
+   },
+   {
+    "id": "prop:p_tayaut",
+    "type": "prop",
+    "label_he": "אמר רב עיליש: טייעות",
+    "label_en": "Rav Ilish: [that slinging is done] in the manner of tayya'ei (Arab merchants, per Steinsaltz)",
+    "locus": "Pesachim.65b.8",
+    "daf": "65b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "defined_as",
+      "args": [
+       "hafshalat_pesach_beoro",
+       "tayaut"
+      ]
+     }
+    },
+    "skel": [
+     53,
+     69
+    ]
+   },
+   {
+    "id": "voice:baraita_mafshil",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita mafshil",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:rav_ilish",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav ilish",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:baraita_mafshil",
+    "target": "prop:p_noten_pischo_beoro",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_ilish",
+    "target": "prop:p_tayaut",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-2ecf047b0993b4f9"
+}

@@ -1,0 +1,180 @@
+{
+ "sugya": "pesachim_21b_charako_kodem_zmano",
+ "tractate": "Pesachim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Pesachim.21a.8",
+  "end": "Pesachim.21b.2"
+ },
+ "voices": [
+  {
+   "id": "mishna_kol_shaa",
+   "kind": "mishnah",
+   "note": "the anonymous mishna Pesachim 2:1 (21a.8)"
+  },
+  {
+   "id": "rava",
+   "kind": "amora"
+  },
+  {
+   "id": "stam_21b_mutar_behanaa",
+   "kind": "stam",
+   "note": "anonymous redactorial voice of this piska"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mutar_behanaato",
+   "gloss_en": "the mishna: and [for the whole time that it is permitted to eat chametz] benefit from it is permitted",
+   "content": {
+    "pred": "mutar_bizman",
+    "args": [
+     "hanaat_chametz",
+     "zman_heter_achilat_chametz"
+    ]
+   },
+   "locus": "Pesachim.21a.8",
+   "daf": "21a",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_rava_charako_mutar",
+   "gloss_en": "Rava: if one charred it before its time, benefit from it is permitted even after its time",
+   "content": {
+    "pred": "mutar_bizman",
+    "args": [
+     "hanaat_chametz_shecharako_kodem_zmano",
+     "leachar_zmano"
+    ]
+   },
+   "locus": "Pesachim.21b.2",
+   "daf": "21b",
+   "sentenceId": 1
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishna_kol_shaa",
+   "prop": "p_mutar_behanaato",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.21a.8",
+   "daf": "21a",
+   "sentenceId": 7
+  },
+  {
+   "holder": "rava",
+   "prop": "p_rava_charako_mutar",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.21b.2",
+   "daf": "21b",
+   "sentenceId": 1
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/pesachim_21b_charako_kodem_zmano.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mutar_behanaato",
+    "type": "prop",
+    "label_he": "ומותר בהנאתו",
+    "label_en": "the mishna: and [for the whole time that it is permitted to eat chametz] benefit from it is permitt…",
+    "locus": "Pesachim.21a.8",
+    "daf": "21a",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "mutar_bizman",
+      "args": [
+       "hanaat_chametz",
+       "zman_heter_achilat_chametz"
+      ]
+     }
+    },
+    "skel": [
+     50,
+     61
+    ]
+   },
+   {
+    "id": "prop:p_rava_charako_mutar",
+    "type": "prop",
+    "label_he": "חרכו קודם זמנו — מותר בהנאה אפילו לאחר זמנו",
+    "label_en": "Rava: if one charred it before its time, benefit from it is permitted even after its time",
+    "locus": "Pesachim.21b.2",
+    "daf": "21b",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "mutar_bizman",
+      "args": [
+       "hanaat_chametz_shecharako_kodem_zmano",
+       "leachar_zmano"
+      ]
+     }
+    },
+    "skel": [
+     56,
+     90
+    ]
+   },
+   {
+    "id": "voice:mishna_kol_shaa",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishna kol shaa",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rava",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rava",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishna_kol_shaa",
+    "target": "prop:p_mutar_behanaato",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rava",
+    "target": "prop:p_rava_charako_mutar",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-2ecf047b0993b4f9"
+}

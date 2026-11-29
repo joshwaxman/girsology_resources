@@ -1,0 +1,305 @@
+{
+ "sugya": "pesachim_14b_midivreihem_lamadnu",
+ "tractate": "Pesachim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Pesachim.14a.4",
+  "end": "Pesachim.14b.10"
+ },
+ "voices": [
+  {
+   "id": "mishnah_rmeir",
+   "kind": "mishnah",
+   "note": "Pesachim 14a.4, R' Meir's inference in the mishna"
+  },
+  {
+   "id": "r_meir",
+   "kind": "tanna"
+  },
+  {
+   "id": "stam_14b",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_rmeir_sorfin_tehora_im_tmea",
+   "gloss_en": "R' Meir: from their words we learned that one burns pure teruma together with impure teruma on Pesach",
+   "content": {
+    "pred": "din",
+    "args": [
+     "srefat_teruma_tehora_im_hatmea_bepesach",
+     "mutar"
+    ]
+   },
+   "locus": "Pesachim.14a.4",
+   "daf": "14a",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_lamad_midivrei_rchanina",
+   "gloss_en": "(entertained) R' Meir learned it from the words of R' Chanina Segan haKohanim",
+   "content": {
+    "pred": "derived_from",
+    "args": [
+     "srefat_teruma_tehora_im_hatmea_bepesach",
+     "divrei_r_chanina_segan_hakohanim"
+    ]
+   },
+   "locus": "Pesachim.14b.10",
+   "daf": "14b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_tamei_vetamei_lo_dami",
+   "gloss_en": "it is not comparable: there [R' Chanina] it is impure with impure, here pure with impure",
+   "content": {
+    "pred": "distinction",
+    "args": [
+     "tamei_im_tamei",
+     "tahor_im_tamei"
+    ]
+   },
+   "locus": "Pesachim.14b.10",
+   "daf": "14b",
+   "sentenceId": 9
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_rmeir",
+   "prop": "p_rmeir_sorfin_tehora_im_tmea",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.14a.4",
+   "daf": "14a",
+   "sentenceId": 3
+  },
+  {
+   "holder": "r_meir",
+   "prop": "p_rmeir_sorfin_tehora_im_tmea",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.14a.4",
+   "daf": "14a",
+   "sentenceId": 3
+  },
+  {
+   "holder": "stam_14b",
+   "prop": "p_lamad_midivrei_rchanina",
+   "stance": "entertain",
+   "ctx": "hyp(h_midivrei_rchanina)",
+   "locus": "Pesachim.14b.10",
+   "daf": "14b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam_14b",
+   "prop": "p_tamei_vetamei_lo_dami",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.14b.10",
+   "daf": "14b",
+   "sentenceId": 9
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "h_midivrei_rchanina",
+   "assumes": "p_lamad_midivrei_rchanina",
+   "verdict": "abandoned",
+   "opened_by": "stam_14b",
+   "discharge_locus": "Pesachim.14b.10",
+   "discharge_concludes": "p_tamei_vetamei_lo_dami",
+   "entails_identity": null,
+   "quarantined": [
+    "p_lamad_midivrei_rchanina"
+   ],
+   "locus": "Pesachim.14b.10",
+   "daf": "14b",
+   "sentenceId": 9
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/pesachim_14b_midivreihem_lamadnu.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_rmeir_sorfin_tehora_im_tmea",
+    "type": "prop",
+    "label_he": "מדבריהם למדנו ששורפין תרומה טהורה עם הטמאה בפסח",
+    "label_en": "R' Meir: from their words we learned that one burns pure teruma together with impure teruma on Pesa…",
+    "locus": "Pesachim.14a.4",
+    "daf": "14a",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "srefat_teruma_tehora_im_hatmea_bepesach",
+       "mutar"
+      ]
+     }
+    },
+    "skel": [
+     10,
+     50
+    ]
+   },
+   {
+    "id": "prop:p_lamad_midivrei_rchanina",
+    "type": "prop",
+    "label_he": "אילימא מדברי רבי חנינא סגן הכהנים",
+    "label_en": "(entertained) R' Meir learned it from the words of R' Chanina Segan haKohanim",
+    "locus": "Pesachim.14b.10",
+    "daf": "14b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "derived_from",
+      "args": [
+       "srefat_teruma_tehora_im_hatmea_bepesach",
+       "divrei_r_chanina_segan_hakohanim"
+      ]
+     }
+    },
+    "skel": [
+     36,
+     64
+    ]
+   },
+   {
+    "id": "prop:p_tamei_vetamei_lo_dami",
+    "type": "prop",
+    "label_he": "מי דמי? התם טמא וטמא, הכא טהור וטמא",
+    "label_en": "it is not comparable: there [R' Chanina] it is impure with impure, here pure with impure",
+    "locus": "Pesachim.14b.10",
+    "daf": "14b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "distinction",
+      "args": [
+       "tamei_im_tamei",
+       "tahor_im_tamei"
+      ]
+     }
+    },
+    "skel": [
+     64,
+     90
+    ]
+   },
+   {
+    "id": "hypothesis:h_midivrei_rchanina",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: (entertained) R' Meir learned it from the words of R' Chanina Segan haKohanim",
+    "locus": "Pesachim.14b.10",
+    "daf": "14b",
+    "sentenceId": 9,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_14b",
+     "discharge_locus": "Pesachim.14b.10"
+    }
+   },
+   {
+    "id": "voice:mishnah_rmeir",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah rmeir",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:r_meir",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r meir",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam_14b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 14b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:h_midivrei_rchanina",
+    "target": "prop:p_lamad_midivrei_rchanina",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_midivrei_rchanina",
+    "target": "prop:p_tamei_vetamei_lo_dami",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_14b",
+    "target": "hypothesis:h_midivrei_rchanina",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:mishnah_rmeir",
+    "target": "prop:p_rmeir_sorfin_tehora_im_tmea",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_meir",
+    "target": "prop:p_rmeir_sorfin_tehora_im_tmea",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_14b",
+    "target": "prop:p_lamad_midivrei_rchanina",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_midivrei_rchanina)"
+   },
+   {
+    "source": "voice:stam_14b",
+    "target": "prop:p_tamei_vetamei_lo_dami",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-2ecf047b0993b4f9"
+}

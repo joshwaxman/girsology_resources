@@ -1,0 +1,217 @@
+{
+ "sugya": "pesachim_86b_kalla_hofechet",
+ "tractate": "Pesachim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Pesachim.86a.14",
+  "end": "Pesachim.86b.6"
+ },
+ "voices": [
+  {
+   "id": "matnitin_86a",
+   "kind": "mishnah",
+   "note": "the mishna at 86a.14, whose bride clause is cited at 86b.6"
+  },
+  {
+   "id": "r_yochanan",
+   "kind": "amora"
+  },
+  {
+   "id": "r_chiyya_bar_abba",
+   "kind": "amora",
+   "note": "transmits R' Yochanan's reason"
+  },
+  {
+   "id": "stam_86b",
+   "kind": "stam",
+   "note": "asks מאי טעמא"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_kalla_hofechet",
+   "gloss_en": "the mishna: the bride turns her face away and eats",
+   "content": {
+    "pred": "din",
+    "args": [
+     "kalla",
+     "hofechet_paneha_veochelet"
+    ]
+   },
+   "locus": "Pesachim.86a.14",
+   "daf": "86a",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_kalla_bosha",
+   "gloss_en": "R' Yochanan: [she turns her face] because she is embarrassed",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "hofechet_paneha_veochelet",
+     "bosha"
+    ]
+   },
+   "locus": "Pesachim.86b.6",
+   "daf": "86b",
+   "sentenceId": 5
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_86a",
+   "prop": "p_kalla_hofechet",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.86a.14",
+   "daf": "86a",
+   "sentenceId": 13
+  },
+  {
+   "holder": "r_yochanan",
+   "prop": "p_kalla_bosha",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.86b.6",
+   "daf": "86b",
+   "sentenceId": 5
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [
+  {
+   "reporter": "r_chiyya_bar_abba",
+   "subject": "r_yochanan",
+   "prop": "p_kalla_bosha",
+   "locus": "Pesachim.86b.6",
+   "daf": "86b",
+   "sentenceId": 5
+  }
+ ],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "split_r_yochanan",
+   "kind": "attribution",
+   "subject": "r_yochanan",
+   "label_en": "What does r_yochanan hold? (by transmitting tradition)",
+   "goal_display": "split_attribution(r_yochanan, P1, P2)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null
+  }
+ ],
+ "kb": "svara/pesachim_86b_kalla_hofechet.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_kalla_hofechet",
+    "type": "prop",
+    "label_he": "והכלה הופכת את פניה ואוכלת",
+    "label_en": "the mishna: the bride turns her face away and eats",
+    "locus": "Pesachim.86a.14",
+    "daf": "86a",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "kalla",
+       "hofechet_paneha_veochelet"
+      ]
+     }
+    },
+    "skel": [
+     153,
+     175
+    ]
+   },
+   {
+    "id": "prop:p_kalla_bosha",
+    "type": "prop",
+    "label_he": "מאי טעמא? ... מפני שהיא בושה",
+    "label_en": "R' Yochanan: [she turns her face] because she is embarrassed",
+    "locus": "Pesachim.86b.6",
+    "daf": "86b",
+    "sentenceId": 5,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "hofechet_paneha_veochelet",
+       "bosha"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:matnitin_86a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 86a",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:r_chiyya_bar_abba",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r chiyya bar abba",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:r_yochanan",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yochanan",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_86a",
+    "target": "prop:p_kalla_hofechet",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_yochanan",
+    "target": "prop:p_kalla_bosha",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_chiyya_bar_abba",
+    "target": "prop:p_kalla_bosha",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "r_yochanan"
+   }
+  ]
+ },
+ "kbVersion": "sha256-2ecf047b0993b4f9"
+}

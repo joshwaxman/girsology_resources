@@ -1,0 +1,227 @@
+{
+ "sugya": "pesachim_112a_pshita_tamchui",
+ "tractate": "Pesachim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Pesachim.112a.6",
+  "end": "Pesachim.112a.7"
+ },
+ "voices": [
+  {
+   "id": "stam_pesachim",
+   "kind": "stam"
+  },
+  {
+   "id": "mishna_pesachim",
+   "kind": "mishnah"
+  },
+  {
+   "id": "r_akiva",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_tamchui",
+   "gloss_en": "The rule requiring four cups applies even to the recipient of the communal food dish.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "ani_mitparnes_min_hatamchui",
+     "arba_kosot"
+    ]
+   },
+   "locus": "Pesachim.112a.6",
+   "daf": "112a",
+   "sentenceId": 5
+  },
+  {
+   "id": "p_akiva_rule",
+   "gloss_en": "Make your Shabbat like a weekday and do not depend on other people.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "shabbat_shel_ani",
+     "aseh_shabatcha_chol"
+    ]
+   },
+   "locus": "Pesachim.112a.7",
+   "daf": "112a",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_exception",
+   "gloss_en": "The stam reads the Mishnah as necessary even according to Rabbi Akiva, because the four cups publicize the miracle.",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "arba_kosot_ani",
+     "pirsumei_nisa"
+    ]
+   },
+   "locus": "Pesachim.112a.7",
+   "daf": "112a",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishna_pesachim",
+   "prop": "p_tamchui",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.112a.6",
+   "daf": "112a",
+   "sentenceId": 5
+  },
+  {
+   "holder": "r_akiva",
+   "prop": "p_akiva_rule",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.112a.7",
+   "daf": "112a",
+   "sentenceId": 6
+  },
+  {
+   "holder": "stam_pesachim",
+   "prop": "p_exception",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Pesachim.112a.7",
+   "daf": "112a",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/pesachim_112a_pshita_tamchui.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_tamchui",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The rule requiring four cups applies even to the recipient of the communal food dish.",
+    "locus": "Pesachim.112a.6",
+    "daf": "112a",
+    "sentenceId": 5,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "ani_mitparnes_min_hatamchui",
+       "arba_kosot"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_akiva_rule",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Make your Shabbat like a weekday and do not depend on other people.",
+    "locus": "Pesachim.112a.7",
+    "daf": "112a",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "shabbat_shel_ani",
+       "aseh_shabatcha_chol"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_exception",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The stam reads the Mishnah as necessary even according to Rabbi Akiva, because the four cups public…",
+    "locus": "Pesachim.112a.7",
+    "daf": "112a",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "arba_kosot_ani",
+       "pirsumei_nisa"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:mishna_pesachim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishna pesachim",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:r_akiva",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r akiva",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam_pesachim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam pesachim",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishna_pesachim",
+    "target": "prop:p_tamchui",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_akiva",
+    "target": "prop:p_akiva_rule",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_pesachim",
+    "target": "prop:p_exception",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-2ecf047b0993b4f9"
+}
