@@ -1,0 +1,224 @@
+{
+ "sugya": "eruvin_79b_ein_mevatlin_vechozrin",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.79b.8",
+  "end": "Eruvin.79b.8"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "baraita_teven",
+   "kind": "baraita"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_one_permitted",
+   "gloss_en": "He is prohibited and his neighbor is permitted.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "bitul_reshut_benei_chatzar",
+     "hu_asur_vechavero_mutar"
+    ]
+   },
+   "locus": "Eruvin.79b.8",
+   "daf": "79b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_returns_renunciation",
+   "gloss_en": "The clause is needed where the second neighbor then renounces in favor of the first.",
+   "content": {
+    "pred": "case_framing",
+    "args": [
+     "bitul_reshut_benei_chatzar",
+     "hadar_ideich_ubatteil"
+    ]
+   },
+   "locus": "Eruvin.79b.8",
+   "daf": "79b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_no_return",
+   "gloss_en": "The rule is that rights are not renounced and then renounced back.",
+   "content": {
+    "pred": "rule",
+    "args": [
+     "ein_mevatlin_vechozrin_umevatlin"
+    ]
+   },
+   "locus": "Eruvin.79b.8",
+   "daf": "79b",
+   "sentenceId": 7
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_teven",
+   "prop": "p_one_permitted",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.79b.8",
+   "daf": "79b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam",
+   "prop": "p_returns_renunciation",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.79b.8",
+   "daf": "79b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam",
+   "prop": "p_no_return",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.79b.8",
+   "daf": "79b",
+   "sentenceId": 7
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_79b_ein_mevatlin_vechozrin.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_one_permitted",
+    "type": "prop",
+    "label_he": "הוא אסור וחבירו מותר",
+    "label_en": "He is prohibited and his neighbor is permitted.",
+    "locus": "Eruvin.79b.8",
+    "daf": "79b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "bitul_reshut_benei_chatzar",
+       "hu_asur_vechavero_mutar"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     17
+    ]
+   },
+   {
+    "id": "prop:p_returns_renunciation",
+    "type": "prop",
+    "label_he": "לא צריכא דהדר אידך ובטיל ליה לחבריה",
+    "label_en": "The clause is needed where the second neighbor then renounces in favor of the first.",
+    "locus": "Eruvin.79b.8",
+    "daf": "79b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "case_framing",
+      "args": [
+       "bitul_reshut_benei_chatzar",
+       "hadar_ideich_ubatteil"
+      ]
+     }
+    },
+    "skel": [
+     22,
+     51
+    ]
+   },
+   {
+    "id": "prop:p_no_return",
+    "type": "prop",
+    "label_he": "והא קא משמע לן דאין מבטלין וחוזרין ומבטלין",
+    "label_en": "The rule is that rights are not renounced and then renounced back.",
+    "locus": "Eruvin.79b.8",
+    "daf": "79b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "rule",
+      "args": [
+       "ein_mevatlin_vechozrin_umevatlin"
+      ]
+     }
+    },
+    "skel": [
+     51,
+     86
+    ]
+   },
+   {
+    "id": "voice:baraita_teven",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita teven",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:baraita_teven",
+    "target": "prop:p_one_permitted",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_returns_renunciation",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_no_return",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

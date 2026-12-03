@@ -1,0 +1,197 @@
+{
+ "sugya": "eruvin_59a_lehakel_o_lehachmir",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.58b.13",
+  "end": "Eruvin.59a.4"
+ },
+ "voices": [
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  },
+  {
+   "id": "baraita_techumin",
+   "kind": "baraita"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_lenient",
+   "gloss_en": "The Sages stated the matter to be lenient.",
+   "content": null,
+   "locus": "Eruvin.58b.13",
+   "daf": "58b",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_stringent",
+   "gloss_en": "The Sages stated the matter to be stringent.",
+   "content": null,
+   "locus": "Eruvin.59a.4",
+   "daf": "59a",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_contradiction",
+   "gloss_en": "Does the baraita not say just the opposite?",
+   "content": null,
+   "locus": "Eruvin.59a.4",
+   "daf": "59a",
+   "sentenceId": 3
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah",
+   "prop": "p_lenient",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.58b.13",
+   "daf": "58b",
+   "sentenceId": 12
+  },
+  {
+   "holder": "baraita_techumin",
+   "prop": "p_stringent",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.59a.4",
+   "daf": "59a",
+   "sentenceId": 3
+  },
+  {
+   "holder": "stam",
+   "prop": "p_contradiction",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Eruvin.59a.4",
+   "daf": "59a",
+   "sentenceId": 3
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_59a_lehakel_o_lehachmir.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_lenient",
+    "type": "prop",
+    "label_he": "שלא אמרו חכמים את הדבר להחמיר אלא להקל",
+    "label_en": "The Sages stated the matter to be lenient.",
+    "locus": "Eruvin.58b.13",
+    "daf": "58b",
+    "sentenceId": 12,
+    "data": {},
+    "skel": [
+     40,
+     71
+    ]
+   },
+   {
+    "id": "prop:p_stringent",
+    "type": "prop",
+    "label_he": "לא אמרו חכמים את הדבר להקל אלא להחמיר",
+    "label_en": "The Sages stated the matter to be stringent.",
+    "locus": "Eruvin.59a.4",
+    "daf": "59a",
+    "sentenceId": 3,
+    "data": {},
+    "skel": [
+     37,
+     67
+    ]
+   },
+   {
+    "id": "prop:p_contradiction",
+    "type": "prop",
+    "label_he": "והתניא לא אמרו חכמים את הדבר להקל אלא להחמיר",
+    "label_en": "Does the baraita not say just the opposite?",
+    "locus": "Eruvin.59a.4",
+    "daf": "59a",
+    "sentenceId": 3,
+    "data": {},
+    "skel": [
+     31,
+     67
+    ]
+   },
+   {
+    "id": "voice:baraita_techumin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita techumin",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_lenient",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_techumin",
+    "target": "prop:p_stringent",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_contradiction",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

@@ -1,0 +1,234 @@
+{
+ "sugya": "eruvin_27a_chad_matnei_aeruv_vechad_amaaser",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.27a.10",
+  "end": "Eruvin.27a.10"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "r_eliezer",
+   "kind": "amora"
+  },
+  {
+   "id": "r_yosei_bar_chanina",
+   "kind": "amora"
+  },
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_tithe_lemma",
+   "gloss_en": "The Mishnah’s tithe-money rule excludes water and salt.",
+   "content": {
+    "pred": "excludes",
+    "args": [
+     "nikach_bekesef_maaser",
+     "mayim_umelach"
+    ]
+   },
+   "locus": "Eruvin.27a.10",
+   "daf": "27a",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_eruv_version",
+   "gloss_en": "One transmitted the teaching in connection with eruv.",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "memra_mayim_umelach",
+     "eruv"
+    ]
+   },
+   "locus": "Eruvin.27a.10",
+   "daf": "27a",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_tithe_version",
+   "gloss_en": "The other transmitted it in connection with second tithe.",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "memra_mayim_umelach",
+     "maaser_sheni"
+    ]
+   },
+   "locus": "Eruvin.27a.10",
+   "daf": "27a",
+   "sentenceId": 9
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_tithe_lemma",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.27a.10",
+   "daf": "27a",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam",
+   "prop": "p_eruv_version",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.27a.10",
+   "daf": "27a",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam",
+   "prop": "p_tithe_version",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.27a.10",
+   "daf": "27a",
+   "sentenceId": 9
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_27a_chad_matnei_aeruv_vechad_amaaser.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_tithe_lemma",
+    "type": "prop",
+    "label_he": "הכל ניקח בכסף מעשר",
+    "label_en": "The Mishnah’s tithe-money rule excludes water and salt.",
+    "locus": "Eruvin.27a.10",
+    "daf": "27a",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "excludes",
+      "args": [
+       "nikach_bekesef_maaser",
+       "mayim_umelach"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     15
+    ]
+   },
+   {
+    "id": "prop:p_eruv_version",
+    "type": "prop",
+    "label_he": "חד מתני אעירוב",
+    "label_en": "One transmitted the teaching in connection with eruv.",
+    "locus": "Eruvin.27a.10",
+    "daf": "27a",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "memra_mayim_umelach",
+       "eruv"
+      ]
+     }
+    },
+    "skel": [
+     41,
+     53
+    ]
+   },
+   {
+    "id": "prop:p_tithe_version",
+    "type": "prop",
+    "label_he": "וחד מתני אמעשר",
+    "label_en": "The other transmitted it in connection with second tithe.",
+    "locus": "Eruvin.27a.10",
+    "daf": "27a",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "memra_mayim_umelach",
+       "maaser_sheni"
+      ]
+     }
+    },
+    "skel": [
+     53,
+     65
+    ]
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_tithe_lemma",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_eruv_version",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_tithe_version",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

@@ -1,0 +1,212 @@
+{
+ "sugya": "eruvin_30b_sumchos_chullin",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.30b.7",
+  "end": "Eruvin.30b.7"
+ },
+ "voices": [
+  {
+   "id": "stam_30b",
+   "kind": "stam"
+  },
+  {
+   "id": "sumchos",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_chullin",
+   "gloss_en": "Sumchos requires ordinary food.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "eruv_leyisrael",
+     "chullin"
+    ]
+   },
+   "locus": "Eruvin.30b.7",
+   "daf": "30b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_nazir_agrees",
+   "gloss_en": "The Gemara notes that Sumchos does not dispute wine for a nazir.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "eruv_lenazir_beyayin_lesumchos"
+    ]
+   },
+   "locus": "Eruvin.30b.7",
+   "daf": "30b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_release",
+   "gloss_en": "The nazir can seek release from his vow.",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "eruv_lenazir_beyayin_lesumchos",
+     "sheela_al_nezirut"
+    ]
+   },
+   "locus": "Eruvin.30b.7",
+   "daf": "30b",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "sumchos",
+   "prop": "p_chullin",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.30b.7",
+   "daf": "30b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "stam_30b",
+   "prop": "p_nazir_agrees",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.30b.7",
+   "daf": "30b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "stam_30b",
+   "prop": "p_release",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.30b.7",
+   "daf": "30b",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_30b_sumchos_chullin.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_chullin",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Sumchos requires ordinary food.",
+    "locus": "Eruvin.30b.7",
+    "daf": "30b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "eruv_leyisrael",
+       "chullin"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_nazir_agrees",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The Gemara notes that Sumchos does not dispute wine for a nazir.",
+    "locus": "Eruvin.30b.7",
+    "daf": "30b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "eruv_lenazir_beyayin_lesumchos"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_release",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The nazir can seek release from his vow.",
+    "locus": "Eruvin.30b.7",
+    "daf": "30b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "eruv_lenazir_beyayin_lesumchos",
+       "sheela_al_nezirut"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:stam_30b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 30b",
+    "data": {
+     "kind": "stam"
+    }
+   },
+   {
+    "id": "voice:sumchos",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "sumchos",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:sumchos",
+    "target": "prop:p_chullin",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_30b",
+    "target": "prop:p_nazir_agrees",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_30b",
+    "target": "prop:p_release",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

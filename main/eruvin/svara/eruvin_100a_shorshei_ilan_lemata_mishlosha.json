@@ -1,0 +1,196 @@
+{
+ "sugya": "eruvin_100a_shorshei_ilan_lemata_mishlosha",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.100a.2",
+  "end": "Eruvin.100a.2"
+ },
+ "voices": [
+  {
+   "id": "rabba",
+   "kind": "amora"
+  },
+  {
+   "id": "rav_sheshet",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_rabba",
+   "gloss_en": "Roots that rise above three and descend within three handbreadths may be used at the lower section.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "shorshei_ilan_habain_milemaala_mishlosha_letoch_shlosha",
+     "mutar_lehishtamesh_bahen"
+    ]
+   },
+   "locus": "Eruvin.100a.2",
+   "daf": "100a",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_sheshet",
+   "gloss_en": "Using such roots is prohibited.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "shorshei_ilan_habain_milemaala_mishlosha_letoch_shlosha",
+     "asur_lehishtamesh_bahen"
+    ]
+   },
+   "locus": "Eruvin.100a.2",
+   "daf": "100a",
+   "sentenceId": 1
+  }
+ ],
+ "commits": [
+  {
+   "holder": "rabba",
+   "prop": "p_rabba",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.100a.2",
+   "daf": "100a",
+   "sentenceId": 1
+  },
+  {
+   "holder": "rav_sheshet",
+   "prop": "p_sheshet",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.100a.2",
+   "daf": "100a",
+   "sentenceId": 1
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "mach_roots",
+   "topic": "shorshei_ilan_habain_milemaala_mishlosha_letoch_shlosha",
+   "parties": [
+    "rabba",
+    "rav_sheshet"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_100a_shorshei_ilan_lemata_mishlosha.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_rabba",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Roots that rise above three and descend within three handbreadths may be used at the lower section.",
+    "locus": "Eruvin.100a.2",
+    "daf": "100a",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "shorshei_ilan_habain_milemaala_mishlosha_letoch_shlosha",
+       "mutar_lehishtamesh_bahen"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_sheshet",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Using such roots is prohibited.",
+    "locus": "Eruvin.100a.2",
+    "daf": "100a",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "shorshei_ilan_habain_milemaala_mishlosha_letoch_shlosha",
+       "asur_lehishtamesh_bahen"
+      ]
+     }
+    }
+   },
+   {
+    "id": "dispute:mach_roots",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "shorshei ilan habain milemaala mishlosha letoch shlosha",
+    "data": {
+     "topic": "shorshei_ilan_habain_milemaala_mishlosha_letoch_shlosha"
+    }
+   },
+   {
+    "id": "voice:rabba",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rabba",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:rav_sheshet",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav sheshet",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:mach_roots",
+    "target": "voice:rabba",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:mach_roots",
+    "target": "voice:rav_sheshet",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:rabba",
+    "target": "prop:p_rabba",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_sheshet",
+    "target": "prop:p_sheshet",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

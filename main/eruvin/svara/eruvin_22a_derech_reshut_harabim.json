@@ -1,0 +1,196 @@
+{
+ "sugya": "eruvin_22a_derech_reshut_harabim",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.22a.19",
+  "end": "Eruvin.22a.19"
+ },
+ "voices": [
+  {
+   "id": "r_yehuda",
+   "kind": "tanna"
+  },
+  {
+   "id": "chachamim",
+   "kind": "collective"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_yehuda_yisalkena",
+   "gloss_en": "If a public path runs through them, divert it to the sides.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "derech_reshut_harabim_mafseket_pasin",
+     "yisalkena_litzdadim"
+    ]
+   },
+   "locus": "Eruvin.22a.19",
+   "daf": "22a",
+   "sentenceId": 18
+  },
+  {
+   "id": "p_chachamim_eino_tzarich",
+   "gloss_en": "It need not be diverted.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "derech_reshut_harabim_mafseket_pasin",
+     "eino_tzarich_lisalka"
+    ]
+   },
+   "locus": "Eruvin.22a.19",
+   "daf": "22a",
+   "sentenceId": 18
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_yehuda",
+   "prop": "p_yehuda_yisalkena",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.22a.19",
+   "daf": "22a",
+   "sentenceId": 18
+  },
+  {
+   "holder": "chachamim",
+   "prop": "p_chachamim_eino_tzarich",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.22a.19",
+   "daf": "22a",
+   "sentenceId": 18
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "m_derech_harabim_pasin",
+   "topic": "derech_reshut_harabim_mafseket_pasin",
+   "parties": [
+    "r_yehuda",
+    "chachamim"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_22a_derech_reshut_harabim.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_yehuda_yisalkena",
+    "type": "prop",
+    "label_he": "מַתְנִי׳ רַבִּי יְהוּדָה אוֹמֵר: אִם הָיָה דֶּרֶךְ רְשׁוּת הָרַבִּים מַפְסַקְתָּן — יְסַלְּקֶנָּה לִצְדָדִין. וַחֲכָמִים אוֹמְרִים: אֵינוֹ בצָרִיךְ׃",
+    "label_en": "If a public path runs through them, divert it to the sides.",
+    "locus": "Eruvin.22a.19",
+    "daf": "22a",
+    "sentenceId": 18,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "derech_reshut_harabim_mafseket_pasin",
+       "yisalkena_litzdadim"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_chachamim_eino_tzarich",
+    "type": "prop",
+    "label_he": "מַתְנִי׳ רַבִּי יְהוּדָה אוֹמֵר: אִם הָיָה דֶּרֶךְ רְשׁוּת הָרַבִּים מַפְסַקְתָּן — יְסַלְּקֶנָּה לִצְדָדִין. וַחֲכָמִים אוֹמְרִים: אֵינוֹ בצָרִיךְ׃",
+    "label_en": "It need not be diverted.",
+    "locus": "Eruvin.22a.19",
+    "daf": "22a",
+    "sentenceId": 18,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "derech_reshut_harabim_mafseket_pasin",
+       "eino_tzarich_lisalka"
+      ]
+     }
+    }
+   },
+   {
+    "id": "dispute:m_derech_harabim_pasin",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "derech reshut harabim mafseket pasin",
+    "data": {
+     "topic": "derech_reshut_harabim_mafseket_pasin"
+    }
+   },
+   {
+    "id": "voice:chachamim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "chachamim",
+    "data": {
+     "kind": "collective"
+    }
+   },
+   {
+    "id": "voice:r_yehuda",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yehuda",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:m_derech_harabim_pasin",
+    "target": "voice:r_yehuda",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:m_derech_harabim_pasin",
+    "target": "voice:chachamim",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_yehuda",
+    "target": "prop:p_yehuda_yisalkena",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:chachamim",
+    "target": "prop:p_chachamim_eino_tzarich",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

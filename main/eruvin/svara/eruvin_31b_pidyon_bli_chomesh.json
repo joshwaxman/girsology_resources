@@ -1,0 +1,212 @@
+{
+ "sugya": "eruvin_31b_pidyon_bli_chomesh",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.31a.10",
+  "end": "Eruvin.31b.7"
+ },
+ "voices": [
+  {
+   "id": "stam_31b",
+   "kind": "stam"
+  },
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishna",
+   "gloss_en": "The Mishnah permits second tithe and sacred property after redemption.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "eruv_bemaaser_sheni_vehekdesh_shenifdu"
+    ]
+   },
+   "locus": "Eruvin.31a.10",
+   "daf": "31a",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_principal",
+   "gloss_en": "The case is one who paid the principal but not the added fifth.",
+   "content": {
+    "pred": "okimta",
+    "args": [
+     "maaser_sheni_vehekdesh_shenifdu",
+     "natan_keren_velo_chomesh"
+    ]
+   },
+   "locus": "Eruvin.31b.7",
+   "daf": "31b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_fifth",
+   "gloss_en": "The fifth does not hold up the redemption.",
+   "content": {
+    "pred": "not_required",
+    "args": [
+     "chalut_pidyon",
+     "natan_chomesh"
+    ]
+   },
+   "locus": "Eruvin.31b.7",
+   "daf": "31b",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_mishna",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.31a.10",
+   "daf": "31a",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam_31b",
+   "prop": "p_principal",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.31b.7",
+   "daf": "31b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "stam_31b",
+   "prop": "p_fifth",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.31b.7",
+   "daf": "31b",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_31b_pidyon_bli_chomesh.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishna",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The Mishnah permits second tithe and sacred property after redemption.",
+    "locus": "Eruvin.31a.10",
+    "daf": "31a",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "eruv_bemaaser_sheni_vehekdesh_shenifdu"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_principal",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The case is one who paid the principal but not the added fifth.",
+    "locus": "Eruvin.31b.7",
+    "daf": "31b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "okimta",
+      "args": [
+       "maaser_sheni_vehekdesh_shenifdu",
+       "natan_keren_velo_chomesh"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_fifth",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The fifth does not hold up the redemption.",
+    "locus": "Eruvin.31b.7",
+    "daf": "31b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "not_required",
+      "args": [
+       "chalut_pidyon",
+       "natan_chomesh"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_31b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 31b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_mishna",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_31b",
+    "target": "prop:p_principal",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_31b",
+    "target": "prop:p_fifth",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

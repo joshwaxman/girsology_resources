@@ -1,0 +1,269 @@
+{
+ "sugya": "eruvin_72a_chamesh_chavurot_betraklin",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.72a.5",
+  "end": "Eruvin.72a.6"
+ },
+ "voices": [
+  {
+   "id": "beit_shammai",
+   "kind": "school"
+  },
+  {
+   "id": "beit_hillel",
+   "kind": "school"
+  },
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_shammai_each",
+   "gloss_en": "Beit Shammai require each group to contribute an eruv.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "chamesh_chavurot_betraklin",
+     "eiruv_lekol_chavura"
+    ]
+   },
+   "locus": "Eruvin.72a.5",
+   "daf": "72a",
+   "sentenceId": 4
+  },
+  {
+   "id": "p_hillel_one",
+   "gloss_en": "Beit Hillel require one for all.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "chamesh_chavurot_betraklin",
+     "eiruv_echad_lekulan"
+    ]
+   },
+   "locus": "Eruvin.72a.5",
+   "daf": "72a",
+   "sentenceId": 4
+  },
+  {
+   "id": "p_rooms_agree",
+   "gloss_en": "They agree each group needs an eruv when some occupy rooms or upper stories.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "miktzatan_bechadarim_o_aliyot",
+     "eiruv_lekol_chavura"
+    ]
+   },
+   "locus": "Eruvin.72a.6",
+   "daf": "72a",
+   "sentenceId": 5
+  }
+ ],
+ "commits": [
+  {
+   "holder": "beit_shammai",
+   "prop": "p_shammai_each",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.72a.5",
+   "daf": "72a",
+   "sentenceId": 4
+  },
+  {
+   "holder": "beit_hillel",
+   "prop": "p_hillel_one",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.72a.5",
+   "daf": "72a",
+   "sentenceId": 4
+  },
+  {
+   "holder": "mishnah",
+   "prop": "p_rooms_agree",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.72a.6",
+   "daf": "72a",
+   "sentenceId": 5
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "dis_hall",
+   "topic": "chamesh_chavurot_betraklin",
+   "parties": [
+    "beit_shammai",
+    "beit_hillel"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_72a_chamesh_chavurot_betraklin.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_shammai_each",
+    "type": "prop",
+    "label_he": "בית שמאי אומרים עירוב לכל חבורה וחבורה",
+    "label_en": "Beit Shammai require each group to contribute an eruv.",
+    "locus": "Eruvin.72a.5",
+    "daf": "72a",
+    "sentenceId": 4,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "chamesh_chavurot_betraklin",
+       "eiruv_lekol_chavura"
+      ]
+     }
+    },
+    "skel": [
+     29,
+     61
+    ]
+   },
+   {
+    "id": "prop:p_hillel_one",
+    "type": "prop",
+    "label_he": "בית הלל אומרים עירוב אחד לכולן",
+    "label_en": "Beit Hillel require one for all.",
+    "locus": "Eruvin.72a.5",
+    "daf": "72a",
+    "sentenceId": 4,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "chamesh_chavurot_betraklin",
+       "eiruv_echad_lekulan"
+      ]
+     }
+    },
+    "skel": [
+     62,
+     87
+    ]
+   },
+   {
+    "id": "prop:p_rooms_agree",
+    "type": "prop",
+    "label_he": "ומודים בזמן שמקצתן שרויין בחדרים או בעליות שהן צריכין עירוב לכל חבורה וחבורה",
+    "label_en": "They agree each group needs an eruv when some occupy rooms or upper stories.",
+    "locus": "Eruvin.72a.6",
+    "daf": "72a",
+    "sentenceId": 5,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "miktzatan_bechadarim_o_aliyot",
+       "eiruv_lekol_chavura"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     64
+    ]
+   },
+   {
+    "id": "dispute:dis_hall",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "chamesh chavurot betraklin",
+    "data": {
+     "topic": "chamesh_chavurot_betraklin"
+    }
+   },
+   {
+    "id": "voice:beit_hillel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit hillel",
+    "data": {
+     "kind": "school"
+    }
+   },
+   {
+    "id": "voice:beit_shammai",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit shammai",
+    "data": {
+     "kind": "school"
+    }
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:dis_hall",
+    "target": "voice:beit_shammai",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:dis_hall",
+    "target": "voice:beit_hillel",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:beit_shammai",
+    "target": "prop:p_shammai_each",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:beit_hillel",
+    "target": "prop:p_hillel_one",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_rooms_agree",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

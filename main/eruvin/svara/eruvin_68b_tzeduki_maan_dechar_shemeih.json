@@ -1,0 +1,172 @@
+{
+ "sugya": "eruvin_68b_tzeduki_maan_dechar_shemeih",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.68b.14",
+  "end": "Eruvin.68b.14"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "rabban_gamliel",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_tzeduki_maaseh",
+   "gloss_en": "Rabban Gamliel says a Sadducee lived with them.",
+   "content": {
+    "pred": "narrative_event",
+    "args": [
+     "maaseh_tzeduki_shehaya_dar_imanu"
+    ]
+   },
+   "locus": "Eruvin.68b.14",
+   "daf": "68b",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_why_tzeduki",
+   "gloss_en": "The stam asks who mentioned the Sadducee.",
+   "content": {
+    "pred": "asks_about",
+    "args": [
+     "stam",
+     "hazkarat_tzeduki_bamishnah"
+    ]
+   },
+   "locus": "Eruvin.68b.14",
+   "daf": "68b",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "rabban_gamliel",
+   "prop": "p_tzeduki_maaseh",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.68b.14",
+   "daf": "68b",
+   "sentenceId": 13
+  },
+  {
+   "holder": "stam",
+   "prop": "p_why_tzeduki",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Eruvin.68b.14",
+   "daf": "68b",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_68b_tzeduki_maan_dechar_shemeih.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_tzeduki_maaseh",
+    "type": "prop",
+    "label_he": "מַעֲשֶׂה בְּצַדּוּקִי אֶחָד שֶׁהָיָה דָּר עִמָּנוּ",
+    "label_en": "Rabban Gamliel says a Sadducee lived with them.",
+    "locus": "Eruvin.68b.14",
+    "daf": "68b",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "narrative_event",
+      "args": [
+       "maaseh_tzeduki_shehaya_dar_imanu"
+      ]
+     }
+    },
+    "skel": [
+     12,
+     35
+    ]
+   },
+   {
+    "id": "prop:p_why_tzeduki",
+    "type": "prop",
+    "label_he": "צַדּוּקִי מַאן דְּכַר שְׁמֵיהּ",
+    "label_en": "The stam asks who mentioned the Sadducee.",
+    "locus": "Eruvin.68b.14",
+    "daf": "68b",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "asks_about",
+      "args": [
+       "stam",
+       "hazkarat_tzeduki_bamishnah"
+      ]
+     }
+    },
+    "skel": [
+     35,
+     50
+    ]
+   },
+   {
+    "id": "voice:rabban_gamliel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rabban gamliel",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:rabban_gamliel",
+    "target": "prop:p_tzeduki_maaseh",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_why_tzeduki",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

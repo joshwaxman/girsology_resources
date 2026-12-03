@@ -1,0 +1,204 @@
+{
+ "sugya": "eruvin_35a_nisraf_teruma_venitmet",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.35a.11",
+  "end": "Eruvin.35a.20"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_burn",
+   "gloss_en": "An eruv that burned before dark is invalid.",
+   "content": {
+    "pred": "pasul",
+    "args": [
+     "eruv_senisraf_mibeod_yom"
+    ]
+   },
+   "locus": "Eruvin.35a.11",
+   "daf": "35a",
+   "sentenceId": 10
+  },
+  {
+   "id": "p_terumah",
+   "gloss_en": "A terumah eruv that became impure before dark is invalid.",
+   "content": {
+    "pred": "pasul",
+    "args": [
+     "eruv_terumah_shenitmet_mibeod_yom"
+    ]
+   },
+   "locus": "Eruvin.35a.11",
+   "daf": "35a",
+   "sentenceId": 10
+  },
+  {
+   "id": "p_why_both",
+   "gloss_en": "Why does the mishnah teach both burning and the terumah that became impure?",
+   "content": null,
+   "locus": "Eruvin.35a.20",
+   "daf": "35a",
+   "sentenceId": 19
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah",
+   "prop": "p_burn",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.35a.11",
+   "daf": "35a",
+   "sentenceId": 10
+  },
+  {
+   "holder": "mishnah",
+   "prop": "p_terumah",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.35a.11",
+   "daf": "35a",
+   "sentenceId": 10
+  },
+  {
+   "holder": "stam",
+   "prop": "p_why_both",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Eruvin.35a.20",
+   "daf": "35a",
+   "sentenceId": 19
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_35a_nisraf_teruma_venitmet.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_burn",
+    "type": "prop",
+    "label_he": "או נשרף ... מבעוד יום אינו עירוב",
+    "label_en": "An eruv that burned before dark is invalid.",
+    "locus": "Eruvin.35a.11",
+    "daf": "35a",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "pasul",
+      "args": [
+       "eruv_senisraf_mibeod_yom"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_terumah",
+    "type": "prop",
+    "label_he": "תרומה ונטמאת מבעוד יום אינו עירוב",
+    "label_en": "A terumah eruv that became impure before dark is invalid.",
+    "locus": "Eruvin.35a.11",
+    "daf": "35a",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "pasul",
+      "args": [
+       "eruv_terumah_shenitmet_mibeod_yom"
+      ]
+     }
+    },
+    "skel": [
+     33,
+     61
+    ]
+   },
+   {
+    "id": "prop:p_why_both",
+    "type": "prop",
+    "label_he": "או נשרף תרומה ונטמאת למה לי",
+    "label_en": "Why does the mishnah teach both burning and the terumah that became impure?",
+    "locus": "Eruvin.35a.20",
+    "daf": "35a",
+    "sentenceId": 19,
+    "data": {},
+    "skel": [
+     0,
+     22
+    ]
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_burn",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_terumah",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_why_both",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

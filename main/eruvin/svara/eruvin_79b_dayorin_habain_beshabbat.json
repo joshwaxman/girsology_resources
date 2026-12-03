@@ -1,0 +1,1100 @@
+{
+ "sugya": "eruvin_79b_dayorin_habain_beshabbat",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.79a.12",
+  "end": "Eruvin.79b.5"
+ },
+ "voices": [
+  {
+   "id": "stam_79b",
+   "kind": "stam"
+  },
+  {
+   "id": "baraita_matben",
+   "kind": "baraita"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_reduced",
+   "gloss_en": "If the hay was reduced below ten handbreadths, both residents may no longer carry.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "nitmaet_teven_measara_tefachim",
+     "shneihem_asurin"
+    ]
+   },
+   "locus": "Eruvin.79a.12",
+   "daf": "79a",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_new_residents",
+   "gloss_en": "Can we infer that the arrival of residents on Shabbat can prohibit the residents already there?",
+   "content": null,
+   "locus": "Eruvin.79b.4",
+   "daf": "79b",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_already_reduced",
+   "gloss_en": "The hay may already have been reduced before Shabbat began.",
+   "content": null,
+   "locus": "Eruvin.79b.5",
+   "daf": "79b",
+   "sentenceId": 4
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_matben",
+   "prop": "p_reduced",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.79a.12",
+   "daf": "79a",
+   "sentenceId": 11
+  },
+  {
+   "holder": "stam_79b",
+   "prop": "p_new_residents",
+   "stance": "entertain",
+   "ctx": "hyp(h_new_residents)",
+   "locus": "Eruvin.79b.4",
+   "daf": "79b",
+   "sentenceId": 3
+  },
+  {
+   "holder": "stam_79b",
+   "prop": "p_already_reduced",
+   "stance": "entertain",
+   "ctx": "actual",
+   "locus": "Eruvin.79b.5",
+   "daf": "79b",
+   "sentenceId": 4
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [
+  {
+   "id": "sup_baraita",
+   "kind": "dika_nami",
+   "for": "p_new_residents",
+   "by": "stam_79b",
+   "source": "p_reduced",
+   "gloss_en": "The baraita bars both sides once the separating height is lost and so appears to bar new sharing on Shabbat.",
+   "status": "live",
+   "deflected_by": [],
+   "locus": "Eruvin.79b.4",
+   "daf": "79b",
+   "sentenceId": 3
+  }
+ ],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "h_new_residents",
+   "assumes": "p_new_residents",
+   "verdict": "abandoned",
+   "opened_by": "stam_79b",
+   "discharge_locus": "Eruvin.79b.5",
+   "discharge_concludes": null,
+   "entails_identity": null,
+   "quarantined": [
+    "p_new_residents"
+   ],
+   "locus": "Eruvin.79b.4",
+   "daf": "79b",
+   "sentenceId": 3
+  }
+ ],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_already_reduced",
+   "against": "p_new_residents",
+   "kind": "svara",
+   "by": "stam_79b",
+   "source": "p_already_reduced",
+   "gloss_en": "An earlier loss of the partition would explain the baraita without deciding whether residents arriving during Shabbat can prohibit.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Eruvin.79b.5",
+   "daf": "79b",
+   "sentenceId": 4
+  }
+ ],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "support_sup_baraita",
+   "kind": "support",
+   "subject": "p_new_residents",
+   "label_en": "What stands in support of this position?",
+   "goal_display": "supported_by(p_new_residents, source(sup_baraita))",
+   "verdict": "answers",
+   "answers": [
+    {}
+   ],
+   "tree": {
+    "node": "query",
+    "children": [
+     {
+      "node": "supported_by(p_new_residents,source(sup_baraita))",
+      "gloss_en": "Can we infer that the arrival of residents on Shabbat can prohibit the residents already there?",
+      "sentenceRef": {
+       "daf": "79b",
+       "sentenceId": 3
+      },
+      "children": [
+       {
+        "node": "live_support(p_new_residents,sup_baraita)",
+        "gloss_en": "Can we infer that the arrival of residents on Shabbat can prohibit the residents already there?",
+        "sentenceRef": {
+         "daf": "79b",
+         "sentenceId": 3
+        },
+        "children": [
+         {
+          "node": "support(p_new_residents,sup_baraita)",
+          "gloss_en": "Can we infer that the arrival of residents on Shabbat can prohibit the residents already there?",
+          "sentenceRef": {
+           "daf": "79b",
+           "sentenceId": 3
+          }
+         },
+         {
+          "node": "not support_dead(sup_baraita)",
+          "gloss_en": "The baraita bars both sides once the separating height is lost and so appears to bar new sharing on Shabbat.",
+          "sentenceRef": {
+           "daf": "79b",
+           "sentenceId": 3
+          },
+          "children": [
+           {
+            "node": "not support_deflected(sup_baraita,Z1)",
+            "gloss_en": "The baraita bars both sides once the separating height is lost and so appears to bar new sharing on Shabbat.",
+            "sentenceRef": {
+             "daf": "79b",
+             "sentenceId": 3
+            }
+           }
+          ]
+         },
+         {
+          "node": "not withdrawn(sup_baraita)",
+          "gloss_en": "The baraita bars both sides once the separating height is lost and so appears to bar new sharing on Shabbat.",
+          "sentenceRef": {
+           "daf": "79b",
+           "sentenceId": 3
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "node": "o_nmr_check",
+      "children": [
+       {
+        "node": "not o_chk_1",
+        "children": [
+         {
+          "node": "not unjustified_collapse(B | {B ∉ [ctl_frame_c1,ctl_frame_c2,ctl_frame_c3]})",
+          "children": [
+           {
+            "node": "not collapses(B | {B ∉ [ctl_frame_c1,ctl_frame_c2,ctl_frame_c3]},C2,D2)",
+            "children": [
+             {
+              "node": "not dispute(B | {B ∉ [ctl_frame_c1,ctl_frame_c2,ctl_frame_c3]},C)"
+             },
+             {
+              "node": "not dispute(B | {B ∉ [ctl_frame_c1,ctl_frame_c2,ctl_frame_c3]},D)"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "node": "not unjustified_collapse(ctl_frame_c1)",
+          "children": [
+           {
+            "node": "not collapses(ctl_frame_c1,Q1 | {Q1 ∉ [ctl_col_a,ctl_col_b]},E2)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,E | {E ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "dispute(ctl_frame_c1,ctl_topic_c1)"
+             },
+             {
+              "node": "not party(ctl_frame_c1,Q1 | {Q1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,F | {F ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "not party(ctl_frame_c1,Q1 | {Q1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_a,R1 | {R1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,G | {G ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "party(ctl_frame_c1,ctl_col_a)"
+             },
+             {
+              "node": "not party(ctl_frame_c1,R1 | {R1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,H | {H ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "not party(ctl_frame_c1,R1 | {R1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_a,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,I | {I ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,J | {J ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_a,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,K | {K ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "party(ctl_frame_c1,ctl_col_b)"
+             },
+             {
+              "node": "not position_identity(ctl_frame_c1,ctl_col_a,ctl_col_b)"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,L | {L ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "not position_identity(ctl_frame_c1,ctl_col_b,ctl_col_a)"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_b,S1 | {S1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,M | {M ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c1,S1 | {S1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,N | {N ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c1,S1 | {S1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_b,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,O | {O ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(not position_identity(ctl_frame_c1,ctl_col_b,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,P | {P ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(not position_identity(ctl_frame_c1,ctl_col_a,ctl_col_b))"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_b,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,Q | {Q ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,R | {R ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "node": "not unjustified_collapse(ctl_frame_c2)",
+          "children": [
+           {
+            "node": "not collapses(ctl_frame_c2,T1 | {T1 ∉ [ctl_col_a,ctl_col_b]},F2)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,S | {S ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "dispute(ctl_frame_c2,ctl_topic_c2)"
+             },
+             {
+              "node": "not party(ctl_frame_c2,T1 | {T1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,T | {T ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "not party(ctl_frame_c2,T1 | {T1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_a,U1 | {U1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,U | {U ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "party(ctl_frame_c2,ctl_col_a)"
+             },
+             {
+              "node": "not party(ctl_frame_c2,U1 | {U1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,V | {V ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "not party(ctl_frame_c2,U1 | {U1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_a,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,W | {W ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,X | {X ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_a,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,Y | {Y ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "party(ctl_frame_c2,ctl_col_b)"
+             },
+             {
+              "node": "not position_identity(ctl_frame_c2,ctl_col_a,ctl_col_b)",
+              "children": [
+               {
+                "node": "not ctl_col_assumed",
+                "children": [
+                 {
+                  "node": "ctl_col_concl",
+                  "children": [
+                   {
+                    "node": "chs(not ctl_col_assumed)"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,Z | {Z ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "not position_identity(ctl_frame_c2,ctl_col_b,ctl_col_a)"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_b,V1 | {V1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,A1 | {A1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c2,V1 | {V1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,B1 | {B1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c2,V1 | {V1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_b,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,C1 | {C1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(not position_identity(ctl_frame_c2,ctl_col_b,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,D1 | {D1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(not position_identity(ctl_frame_c2,ctl_col_a,ctl_col_b))"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_b,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,E1 | {E1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,F1 | {F1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "node": "not unjustified_collapse(ctl_frame_c3)",
+          "children": [
+           {
+            "node": "not collapses(ctl_frame_c3,W1 | {W1 ∉ [ctl_col_a,ctl_col_b]},G2)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,G1 | {G1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "dispute(ctl_frame_c3,ctl_topic_c3)"
+             },
+             {
+              "node": "not party(ctl_frame_c3,W1 | {W1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,H1 | {H1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "not party(ctl_frame_c3,W1 | {W1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c3,ctl_col_a,X1 | {X1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,I1 | {I1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "party(ctl_frame_c3,ctl_col_a)"
+             },
+             {
+              "node": "not party(ctl_frame_c3,X1 | {X1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,J1 | {J1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "not party(ctl_frame_c3,X1 | {X1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c3,ctl_col_a,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,K1 | {K1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,L1 | {L1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             }
+            ]
+           },
+           {
+            "node": "collapses(ctl_frame_c3,ctl_col_a,ctl_col_b)",
+            "children": [
+             {
+              "node": "dispute(ctl_frame_c3,ctl_topic_c3)"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "party(ctl_frame_c3,ctl_col_b)"
+             },
+             {
+              "node": "position_identity(ctl_frame_c3,ctl_col_a,ctl_col_b)"
+             }
+            ]
+           },
+           {
+            "node": "redundancy_justified(ctl_frame_c3)"
+           },
+           {
+            "node": "not collapses(ctl_frame_c3,ctl_col_b,Y1 | {Y1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,M1 | {M1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c3,Y1 | {Y1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,N1 | {N1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c3,Y1 | {Y1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "collapses(ctl_frame_c3,ctl_col_b,ctl_col_a)",
+            "children": [
+             {
+              "node": "dispute(ctl_frame_c3,ctl_topic_c3)"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "proved(position_identity(ctl_frame_c3,ctl_col_a,ctl_col_b))"
+             }
+            ]
+           },
+           {
+            "node": "proved(redundancy_justified(ctl_frame_c3))"
+           },
+           {
+            "node": "not collapses(ctl_frame_c3,ctl_col_b,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,O1 | {O1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,P1 | {P1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "node": "not o_chk_2",
+        "children": [
+         {
+          "node": "not verdict(A2 | {A2 ∉ [ctl_q_teiku]},teiku)"
+         },
+         {
+          "node": "verdict(ctl_q_teiku,teiku)"
+         },
+         {
+          "node": "not permitted(ctl_q_teiku)"
+         }
+        ]
+       },
+       {
+        "node": "not o_chk_3",
+        "children": [
+         {
+          "node": "not verdict(B2 | {B2 ∉ [ctl_q_teiku]},teiku)"
+         },
+         {
+          "node": "proved(verdict(ctl_q_teiku,teiku))"
+         },
+         {
+          "node": "not ¬ permitted(ctl_q_teiku)"
+         }
+        ]
+       },
+       {
+        "node": "not o_chk_4",
+        "children": [
+         {
+          "node": "not ¬ permitted(A | {A ∉ [ctl_q_no]})"
+         },
+         {
+          "node": "¬ permitted(ctl_q_no)"
+         },
+         {
+          "node": "not permitted(ctl_q_no)."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "kb": "svara/eruvin_79b_dayorin_habain_beshabbat.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_reduced",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "If the hay was reduced below ten handbreadths, both residents may no longer carry.",
+    "locus": "Eruvin.79a.12",
+    "daf": "79a",
+    "sentenceId": 11,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "nitmaet_teven_measara_tefachim",
+       "shneihem_asurin"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_new_residents",
+    "type": "prop",
+    "label_he": "שמע מינה דיורין הבאין בשבת אסורין",
+    "label_en": "Can we infer that the arrival of residents on Shabbat can prohibit the residents already there?",
+    "locus": "Eruvin.79b.4",
+    "daf": "79b",
+    "sentenceId": 3,
+    "data": {},
+    "skel": [
+     11,
+     39
+    ]
+   },
+   {
+    "id": "prop:p_already_reduced",
+    "type": "prop",
+    "label_he": "דלמא דאימעט מאתמול",
+    "label_en": "The hay may already have been reduced before Shabbat began.",
+    "locus": "Eruvin.79b.5",
+    "daf": "79b",
+    "sentenceId": 4,
+    "data": {},
+    "skel": [
+     0,
+     16
+    ]
+   },
+   {
+    "id": "objection:obj_already_reduced",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "An earlier loss of the partition would explain the baraita without deciding whether residents arriv…",
+    "locus": "Eruvin.79b.5",
+    "daf": "79b",
+    "sentenceId": 4,
+    "data": {
+     "kind": "svara",
+     "by": "stam_79b",
+     "source": "p_already_reduced",
+     "state": "live"
+    }
+   },
+   {
+    "id": "hypothesis:h_new_residents",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: Can we infer that the arrival of residents on Shabbat can prohibit the residents already t…",
+    "locus": "Eruvin.79b.4",
+    "daf": "79b",
+    "sentenceId": 3,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_79b",
+     "discharge_locus": "Eruvin.79b.5"
+    }
+   },
+   {
+    "id": "support:sup_baraita",
+    "type": "support",
+    "label_he": "דיקא נמי",
+    "label_en": "The baraita bars both sides once the separating height is lost and so appears to bar new sharing on…",
+    "locus": "Eruvin.79b.4",
+    "daf": "79b",
+    "sentenceId": 3,
+    "data": {
+     "kind": "dika_nami",
+     "status": "live",
+     "by": "stam_79b",
+     "source": "p_reduced"
+    }
+   },
+   {
+    "id": "voice:baraita_matben",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita matben",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:stam_79b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 79b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_already_reduced",
+    "target": "prop:p_new_residents",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam_79b",
+    "target": "objection:obj_already_reduced",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_already_reduced",
+    "target": "prop:p_already_reduced",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_new_residents",
+    "target": "prop:p_new_residents",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_79b",
+    "target": "hypothesis:h_new_residents",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:baraita_matben",
+    "target": "prop:p_reduced",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_79b",
+    "target": "prop:p_new_residents",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_new_residents)"
+   },
+   {
+    "source": "voice:stam_79b",
+    "target": "prop:p_already_reduced",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain"
+   },
+   {
+    "source": "support:sup_baraita",
+    "target": "prop:p_new_residents",
+    "type": "supports",
+    "regime": "evidence",
+    "status": "live"
+   },
+   {
+    "source": "voice:stam_79b",
+    "target": "support:sup_baraita",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "support:sup_baraita",
+    "target": "prop:p_reduced",
+    "type": "cites",
+    "regime": "structural"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

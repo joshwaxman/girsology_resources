@@ -1,0 +1,243 @@
+{
+ "sugya": "eruvin_14a_kora_akuma",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.13b.17",
+  "end": "Eruvin.14a.17"
+ },
+ "voices": [
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "r_zeira",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_bent",
+   "gloss_en": "Treat a bent beam as if it were straight.",
+   "content": null,
+   "locus": "Eruvin.13b.17",
+   "daf": "13b",
+   "sentenceId": 16
+  },
+  {
+   "id": "p_remove_bend",
+   "gloss_en": "For a bend outside the alley, above twenty cubits, or below ten handbreadths, disregard the bend. If the gap left is less than three handbreadths, no other beam is needed. Otherwise another is needed.",
+   "content": null,
+   "locus": "Eruvin.14a.16",
+   "daf": "14a",
+   "sentenceId": 15
+  },
+  {
+   "id": "p_follow_bend",
+   "gloss_en": "One might take precautions lest use follow the bend beyond the alley.",
+   "content": null,
+   "locus": "Eruvin.14a.17",
+   "daf": "14a",
+   "sentenceId": 16
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah",
+   "prop": "p_bent",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.13b.17",
+   "daf": "13b",
+   "sentenceId": 16
+  },
+  {
+   "holder": "r_zeira",
+   "prop": "p_remove_bend",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.14a.16",
+   "daf": "14a",
+   "sentenceId": 15
+  },
+  {
+   "holder": "stam",
+   "prop": "p_follow_bend",
+   "stance": "entertain",
+   "ctx": "actual",
+   "locus": "Eruvin.14a.17",
+   "daf": "14a",
+   "sentenceId": 16
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_follow_bend",
+   "assumes": "p_follow_bend",
+   "verdict": "abandoned",
+   "opened_by": "stam",
+   "discharge_locus": "Eruvin.14a.17",
+   "discharge_concludes": "p_remove_bend",
+   "entails_identity": null,
+   "quarantined": [],
+   "locus": "Eruvin.14a.17",
+   "daf": "14a",
+   "sentenceId": 16
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_14a_kora_akuma.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_bent",
+    "type": "prop",
+    "label_he": "עֲקוּמָּה",
+    "label_en": "Treat a bent beam as if it were straight.",
+    "locus": "Eruvin.13b.17",
+    "daf": "13b",
+    "sentenceId": 16,
+    "data": {},
+    "skel": [
+     0,
+     5
+    ]
+   },
+   {
+    "id": "prop:p_remove_bend",
+    "type": "prop",
+    "label_he": "דְּאָמַר רַבִּי זֵירָא",
+    "label_en": "For a bend outside the alley, above twenty cubits, or below ten handbreadths, disregard the bend. I…",
+    "locus": "Eruvin.14a.16",
+    "daf": "14a",
+    "sentenceId": 15,
+    "data": {},
+    "skel": [
+     49,
+     60
+    ]
+   },
+   {
+    "id": "prop:p_follow_bend",
+    "type": "prop",
+    "label_he": "מַהוּ דְּתֵימָא",
+    "label_en": "One might take precautions lest use follow the bend beyond the alley.",
+    "locus": "Eruvin.14a.17",
+    "daf": "14a",
+    "sentenceId": 16,
+    "data": {},
+    "skel": [
+     49,
+     57
+    ]
+   },
+   {
+    "id": "hypothesis:hyp_follow_bend",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: One might take precautions lest use follow the bend beyond the alley.",
+    "locus": "Eruvin.14a.17",
+    "daf": "14a",
+    "sentenceId": 16,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam",
+     "discharge_locus": "Eruvin.14a.17"
+    }
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:r_zeira",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r zeira",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:hyp_follow_bend",
+    "target": "prop:p_follow_bend",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_follow_bend",
+    "target": "prop:p_remove_bend",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_follow_bend",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_bent",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_zeira",
+    "target": "prop:p_remove_bend",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_follow_bend",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

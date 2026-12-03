@@ -1,0 +1,174 @@
+{
+ "sugya": "eruvin_70a_knei_al_menat_lehaknot",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.69b.11",
+  "end": "Eruvin.70a.2"
+ },
+ "voices": [
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_two_no_receive",
+   "gloss_en": "The two may not receive rights.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "shnayim_shelo_eirvu",
+     "ein_notlin_reshut"
+    ]
+   },
+   "locus": "Eruvin.69b.11",
+   "daf": "69b",
+   "sentenceId": 10
+  },
+  {
+   "id": "p_transfer_even",
+   "gloss_en": "Even if told to acquire in order to transfer to the other, he cannot receive.",
+   "content": {
+    "pred": "okimta",
+    "args": [
+     "shnayim_ein_notlin_reshut",
+     "knei_al_menat_lehaknot"
+    ]
+   },
+   "locus": "Eruvin.70a.2",
+   "daf": "70a",
+   "sentenceId": 1
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah",
+   "prop": "p_two_no_receive",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.69b.11",
+   "daf": "69b",
+   "sentenceId": 10
+  },
+  {
+   "holder": "stam",
+   "prop": "p_transfer_even",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.70a.2",
+   "daf": "70a",
+   "sentenceId": 1
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_70a_knei_al_menat_lehaknot.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_two_no_receive",
+    "type": "prop",
+    "label_he": "ואין נוטלין רשות",
+    "label_en": "The two may not receive rights.",
+    "locus": "Eruvin.69b.11",
+    "daf": "69b",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "shnayim_shelo_eirvu",
+       "ein_notlin_reshut"
+      ]
+     }
+    },
+    "skel": [
+     54,
+     68
+    ]
+   },
+   {
+    "id": "prop:p_transfer_even",
+    "type": "prop",
+    "label_he": "לא צריכא אף על גב דאמרי ליה קני על מנת להקנות",
+    "label_en": "Even if told to acquire in order to transfer to the other, he cannot receive.",
+    "locus": "Eruvin.70a.2",
+    "daf": "70a",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "okimta",
+      "args": [
+       "shnayim_ein_notlin_reshut",
+       "knei_al_menat_lehaknot"
+      ]
+     }
+    },
+    "skel": [
+     19,
+     54
+    ]
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_two_no_receive",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_transfer_even",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

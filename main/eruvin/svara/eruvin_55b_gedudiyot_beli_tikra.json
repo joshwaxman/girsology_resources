@@ -1,0 +1,166 @@
+{
+ "sugya": "eruvin_55b_gedudiyot_beli_tikra",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.55b.7",
+  "end": "Eruvin.55b.7"
+ },
+ "voices": [
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  },
+  {
+   "id": "rav_yehuda",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishnah",
+   "gloss_en": "The Mishnah mentions ruins ten handbreadths high for the city's perimeter.",
+   "content": {
+    "pred": "includes",
+    "args": [
+     "ibur_ir",
+     "gedudiyot_gevohot_asara"
+    ]
+   },
+   "locus": "Eruvin.55b.7",
+   "daf": "55b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_ruins",
+   "gloss_en": "Rav Yehuda identifies the ruins as three partitions with no roof.",
+   "content": {
+    "pred": "defined_as",
+    "args": [
+     "gedudiyot",
+     "shalosh_mechitzot_beli_tikra"
+    ]
+   },
+   "locus": "Eruvin.55b.7",
+   "daf": "55b",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_mishnah",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.55b.7",
+   "daf": "55b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "rav_yehuda",
+   "prop": "p_ruins",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.55b.7",
+   "daf": "55b",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_55b_gedudiyot_beli_tikra.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishnah",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The Mishnah mentions ruins ten handbreadths high for the city's perimeter.",
+    "locus": "Eruvin.55b.7",
+    "daf": "55b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "includes",
+      "args": [
+       "ibur_ir",
+       "gedudiyot_gevohot_asara"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_ruins",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Rav Yehuda identifies the ruins as three partitions with no roof.",
+    "locus": "Eruvin.55b.7",
+    "daf": "55b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "defined_as",
+      "args": [
+       "gedudiyot",
+       "shalosh_mechitzot_beli_tikra"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rav_yehuda",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav yehuda",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_mishnah",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_yehuda",
+    "target": "prop:p_ruins",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

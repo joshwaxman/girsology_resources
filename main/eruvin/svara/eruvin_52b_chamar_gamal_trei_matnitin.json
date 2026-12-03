@@ -1,0 +1,153 @@
+{
+ "sugya": "eruvin_52b_chamar_gamal_trei_matnitin",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.52a.7",
+  "end": "Eruvin.52b.3"
+ },
+ "voices": [
+  {
+   "id": "stam_52b",
+   "kind": "stam"
+  },
+  {
+   "id": "r_meir",
+   "kind": "tanna"
+  },
+  {
+   "id": "r_yehuda",
+   "kind": "tanna"
+  },
+  {
+   "id": "rav_sheshet",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_definite",
+   "gloss_en": "One who could make an eiruv but did not is restricted in both directions.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "yachol_learev_velo_erev",
+     "chamar_gamal"
+    ]
+   },
+   "locus": "Eruvin.52a.7",
+   "daf": "52a",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_doubt",
+   "gloss_en": "Rabbi Meir and Rabbi Yehuda already say that a doubtful eiruv restricts movement in both directions.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "safek_eiruv",
+     "chamar_gamal"
+    ]
+   },
+   "locus": "Eruvin.52b.3",
+   "daf": "52b",
+   "sentenceId": 2
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_meir",
+   "prop": "p_definite",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.52a.7",
+   "daf": "52a",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_52b_chamar_gamal_trei_matnitin.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_definite",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "One who could make an eiruv but did not is restricted in both directions.",
+    "locus": "Eruvin.52a.7",
+    "daf": "52a",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "yachol_learev_velo_erev",
+       "chamar_gamal"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_doubt",
+    "type": "prop",
+    "label_he": "ספק רבי מאיר ורבי יהודה אומרים הרי זה חמר גמל",
+    "label_en": "Rabbi Meir and Rabbi Yehuda already say that a doubtful eiruv restricts movement in both directions.",
+    "locus": "Eruvin.52b.3",
+    "daf": "52b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "safek_eiruv",
+       "chamar_gamal"
+      ]
+     }
+    },
+    "skel": [
+     39,
+     75
+    ]
+   },
+   {
+    "id": "voice:r_meir",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r meir",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:r_meir",
+    "target": "prop:p_definite",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

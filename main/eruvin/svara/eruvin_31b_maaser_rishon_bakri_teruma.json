@@ -1,0 +1,394 @@
+{
+ "sugya": "eruvin_31b_maaser_rishon_bakri_teruma",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.31b.9",
+  "end": "Eruvin.31b.10"
+ },
+ "voices": [
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "rav_pappa",
+   "kind": "amora"
+  },
+  {
+   "id": "abaye",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_maaser",
+   "gloss_en": "First tithe whose teruma was not removed may not be used for an eiruv.",
+   "content": {
+    "pred": "asur",
+    "args": [
+     "eiruv_bemaaser_rishon_belo_teruma"
+    ]
+   },
+   "locus": "Eruvin.31b.9",
+   "daf": "31b",
+   "sentenceId": 8
+  },
+  {
+   "id": "p_kri",
+   "gloss_en": "The Levite took the first tithe from the pile before teruma gedola and then removed only terumat maaser.",
+   "content": {
+    "pred": "applies_to",
+    "args": [
+     "issur_eiruv_bemaaser_rishon_belo_teruma",
+     "maaser_rishon_shehikdimo_bakri"
+    ]
+   },
+   "locus": "Eruvin.31b.9",
+   "daf": "31b",
+   "sentenceId": 8
+  },
+  {
+   "id": "p_pappa",
+   "gloss_en": "One might apply Rav Pappa’s suggested exemption from teruma gedola to this first tithe.",
+   "content": {
+    "pred": "not_requires",
+    "args": [
+     "maaser_rishon_shehikdimo_bakri",
+     "teruma_gedola"
+    ]
+   },
+   "locus": "Eruvin.31b.10",
+   "daf": "31b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_abaye",
+   "gloss_en": "The Mishnah instead follows Abaye’s reply that teruma gedola is required when the Levite takes from the pile.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "maaser_rishon_shehikdimo_bakri",
+     "teruma_gedola"
+    ]
+   },
+   "locus": "Eruvin.31b.10",
+   "daf": "31b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_peshita",
+   "gloss_en": "What does the Mishnah teach if this exclusion is already obvious?",
+   "content": null,
+   "locus": "Eruvin.31b.9",
+   "daf": "31b",
+   "sentenceId": 8
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_maaser",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.31b.9",
+   "daf": "31b",
+   "sentenceId": 8
+  },
+  {
+   "holder": "stam",
+   "prop": "p_kri",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.31b.9",
+   "daf": "31b",
+   "sentenceId": 8
+  },
+  {
+   "holder": "stam",
+   "prop": "p_pappa",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_pappa)",
+   "locus": "Eruvin.31b.10",
+   "daf": "31b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam",
+   "prop": "p_abaye",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.31b.10",
+   "daf": "31b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam",
+   "prop": "p_peshita",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Eruvin.31b.9",
+   "daf": "31b",
+   "sentenceId": 8
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [
+  {
+   "reporter": "stam",
+   "subject": "abaye",
+   "prop": "p_abaye",
+   "locus": "Eruvin.31b.10",
+   "daf": "31b",
+   "sentenceId": 9
+  }
+ ],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_pappa",
+   "assumes": "p_pappa",
+   "verdict": "abandoned",
+   "opened_by": null,
+   "discharge_locus": "Eruvin.31b.10",
+   "discharge_concludes": "p_abaye",
+   "entails_identity": null,
+   "quarantined": [
+    "p_pappa"
+   ]
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "split_abaye",
+   "kind": "attribution",
+   "subject": "abaye",
+   "label_en": "What does abaye hold? (by transmitting tradition)",
+   "goal_display": "split_attribution(abaye, P1, P2)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null
+  }
+ ],
+ "kb": "svara/eruvin_31b_maaser_rishon_bakri_teruma.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_maaser",
+    "type": "prop",
+    "label_he": "וְלֹא בְּמַעֲשֵׂר רִאשׁוֹן שֶׁלֹּא נִטְּלָה תְּרוּמָתוֹ",
+    "label_en": "First tithe whose teruma was not removed may not be used for an eiruv.",
+    "locus": "Eruvin.31b.9",
+    "daf": "31b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "asur",
+      "args": [
+       "eiruv_bemaaser_rishon_belo_teruma"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     26
+    ]
+   },
+   {
+    "id": "prop:p_kri",
+    "type": "prop",
+    "label_he": "שֶׁהִקְדִּימוֹ בִּכְרִי, וְנִטְּלָה מִמֶּנּוּ תְּרוּמַת מַעֲשֵׂר וְלֹא נִטְּלָה מִמֶּנּוּ תְּרוּמָה גְּדוֹלָה",
+    "label_en": "The Levite took the first tithe from the pile before teruma gedola and then removed only terumat ma…",
+    "locus": "Eruvin.31b.9",
+    "daf": "31b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "applies_to",
+      "args": [
+       "issur_eiruv_bemaaser_rishon_belo_teruma",
+       "maaser_rishon_shehikdimo_bakri"
+      ]
+     }
+    },
+    "skel": [
+     38,
+     88
+    ]
+   },
+   {
+    "id": "prop:p_pappa",
+    "type": "prop",
+    "label_he": "מַהוּ דְּתֵימָא כְּדַאֲמַר לֵיהּ רַב פָּפָּא לְאַבָּיֵי",
+    "label_en": "One might apply Rav Pappa’s suggested exemption from teruma gedola to this first tithe.",
+    "locus": "Eruvin.31b.10",
+    "daf": "31b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "not_requires",
+      "args": [
+       "maaser_rishon_shehikdimo_bakri",
+       "teruma_gedola"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     26
+    ]
+   },
+   {
+    "id": "prop:p_abaye",
+    "type": "prop",
+    "label_he": "קָא מַשְׁמַע לַן כִּדְשַׁנִּי לֵיהּ",
+    "label_en": "The Mishnah instead follows Abaye’s reply that teruma gedola is required when the Levite takes from…",
+    "locus": "Eruvin.31b.10",
+    "daf": "31b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "maaser_rishon_shehikdimo_bakri",
+       "teruma_gedola"
+      ]
+     }
+    },
+    "skel": [
+     26,
+     42
+    ]
+   },
+   {
+    "id": "prop:p_peshita",
+    "type": "prop",
+    "label_he": "פְּשִׁיטָא",
+    "label_en": "What does the Mishnah teach if this exclusion is already obvious?",
+    "locus": "Eruvin.31b.9",
+    "daf": "31b",
+    "sentenceId": 8,
+    "data": {},
+    "skel": [
+     26,
+     31
+    ]
+   },
+   {
+    "id": "hypothesis:hyp_pappa",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: One might apply Rav Pappa’s suggested exemption from teruma gedola to this first tithe.",
+    "data": {
+     "verdict": "abandoned",
+     "discharge_locus": "Eruvin.31b.10"
+    }
+   },
+   {
+    "id": "voice:abaye",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "abaye",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:hyp_pappa",
+    "target": "prop:p_pappa",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_pappa",
+    "target": "prop:p_abaye",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_maaser",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_kri",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_pappa",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_pappa)"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_abaye",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_peshita",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_abaye",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "abaye"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

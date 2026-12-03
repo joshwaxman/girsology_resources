@@ -1,0 +1,196 @@
+{
+ "sugya": "eruvin_52a_yotze_leir_vehechziro",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.52a.6",
+  "end": "Eruvin.52a.7"
+ },
+ "voices": [
+  {
+   "id": "r_yehuda",
+   "kind": "tanna"
+  },
+  {
+   "id": "r_meir",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_traveler",
+   "gloss_en": "A traveler who set out for a town and was turned back by a companion may go there, while the other townspeople may not.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "mi_shehetzila_vehechziro_chavero",
+     "hu_mutar_uvnei_ha_ir_asurin"
+    ]
+   },
+   "locus": "Eruvin.52a.6",
+   "daf": "52a",
+   "sentenceId": 5
+  },
+  {
+   "id": "p_chamar",
+   "gloss_en": "One who could make an eiruv and did not has the combined restrictions of both boundaries.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "yachol_learev_velo_erev",
+     "chamar_gamal"
+    ]
+   },
+   "locus": "Eruvin.52a.7",
+   "daf": "52a",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_yehuda",
+   "prop": "p_traveler",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.52a.6",
+   "daf": "52a",
+   "sentenceId": 5
+  },
+  {
+   "holder": "r_meir",
+   "prop": "p_chamar",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.52a.7",
+   "daf": "52a",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "mach_returned",
+   "topic": "yotze_ladir_vehechziro_chavero",
+   "parties": [
+    "r_meir",
+    "r_yehuda"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_52a_yotze_leir_vehechziro.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_traveler",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "A traveler who set out for a town and was turned back by a companion may go there, while the other…",
+    "locus": "Eruvin.52a.6",
+    "daf": "52a",
+    "sentenceId": 5,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "mi_shehetzila_vehechziro_chavero",
+       "hu_mutar_uvnei_ha_ir_asurin"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_chamar",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "One who could make an eiruv and did not has the combined restrictions of both boundaries.",
+    "locus": "Eruvin.52a.7",
+    "daf": "52a",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "yachol_learev_velo_erev",
+       "chamar_gamal"
+      ]
+     }
+    }
+   },
+   {
+    "id": "dispute:mach_returned",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "yotze ladir vehechziro chavero",
+    "data": {
+     "topic": "yotze_ladir_vehechziro_chavero"
+    }
+   },
+   {
+    "id": "voice:r_meir",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r meir",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:r_yehuda",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yehuda",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:mach_returned",
+    "target": "voice:r_meir",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:mach_returned",
+    "target": "voice:r_yehuda",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_yehuda",
+    "target": "prop:p_traveler",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_meir",
+    "target": "prop:p_chamar",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

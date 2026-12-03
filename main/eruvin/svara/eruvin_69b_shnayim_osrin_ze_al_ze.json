@@ -1,0 +1,323 @@
+{
+ "sugya": "eruvin_69b_shnayim_osrin_ze_al_ze",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.69b.11",
+  "end": "Eruvin.69b.19"
+ },
+ "voices": [
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mutual_issur",
+   "gloss_en": "Two prohibit one another.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "shnayim_shelo_eirvu_vekanu_reshut",
+     "osrin_ze_al_ze"
+    ]
+   },
+   "locus": "Eruvin.69b.11",
+   "daf": "69b",
+   "sentenceId": 10
+  },
+  {
+   "id": "p_one_gave_other",
+   "gloss_en": "The novelty is when one then renounces to the other.",
+   "content": {
+    "pred": "okimta",
+    "args": [
+     "mishnah_shnayim_osrin",
+     "hadar_chad_ubatel_lechavrei"
+    ]
+   },
+   "locus": "Eruvin.69b.19",
+   "daf": "69b",
+   "sentenceId": 18
+  },
+  {
+   "id": "p_sharei_hyp",
+   "gloss_en": "Perhaps transfer would now permit.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "bitel_echad_mishnayim_lechavero",
+     "sharei"
+    ]
+   },
+   "locus": "Eruvin.69b.19",
+   "daf": "69b",
+   "sentenceId": 18
+  },
+  {
+   "id": "p_no_valid_renunciation",
+   "gloss_en": "At the time he renounced, he had no permission in this courtyard.",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "bitul_echad_mishnayim_eino_moel",
+     "beidana_debatel_lo_hava_sharei"
+    ]
+   },
+   "locus": "Eruvin.69b.19",
+   "daf": "69b",
+   "sentenceId": 18
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah",
+   "prop": "p_mutual_issur",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.69b.11",
+   "daf": "69b",
+   "sentenceId": 10
+  },
+  {
+   "holder": "stam",
+   "prop": "p_one_gave_other",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.69b.19",
+   "daf": "69b",
+   "sentenceId": 18
+  },
+  {
+   "holder": "stam",
+   "prop": "p_no_valid_renunciation",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.69b.19",
+   "daf": "69b",
+   "sentenceId": 18
+  },
+  {
+   "holder": "stam",
+   "prop": "p_sharei_hyp",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_sharei)",
+   "locus": "Eruvin.69b.19",
+   "daf": "69b",
+   "sentenceId": 18
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_sharei",
+   "assumes": "p_sharei_hyp",
+   "verdict": "abandoned",
+   "opened_by": "stam",
+   "discharge_locus": "Eruvin.69b.19",
+   "discharge_concludes": "p_no_valid_renunciation",
+   "entails_identity": null,
+   "quarantined": [
+    "p_sharei_hyp"
+   ],
+   "locus": "Eruvin.69b.19",
+   "daf": "69b",
+   "sentenceId": 18
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_69b_shnayim_osrin_ze_al_ze.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mutual_issur",
+    "type": "prop",
+    "label_he": "היו שנים אוסרין זה על זה",
+    "label_en": "Two prohibit one another.",
+    "locus": "Eruvin.69b.11",
+    "daf": "69b",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "shnayim_shelo_eirvu_vekanu_reshut",
+       "osrin_ze_al_ze"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     19
+    ]
+   },
+   {
+    "id": "prop:p_one_gave_other",
+    "type": "prop",
+    "label_he": "לא צריכא דהדר חד מינייהו ובטל ליה לחבריה",
+    "label_en": "The novelty is when one then renounces to the other.",
+    "locus": "Eruvin.69b.19",
+    "daf": "69b",
+    "sentenceId": 18,
+    "data": {
+     "content": {
+      "pred": "okimta",
+      "args": [
+       "mishnah_shnayim_osrin",
+       "hadar_chad_ubatel_lechavrei"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_sharei_hyp",
+    "type": "prop",
+    "label_he": "מהו דתימא לישתרי",
+    "label_en": "Perhaps transfer would now permit.",
+    "locus": "Eruvin.69b.19",
+    "daf": "69b",
+    "sentenceId": 18,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "bitel_echad_mishnayim_lechavero",
+       "sharei"
+      ]
+     }
+    },
+    "skel": [
+     58,
+     72
+    ]
+   },
+   {
+    "id": "prop:p_no_valid_renunciation",
+    "type": "prop",
+    "label_he": "קא משמע לן דכיון דבעידנא דבטיל לא הוה ליה שריותא בהאי חצר",
+    "label_en": "At the time he renounced, he had no permission in this courtyard.",
+    "locus": "Eruvin.69b.19",
+    "daf": "69b",
+    "sentenceId": 18,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "bitul_echad_mishnayim_eino_moel",
+       "beidana_debatel_lo_hava_sharei"
+      ]
+     }
+    },
+    "skel": [
+     72,
+     118
+    ]
+   },
+   {
+    "id": "hypothesis:hyp_sharei",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: Perhaps transfer would now permit.",
+    "locus": "Eruvin.69b.19",
+    "daf": "69b",
+    "sentenceId": 18,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam",
+     "discharge_locus": "Eruvin.69b.19"
+    }
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:hyp_sharei",
+    "target": "prop:p_sharei_hyp",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_sharei",
+    "target": "prop:p_no_valid_renunciation",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_sharei",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_mutual_issur",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_one_gave_other",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_no_valid_renunciation",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_sharei_hyp",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_sharei)"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

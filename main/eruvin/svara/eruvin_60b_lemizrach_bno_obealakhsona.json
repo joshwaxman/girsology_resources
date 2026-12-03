@@ -1,0 +1,1136 @@
+{
+ "sugya": "eruvin_60b_lemizrach_bno_obealakhsona",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.60a.19",
+  "end": "Eruvin.60b.5"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "r_yitzchak",
+   "kind": "amora"
+  },
+  {
+   "id": "rava_bar_rav_sheila",
+   "kind": "amora"
+  },
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_home_reading",
+   "gloss_en": "The first reading takes the directions relative to his house.",
+   "content": null,
+   "locus": "Eruvin.60b.2",
+   "daf": "60b",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_reverse_distances",
+   "gloss_en": "The eiruv can be within two thousand cubits while his house is farther away.",
+   "content": null,
+   "locus": "Eruvin.60a.19",
+   "daf": "60a",
+   "sentenceId": 18
+  },
+  {
+   "id": "p_son",
+   "gloss_en": "The directions may instead be relative to his son.",
+   "content": null,
+   "locus": "Eruvin.60b.4",
+   "daf": "60b",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_diagonal",
+   "gloss_en": "Rava bar Rav Sheila keeps the house reading when the house stands diagonally.",
+   "content": null,
+   "locus": "Eruvin.60b.5",
+   "daf": "60b",
+   "sentenceId": 4
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam",
+   "prop": "p_home_reading",
+   "stance": "entertain",
+   "ctx": "actual",
+   "locus": "Eruvin.60b.2",
+   "daf": "60b",
+   "sentenceId": 1
+  },
+  {
+   "holder": "mishnah",
+   "prop": "p_reverse_distances",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.60a.19",
+   "daf": "60a",
+   "sentenceId": 18
+  },
+  {
+   "holder": "r_yitzchak",
+   "prop": "p_son",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.60b.4",
+   "daf": "60b",
+   "sentenceId": 3
+  },
+  {
+   "holder": "rava_bar_rav_sheila",
+   "prop": "p_diagonal",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.60b.5",
+   "daf": "60b",
+   "sentenceId": 4
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_distances",
+   "against": "p_home_reading",
+   "kind": "svara",
+   "by": "stam",
+   "source": "p_reverse_distances",
+   "gloss_en": "How on this reading can he reach the eiruv and yet be more than two thousand cubits from home?",
+   "state": "answered",
+   "withdrawn": false,
+   "answered_by": [
+    {
+     "id": "ans_son",
+     "gloss_en": "Read the directions relative to his son.",
+     "by": "r_yitzchak",
+     "locus": "Eruvin.60b.4",
+     "daf": "60b",
+     "sentenceId": 3
+    },
+    {
+     "id": "ans_diagonal",
+     "gloss_en": "The directions can refer to the house if it stands diagonally.",
+     "by": "rava_bar_rav_sheila",
+     "locus": "Eruvin.60b.5",
+     "daf": "60b",
+     "sentenceId": 4
+    }
+   ],
+   "locus": "Eruvin.60b.3",
+   "daf": "60b",
+   "sentenceId": 2
+  }
+ ],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "answered_obj_distances",
+   "kind": "dialectic",
+   "subject": "obj_distances",
+   "label_en": "Which answer deflected this objection, leaving the position held?",
+   "goal_display": "answered_objection_against(p_home_reading, obj_distances, A)",
+   "verdict": "answers",
+   "answers": [
+    {
+     "A": "ans_son"
+    },
+    {
+     "A": "ans_diagonal"
+    }
+   ],
+   "tree": {
+    "node": "query",
+    "children": [
+     {
+      "node": "answered_objection_against(p_home_reading,obj_distances,ans_son)",
+      "gloss_en": "The first reading takes the directions relative to his house.",
+      "sentenceRef": {
+       "daf": "60b",
+       "sentenceId": 1
+      },
+      "children": [
+       {
+        "node": "objection_against(p_home_reading,obj_distances)",
+        "gloss_en": "The first reading takes the directions relative to his house.",
+        "sentenceRef": {
+         "daf": "60b",
+         "sentenceId": 1
+        }
+       },
+       {
+        "node": "objection_answered(obj_distances,ans_son)",
+        "gloss_en": "Read the directions relative to his son.",
+        "sentenceRef": {
+         "daf": "60b",
+         "sentenceId": 3
+        }
+       }
+      ]
+     },
+     {
+      "node": "o_nmr_check",
+      "children": [
+       {
+        "node": "not o_chk_1",
+        "children": [
+         {
+          "node": "not unjustified_collapse(B | {B ∉ [ctl_frame_c1,ctl_frame_c2,ctl_frame_c3]})",
+          "children": [
+           {
+            "node": "not collapses(B | {B ∉ [ctl_frame_c1,ctl_frame_c2,ctl_frame_c3]},B2,C2)",
+            "children": [
+             {
+              "node": "not dispute(B | {B ∉ [ctl_frame_c1,ctl_frame_c2,ctl_frame_c3]},C)"
+             },
+             {
+              "node": "not dispute(B | {B ∉ [ctl_frame_c1,ctl_frame_c2,ctl_frame_c3]},D)"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "node": "not unjustified_collapse(ctl_frame_c1)",
+          "children": [
+           {
+            "node": "not collapses(ctl_frame_c1,Q1 | {Q1 ∉ [ctl_col_a,ctl_col_b]},D2)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,E | {E ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "dispute(ctl_frame_c1,ctl_topic_c1)"
+             },
+             {
+              "node": "not party(ctl_frame_c1,Q1 | {Q1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,F | {F ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "not party(ctl_frame_c1,Q1 | {Q1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_a,R1 | {R1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,G | {G ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "party(ctl_frame_c1,ctl_col_a)"
+             },
+             {
+              "node": "not party(ctl_frame_c1,R1 | {R1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,H | {H ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "not party(ctl_frame_c1,R1 | {R1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_a,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,I | {I ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,J | {J ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_a,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,K | {K ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "party(ctl_frame_c1,ctl_col_b)"
+             },
+             {
+              "node": "not position_identity(ctl_frame_c1,ctl_col_a,ctl_col_b)"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,L | {L ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "not position_identity(ctl_frame_c1,ctl_col_b,ctl_col_a)"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_b,S1 | {S1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,M | {M ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c1,S1 | {S1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,N | {N ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c1,S1 | {S1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_b,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,O | {O ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(not position_identity(ctl_frame_c1,ctl_col_b,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,P | {P ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_a))"
+             },
+             {
+              "node": "proved(not position_identity(ctl_frame_c1,ctl_col_a,ctl_col_b))"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c1,ctl_col_b,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c1,Q | {Q ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c1,R | {R ∉ [ctl_topic_c1]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c1,ctl_topic_c1))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c1,ctl_col_b))"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "node": "not unjustified_collapse(ctl_frame_c2)",
+          "children": [
+           {
+            "node": "not collapses(ctl_frame_c2,T1 | {T1 ∉ [ctl_col_a,ctl_col_b]},E2)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,S | {S ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "dispute(ctl_frame_c2,ctl_topic_c2)"
+             },
+             {
+              "node": "not party(ctl_frame_c2,T1 | {T1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,T | {T ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "not party(ctl_frame_c2,T1 | {T1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_a,U1 | {U1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,U | {U ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "party(ctl_frame_c2,ctl_col_a)"
+             },
+             {
+              "node": "not party(ctl_frame_c2,U1 | {U1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,V | {V ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "not party(ctl_frame_c2,U1 | {U1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_a,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,W | {W ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,X | {X ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_a,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,Y | {Y ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "party(ctl_frame_c2,ctl_col_b)"
+             },
+             {
+              "node": "not position_identity(ctl_frame_c2,ctl_col_a,ctl_col_b)",
+              "children": [
+               {
+                "node": "not ctl_col_assumed",
+                "children": [
+                 {
+                  "node": "ctl_col_concl",
+                  "children": [
+                   {
+                    "node": "chs(not ctl_col_assumed)"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,Z | {Z ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "not position_identity(ctl_frame_c2,ctl_col_b,ctl_col_a)"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_b,V1 | {V1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,A1 | {A1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c2,V1 | {V1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,B1 | {B1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c2,V1 | {V1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_b,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,C1 | {C1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(not position_identity(ctl_frame_c2,ctl_col_b,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,D1 | {D1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_a))"
+             },
+             {
+              "node": "proved(not position_identity(ctl_frame_c2,ctl_col_a,ctl_col_b))"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c2,ctl_col_b,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c2,E1 | {E1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c2,F1 | {F1 ∉ [ctl_topic_c2]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c2,ctl_topic_c2))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c2,ctl_col_b))"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "node": "not unjustified_collapse(ctl_frame_c3)",
+          "children": [
+           {
+            "node": "not collapses(ctl_frame_c3,W1 | {W1 ∉ [ctl_col_a,ctl_col_b]},F2)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,G1 | {G1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "dispute(ctl_frame_c3,ctl_topic_c3)"
+             },
+             {
+              "node": "not party(ctl_frame_c3,W1 | {W1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,H1 | {H1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "not party(ctl_frame_c3,W1 | {W1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c3,ctl_col_a,X1 | {X1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,I1 | {I1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "party(ctl_frame_c3,ctl_col_a)"
+             },
+             {
+              "node": "not party(ctl_frame_c3,X1 | {X1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,J1 | {J1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "not party(ctl_frame_c3,X1 | {X1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "not collapses(ctl_frame_c3,ctl_col_a,ctl_col_a)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,K1 | {K1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,L1 | {L1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             }
+            ]
+           },
+           {
+            "node": "collapses(ctl_frame_c3,ctl_col_a,ctl_col_b)",
+            "children": [
+             {
+              "node": "dispute(ctl_frame_c3,ctl_topic_c3)"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "party(ctl_frame_c3,ctl_col_b)"
+             },
+             {
+              "node": "position_identity(ctl_frame_c3,ctl_col_a,ctl_col_b)"
+             }
+            ]
+           },
+           {
+            "node": "redundancy_justified(ctl_frame_c3)"
+           },
+           {
+            "node": "not collapses(ctl_frame_c3,ctl_col_b,Y1 | {Y1 ∉ [ctl_col_a,ctl_col_b]})",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,M1 | {M1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c3,Y1 | {Y1 ∉ [ctl_col_a,ctl_col_b]})"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,N1 | {N1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "not party(ctl_frame_c3,Y1 | {Y1 ∉ [ctl_col_a,ctl_col_b]})"
+             }
+            ]
+           },
+           {
+            "node": "collapses(ctl_frame_c3,ctl_col_b,ctl_col_a)",
+            "children": [
+             {
+              "node": "dispute(ctl_frame_c3,ctl_topic_c3)"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_a))"
+             },
+             {
+              "node": "proved(position_identity(ctl_frame_c3,ctl_col_a,ctl_col_b))"
+             }
+            ]
+           },
+           {
+            "node": "proved(redundancy_justified(ctl_frame_c3))"
+           },
+           {
+            "node": "not collapses(ctl_frame_c3,ctl_col_b,ctl_col_b)",
+            "children": [
+             {
+              "node": "not dispute(ctl_frame_c3,O1 | {O1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "not dispute(ctl_frame_c3,P1 | {P1 ∉ [ctl_topic_c3]})"
+             },
+             {
+              "node": "proved(dispute(ctl_frame_c3,ctl_topic_c3))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             },
+             {
+              "node": "proved(party(ctl_frame_c3,ctl_col_b))"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "node": "not o_chk_2",
+        "children": [
+         {
+          "node": "not verdict(Z1 | {Z1 ∉ [ctl_q_teiku]},teiku)"
+         },
+         {
+          "node": "verdict(ctl_q_teiku,teiku)"
+         },
+         {
+          "node": "not permitted(ctl_q_teiku)"
+         }
+        ]
+       },
+       {
+        "node": "not o_chk_3",
+        "children": [
+         {
+          "node": "not verdict(A2 | {A2 ∉ [ctl_q_teiku]},teiku)"
+         },
+         {
+          "node": "proved(verdict(ctl_q_teiku,teiku))"
+         },
+         {
+          "node": "not ¬ permitted(ctl_q_teiku)"
+         }
+        ]
+       },
+       {
+        "node": "not o_chk_4",
+        "children": [
+         {
+          "node": "not ¬ permitted(A | {A ∉ [ctl_q_no]})"
+         },
+         {
+          "node": "¬ permitted(ctl_q_no)"
+         },
+         {
+          "node": "not permitted(ctl_q_no)."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "cf_drop_ans_son",
+   "kind": "counterfactual",
+   "subject": "obj_distances",
+   "label_en": "Had this answer not been given, would the objection stand against the position?",
+   "delta": {
+    "drop_ground": "ans_son"
+   },
+   "goal_display": "content_under_objection(p_home_reading)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null,
+   "note": "counterfactual — NOT the sugya's conclusion"
+  },
+  {
+   "id": "cf_drop_ans_diagonal",
+   "kind": "counterfactual",
+   "subject": "obj_distances",
+   "label_en": "Had this answer not been given, would the objection stand against the position?",
+   "delta": {
+    "drop_ground": "ans_diagonal"
+   },
+   "goal_display": "content_under_objection(p_home_reading)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null,
+   "note": "counterfactual — NOT the sugya's conclusion"
+  }
+ ],
+ "kb": "svara/eruvin_60b_lemizrach_bno_obealakhsona.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_home_reading",
+    "type": "prop",
+    "label_he": "גְּמָ׳ קָא סָלְקָא דַּעְתָּךְ: ״לַמִּזְרָח״, לְמִזְרַח בֵּיתוֹ. ״לַמַּעֲרָב״, לְמַעֲרַב בֵּיתוֹ.",
+    "label_en": "The first reading takes the directions relative to his house.",
+    "locus": "Eruvin.60b.2",
+    "daf": "60b",
+    "sentenceId": 1,
+    "data": {},
+    "skel": [
+     0,
+     40
+    ]
+   },
+   {
+    "id": "prop:p_reverse_distances",
+    "type": "prop",
+    "label_he": "לְעֵירוּבוֹ אַלְפַּיִם אַמָּה, וּלְבֵיתוֹ יָתֵר מִכָּאן — אָסוּר לְבֵיתוֹ, וּמוּתָּר לְעֵירוּבוֹ.",
+    "label_en": "The eiruv can be within two thousand cubits while his house is farther away.",
+    "locus": "Eruvin.60a.19",
+    "daf": "60a",
+    "sentenceId": 18,
+    "data": {},
+    "skel": [
+     0,
+     49
+    ]
+   },
+   {
+    "id": "prop:p_son",
+    "type": "prop",
+    "label_he": "לְמִזְרַח בְּנוֹ",
+    "label_en": "The directions may instead be relative to his son.",
+    "locus": "Eruvin.60b.4",
+    "daf": "60b",
+    "sentenceId": 3,
+    "data": {},
+    "skel": [
+     51,
+     59
+    ]
+   },
+   {
+    "id": "prop:p_diagonal",
+    "type": "prop",
+    "label_he": "כְּגוֹן",
+    "label_en": "Rava bar Rav Sheila keeps the house reading when the house stands diagonally.",
+    "locus": "Eruvin.60b.5",
+    "daf": "60b",
+    "sentenceId": 4,
+    "data": {},
+    "skel": [
+     52,
+     56
+    ]
+   },
+   {
+    "id": "objection:obj_distances",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "How on this reading can he reach the eiruv and yet be more than two thousand cubits from home?",
+    "locus": "Eruvin.60b.3",
+    "daf": "60b",
+    "sentenceId": 2,
+    "data": {
+     "kind": "svara",
+     "by": "stam",
+     "source": "p_reverse_distances",
+     "state": "answered"
+    }
+   },
+   {
+    "id": "answer:ans_son",
+    "type": "answer",
+    "label_he": "תירוץ",
+    "label_en": "Read the directions relative to his son.",
+    "locus": "Eruvin.60b.4",
+    "daf": "60b",
+    "sentenceId": 3,
+    "data": {
+     "by": "r_yitzchak"
+    }
+   },
+   {
+    "id": "answer:ans_diagonal",
+    "type": "answer",
+    "label_he": "תירוץ",
+    "label_en": "The directions can refer to the house if it stands diagonally.",
+    "locus": "Eruvin.60b.5",
+    "daf": "60b",
+    "sentenceId": 4,
+    "data": {
+     "by": "rava_bar_rav_sheila"
+    }
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:r_yitzchak",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yitzchak",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:rava_bar_rav_sheila",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rava bar rav sheila",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_distances",
+    "target": "prop:p_home_reading",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": false,
+    "neutralized_by": "answered"
+   },
+   {
+    "source": "voice:stam",
+    "target": "objection:obj_distances",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_distances",
+    "target": "prop:p_reverse_distances",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "answer:ans_son",
+    "target": "objection:obj_distances",
+    "type": "answers",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:r_yitzchak",
+    "target": "answer:ans_son",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "answer:ans_diagonal",
+    "target": "objection:obj_distances",
+    "type": "answers",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:rava_bar_rav_sheila",
+    "target": "answer:ans_diagonal",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_home_reading",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain"
+   },
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_reverse_distances",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_yitzchak",
+    "target": "prop:p_son",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rava_bar_rav_sheila",
+    "target": "prop:p_diagonal",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

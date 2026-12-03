@@ -1,0 +1,166 @@
+{
+ "sugya": "eruvin_81b_sher_kol_haadam_baal_habayit",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.81b.11",
+  "end": "Eruvin.81b.11"
+ },
+ "voices": [
+  {
+   "id": "stam_81b",
+   "kind": "stam"
+  },
+  {
+   "id": "rav",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_who",
+   "gloss_en": "Who are all other people in the Mishnah?",
+   "content": {
+    "pred": "asks_about",
+    "args": [
+     "stam_81b",
+     "shear_kol_haadam"
+    ]
+   },
+   "locus": "Eruvin.81b.11",
+   "daf": "81b",
+   "sentenceId": 10
+  },
+  {
+   "id": "p_baal",
+   "gloss_en": "Rav says it is the householder.",
+   "content": {
+    "pred": "defined_as",
+    "args": [
+     "shear_kol_haadam",
+     "baal_habayit"
+    ]
+   },
+   "locus": "Eruvin.81b.11",
+   "daf": "81b",
+   "sentenceId": 10
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam_81b",
+   "prop": "p_who",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Eruvin.81b.11",
+   "daf": "81b",
+   "sentenceId": 10
+  },
+  {
+   "holder": "rav",
+   "prop": "p_baal",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.81b.11",
+   "daf": "81b",
+   "sentenceId": 10
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_81b_sher_kol_haadam_baal_habayit.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_who",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Who are all other people in the Mishnah?",
+    "locus": "Eruvin.81b.11",
+    "daf": "81b",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "asks_about",
+      "args": [
+       "stam_81b",
+       "shear_kol_haadam"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_baal",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Rav says it is the householder.",
+    "locus": "Eruvin.81b.11",
+    "daf": "81b",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "defined_as",
+      "args": [
+       "shear_kol_haadam",
+       "baal_habayit"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:rav",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:stam_81b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 81b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:stam_81b",
+    "target": "prop:p_who",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:rav",
+    "target": "prop:p_baal",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

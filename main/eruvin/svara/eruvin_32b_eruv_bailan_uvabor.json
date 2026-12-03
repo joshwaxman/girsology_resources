@@ -1,0 +1,195 @@
+{
+ "sugya": "eruvin_32b_eruv_bailan_uvabor",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.32b.3",
+  "end": "Eruvin.32b.3"
+ },
+ "voices": [
+  {
+   "id": "mishnah_32b",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_tree_above",
+   "gloss_en": "An eruv set in a tree above ten handbreadths is invalid.",
+   "content": {
+    "pred": "asur",
+    "args": [
+     "eruv_bailan_lemala_measara_tefachim"
+    ]
+   },
+   "locus": "Eruvin.32b.3",
+   "daf": "32b",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_tree_below",
+   "gloss_en": "Below ten handbreadths it is valid.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "eruv_bailan_lemata_measara_tefachim"
+    ]
+   },
+   "locus": "Eruvin.32b.3",
+   "daf": "32b",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_bor",
+   "gloss_en": "An eruv in a pit is valid even at a depth of one hundred cubits.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "eruv_babor_afilu_meya_ama"
+    ]
+   },
+   "locus": "Eruvin.32b.3",
+   "daf": "32b",
+   "sentenceId": 2
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_32b",
+   "prop": "p_tree_above",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.32b.3",
+   "daf": "32b",
+   "sentenceId": 2
+  },
+  {
+   "holder": "mishnah_32b",
+   "prop": "p_tree_below",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.32b.3",
+   "daf": "32b",
+   "sentenceId": 2
+  },
+  {
+   "holder": "mishnah_32b",
+   "prop": "p_bor",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.32b.3",
+   "daf": "32b",
+   "sentenceId": 2
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_32b_eruv_bailan_uvabor.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_tree_above",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "An eruv set in a tree above ten handbreadths is invalid.",
+    "locus": "Eruvin.32b.3",
+    "daf": "32b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "asur",
+      "args": [
+       "eruv_bailan_lemala_measara_tefachim"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_tree_below",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Below ten handbreadths it is valid.",
+    "locus": "Eruvin.32b.3",
+    "daf": "32b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "eruv_bailan_lemata_measara_tefachim"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_bor",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "An eruv in a pit is valid even at a depth of one hundred cubits.",
+    "locus": "Eruvin.32b.3",
+    "daf": "32b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "eruv_babor_afilu_meya_ama"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:mishnah_32b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah 32b",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah_32b",
+    "target": "prop:p_tree_above",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:mishnah_32b",
+    "target": "prop:p_tree_below",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:mishnah_32b",
+    "target": "prop:p_bor",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

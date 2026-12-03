@@ -1,0 +1,192 @@
+{
+ "sugya": "eruvin_14a_roin_beshah_veshelo_beminah",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.13b.16",
+  "end": "Eruvin.14a.15"
+ },
+ "voices": [
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_straw",
+   "gloss_en": "Treat a beam made of straw or reeds as if it were metal.",
+   "content": null,
+   "locus": "Eruvin.13b.16",
+   "daf": "13b",
+   "sentenceId": 15
+  },
+  {
+   "id": "p_same_kind",
+   "gloss_en": "One might apply constructive inspection only within the same kind of material.",
+   "content": null,
+   "locus": "Eruvin.14a.15",
+   "daf": "14a",
+   "sentenceId": 14
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah",
+   "prop": "p_straw",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.13b.16",
+   "daf": "13b",
+   "sentenceId": 15
+  },
+  {
+   "holder": "stam",
+   "prop": "p_same_kind",
+   "stance": "entertain",
+   "ctx": "actual",
+   "locus": "Eruvin.14a.15",
+   "daf": "14a",
+   "sentenceId": 14
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_same_kind",
+   "assumes": "p_same_kind",
+   "verdict": "abandoned",
+   "opened_by": "stam",
+   "discharge_locus": "Eruvin.14a.15",
+   "discharge_concludes": "p_straw",
+   "entails_identity": null,
+   "quarantined": [],
+   "locus": "Eruvin.14a.15",
+   "daf": "14a",
+   "sentenceId": 14
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_14a_roin_beshah_veshelo_beminah.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_straw",
+    "type": "prop",
+    "label_he": "הָיְתָה שֶׁל קַשׁ",
+    "label_en": "Treat a beam made of straw or reeds as if it were metal.",
+    "locus": "Eruvin.13b.16",
+    "daf": "13b",
+    "sentenceId": 15,
+    "data": {},
+    "skel": [
+     63,
+     71
+    ]
+   },
+   {
+    "id": "prop:p_same_kind",
+    "type": "prop",
+    "label_he": "מַהוּ דְּתֵימָא: בְּמִינָהּ אָמְרִינַן, שֶׁלֹּא בְּמִינָהּ — לָא אָמְרִינַן. קָא מַשְׁמַע לַן׃",
+    "label_en": "One might apply constructive inspection only within the same kind of material.",
+    "locus": "Eruvin.14a.15",
+    "daf": "14a",
+    "sentenceId": 14,
+    "data": {},
+    "skel": [
+     0,
+     43
+    ]
+   },
+   {
+    "id": "hypothesis:hyp_same_kind",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: One might apply constructive inspection only within the same kind of material.",
+    "locus": "Eruvin.14a.15",
+    "daf": "14a",
+    "sentenceId": 14,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam",
+     "discharge_locus": "Eruvin.14a.15"
+    }
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:hyp_same_kind",
+    "target": "prop:p_same_kind",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_same_kind",
+    "target": "prop:p_straw",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_same_kind",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_straw",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_same_kind",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

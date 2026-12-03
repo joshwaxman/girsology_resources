@@ -1,0 +1,198 @@
+{
+ "sugya": "eruvin_58b_keitzad_mekadrin",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.58b.10",
+  "end": "Eruvin.58b.10"
+ },
+ "voices": [
+  {
+   "id": "baraita_hakdara",
+   "kind": "baraita"
+  },
+  {
+   "id": "abaye",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_lower",
+   "gloss_en": "The lower measurer holds the rope level with his heart.",
+   "content": null,
+   "locus": "Eruvin.58b.10",
+   "daf": "58b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_upper",
+   "gloss_en": "The upper measurer holds it level with his feet.",
+   "content": null,
+   "locus": "Eruvin.58b.10",
+   "daf": "58b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_cord_four",
+   "gloss_en": "They do stepped measurement only with a four-cubit rope.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "kiddur_bemedidat_techum",
+     "chevel_arba_amot"
+    ]
+   },
+   "locus": "Eruvin.58b.10",
+   "daf": "58b",
+   "sentenceId": 9
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_hakdara",
+   "prop": "p_lower",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.58b.10",
+   "daf": "58b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "baraita_hakdara",
+   "prop": "p_upper",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.58b.10",
+   "daf": "58b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "abaye",
+   "prop": "p_cord_four",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.58b.10",
+   "daf": "58b",
+   "sentenceId": 9
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_58b_keitzad_mekadrin.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_lower",
+    "type": "prop",
+    "label_he": "תחתון כנגד לבו",
+    "label_en": "The lower measurer holds the rope level with his heart.",
+    "locus": "Eruvin.58b.10",
+    "daf": "58b",
+    "sentenceId": 9,
+    "data": {},
+    "skel": [
+     34,
+     46
+    ]
+   },
+   {
+    "id": "prop:p_upper",
+    "type": "prop",
+    "label_he": "עליון כנגד מרגלותיו",
+    "label_en": "The upper measurer holds it level with his feet.",
+    "locus": "Eruvin.58b.10",
+    "daf": "58b",
+    "sentenceId": 9,
+    "data": {},
+    "skel": [
+     46,
+     63
+    ]
+   },
+   {
+    "id": "prop:p_cord_four",
+    "type": "prop",
+    "label_he": "אין מקדרין אלא בחבל של ארבע אמות",
+    "label_en": "They do stepped measurement only with a four-cubit rope.",
+    "locus": "Eruvin.58b.10",
+    "daf": "58b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "kiddur_bemedidat_techum",
+       "chevel_arba_amot"
+      ]
+     }
+    },
+    "skel": [
+     77,
+     103
+    ]
+   },
+   {
+    "id": "voice:abaye",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "abaye",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:baraita_hakdara",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita hakdara",
+    "data": {
+     "kind": "baraita"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:baraita_hakdara",
+    "target": "prop:p_lower",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_hakdara",
+    "target": "prop:p_upper",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:abaye",
+    "target": "prop:p_cord_four",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

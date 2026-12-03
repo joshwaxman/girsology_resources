@@ -1,0 +1,118 @@
+{
+ "sugya": "eruvin_75b_hayu_shel_yechidim",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.75b.8",
+  "end": "Eruvin.75b.8"
+ },
+ "voices": [
+  {
+   "id": "rav_yosef",
+   "kind": "amora"
+  },
+  {
+   "id": "rabbi",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_initial_three",
+   "gloss_en": "Rav Yosef initially reports that three residents prohibit carrying.",
+   "content": null,
+   "locus": "Eruvin.75b.8",
+   "daf": "75b",
+   "sentenceId": 7
+  }
+ ],
+ "commits": [],
+ "schemas": [],
+ "questions": [],
+ "attributions": [
+  {
+   "reporter": "rav_yosef",
+   "subject": "rabbi",
+   "prop": "p_initial_three",
+   "locus": "Eruvin.75b.8",
+   "daf": "75b",
+   "sentenceId": 7
+  }
+ ],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "split_rabbi",
+   "kind": "attribution",
+   "subject": "rabbi",
+   "label_en": "What does rabbi hold? (by transmitting tradition)",
+   "goal_display": "split_attribution(rabbi, P1, P2)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null
+  }
+ ],
+ "kb": "svara/eruvin_75b_hayu_shel_yechidim.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_initial_three",
+    "type": "prop",
+    "label_he": "וְאִם הָיוּ שֶׁל יְחִידִים וְכוּ׳׃ אָמַר רַב יוֹסֵף, תָּנֵי רַבִּי: הָיוּ שְׁלֹשָׁה — אֲסוּרִין.",
+    "label_en": "Rav Yosef initially reports that three residents prohibit carrying.",
+    "locus": "Eruvin.75b.8",
+    "daf": "75b",
+    "sentenceId": 7,
+    "data": {},
+    "skel": [
+     0,
+     45
+    ]
+   },
+   {
+    "id": "voice:rabbi",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rabbi",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:rav_yosef",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav yosef",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:rav_yosef",
+    "target": "prop:p_initial_three",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "rabbi"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

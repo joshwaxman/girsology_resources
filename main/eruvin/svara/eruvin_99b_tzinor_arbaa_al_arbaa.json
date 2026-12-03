@@ -1,0 +1,218 @@
+{
+ "sugya": "eruvin_99b_tzinor_arbaa_al_arbaa",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.99b.9",
+  "end": "Eruvin.99b.9"
+ },
+ "voices": [
+  {
+   "id": "mishna_tzinor",
+   "kind": "mishnah"
+  },
+  {
+   "id": "baraita_tzinor",
+   "kind": "baraita"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishna",
+   "gloss_en": "The Mishnah permits drinking from the pipe in any manner.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "shoteh_min_hatzinor",
+     "mutar_mikol_makom"
+    ]
+   },
+   "locus": "Eruvin.99b.9",
+   "daf": "99b",
+   "sentenceId": 8
+  },
+  {
+   "id": "p_wide",
+   "gloss_en": "If the pipe is four by four handbreadths, drinking in this manner is prohibited.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "tzinor_arbaa_al_arbaa",
+     "asur"
+    ]
+   },
+   "locus": "Eruvin.99b.9",
+   "daf": "99b",
+   "sentenceId": 8
+  },
+  {
+   "id": "p_transfer",
+   "gloss_en": "It is like removing something from one domain to another.",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "issur_shetiya_mitzinor_arbaa",
+     "kemotzi_mereshut_lireshut"
+    ]
+   },
+   "locus": "Eruvin.99b.9",
+   "daf": "99b",
+   "sentenceId": 8
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishna_tzinor",
+   "prop": "p_mishna",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.99b.9",
+   "daf": "99b",
+   "sentenceId": 8
+  },
+  {
+   "holder": "baraita_tzinor",
+   "prop": "p_wide",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.99b.9",
+   "daf": "99b",
+   "sentenceId": 8
+  },
+  {
+   "holder": "baraita_tzinor",
+   "prop": "p_transfer",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.99b.9",
+   "daf": "99b",
+   "sentenceId": 8
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_99b_tzinor_arbaa_al_arbaa.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishna",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The Mishnah permits drinking from the pipe in any manner.",
+    "locus": "Eruvin.99b.9",
+    "daf": "99b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "shoteh_min_hatzinor",
+       "mutar_mikol_makom"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_wide",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "If the pipe is four by four handbreadths, drinking in this manner is prohibited.",
+    "locus": "Eruvin.99b.9",
+    "daf": "99b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "tzinor_arbaa_al_arbaa",
+       "asur"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_transfer",
+    "type": "prop",
+    "label_he": "מפני שהוא כמוציא מרשות לרשות",
+    "label_en": "It is like removing something from one domain to another.",
+    "locus": "Eruvin.99b.9",
+    "daf": "99b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "issur_shetiya_mitzinor_arbaa",
+       "kemotzi_mereshut_lireshut"
+      ]
+     }
+    },
+    "skel": [
+     48,
+     72
+    ]
+   },
+   {
+    "id": "voice:baraita_tzinor",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita tzinor",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:mishna_tzinor",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishna tzinor",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishna_tzinor",
+    "target": "prop:p_mishna",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_tzinor",
+    "target": "prop:p_wide",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_tzinor",
+    "target": "prop:p_transfer",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

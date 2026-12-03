@@ -1,0 +1,327 @@
+{
+ "sugya": "eruvin_19a_keshurot_velo_mutarot",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.17b.18",
+  "end": "Eruvin.19a.22"
+ },
+ "voices": [
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_units_tied",
+   "gloss_en": "The Mishnah requires teams to be tied, not untied.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "shiur_shtei_revakot",
+     "keshurot_velo_mutarot"
+    ]
+   },
+   "locus": "Eruvin.17b.18",
+   "daf": "17b",
+   "sentenceId": 17
+  },
+  {
+   "id": "p_redundant_tying",
+   "gloss_en": "If they were described as tied, would we not already know they are not untied?",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "redudancy_velo_mutarot",
+     "keshurot_tanna"
+    ]
+   },
+   "locus": "Eruvin.19a.21",
+   "daf": "19a",
+   "sentenceId": 20
+  },
+  {
+   "id": "p_keein_keshurot",
+   "gloss_en": "One might read “tied” as close like tied, without actual tying.",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "keshurot",
+     "keshurot_close_but_not_tied"
+    ]
+   },
+   "locus": "Eruvin.19a.22",
+   "daf": "19a",
+   "sentenceId": 21
+  },
+  {
+   "id": "p_mamash_keshurot",
+   "gloss_en": "“Not untied” teaches that they must actually be tied.",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "keshurot",
+     "keshurot_mamash"
+    ]
+   },
+   "locus": "Eruvin.19a.22",
+   "daf": "19a",
+   "sentenceId": 21
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_units_tied",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.17b.18",
+   "daf": "17b",
+   "sentenceId": 17
+  },
+  {
+   "holder": "stam",
+   "prop": "p_redundant_tying",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Eruvin.19a.21",
+   "daf": "19a",
+   "sentenceId": 20
+  },
+  {
+   "holder": "stam",
+   "prop": "p_mamash_keshurot",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.19a.22",
+   "daf": "19a",
+   "sentenceId": 21
+  },
+  {
+   "holder": "stam",
+   "prop": "p_keein_keshurot",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_approx_tied)",
+   "locus": "Eruvin.19a.22",
+   "daf": "19a",
+   "sentenceId": 21
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_approx_tied",
+   "assumes": "p_keein_keshurot",
+   "verdict": "abandoned",
+   "opened_by": "stam",
+   "discharge_locus": "Eruvin.19a.22",
+   "discharge_concludes": "p_mamash_keshurot",
+   "entails_identity": null,
+   "quarantined": [
+    "p_keein_keshurot"
+   ],
+   "locus": "Eruvin.19a.22",
+   "daf": "19a",
+   "sentenceId": 21
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_19a_keshurot_velo_mutarot.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_units_tied",
+    "type": "prop",
+    "label_he": "קשורות ולא מותרות",
+    "label_en": "The Mishnah requires teams to be tied, not untied.",
+    "locus": "Eruvin.17b.18",
+    "daf": "17b",
+    "sentenceId": 17,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "shiur_shtei_revakot",
+       "keshurot_velo_mutarot"
+      ]
+     }
+    },
+    "skel": [
+     18,
+     33
+    ]
+   },
+   {
+    "id": "prop:p_redundant_tying",
+    "type": "prop",
+    "label_he": "פשיטא כיון דתנא ליה דקשורות הוו אנן ידעינן דלא הוו מותרות",
+    "label_en": "If they were described as tied, would we not already know they are not untied?",
+    "locus": "Eruvin.19a.21",
+    "daf": "19a",
+    "sentenceId": 20,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "redudancy_velo_mutarot",
+       "keshurot_tanna"
+      ]
+     }
+    },
+    "skel": [
+     18,
+     65
+    ]
+   },
+   {
+    "id": "prop:p_keein_keshurot",
+    "type": "prop",
+    "label_he": "מהו דתימא קשורות כעין קשורות אבל ממש לא",
+    "label_en": "One might read “tied” as close like tied, without actual tying.",
+    "locus": "Eruvin.19a.22",
+    "daf": "19a",
+    "sentenceId": 21,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "keshurot",
+       "keshurot_close_but_not_tied"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     32
+    ]
+   },
+   {
+    "id": "prop:p_mamash_keshurot",
+    "type": "prop",
+    "label_he": "קא משמע לן ולא מותרות",
+    "label_en": "“Not untied” teaches that they must actually be tied.",
+    "locus": "Eruvin.19a.22",
+    "daf": "19a",
+    "sentenceId": 21,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "keshurot",
+       "keshurot_mamash"
+      ]
+     }
+    },
+    "skel": [
+     32,
+     49
+    ]
+   },
+   {
+    "id": "hypothesis:hyp_approx_tied",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: One might read “tied” as close like tied, without actual tying.",
+    "locus": "Eruvin.19a.22",
+    "daf": "19a",
+    "sentenceId": 21,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam",
+     "discharge_locus": "Eruvin.19a.22"
+    }
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:hyp_approx_tied",
+    "target": "prop:p_keein_keshurot",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_approx_tied",
+    "target": "prop:p_mamash_keshurot",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_approx_tied",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_units_tied",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_redundant_tying",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_mamash_keshurot",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_keein_keshurot",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_approx_tied)"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

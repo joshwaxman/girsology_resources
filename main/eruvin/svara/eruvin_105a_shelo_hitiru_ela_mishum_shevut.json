@@ -1,0 +1,227 @@
+{
+ "sugya": "eruvin_105a_shelo_hitiru_ela_mishum_shevut",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.105a.10",
+  "end": "Eruvin.105a.10"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "tanna_kamma",
+   "kind": "mishnah"
+  },
+  {
+   "id": "r_shimon",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_link",
+   "gloss_en": "The proviso about a rabbinic prohibition refers to the dispute on how to repair the string.",
+   "content": null,
+   "locus": "Eruvin.105a.10",
+   "daf": "105a",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_tie",
+   "gloss_en": "The first tanna permits tying the string.",
+   "content": null,
+   "locus": "Eruvin.105a.10",
+   "daf": "105a",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_bow",
+   "gloss_en": "Rabbi Shimon permits making a bow.",
+   "content": null,
+   "locus": "Eruvin.105a.10",
+   "daf": "105a",
+   "sentenceId": 9
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam",
+   "prop": "p_link",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.105a.10",
+   "daf": "105a",
+   "sentenceId": 9
+  },
+  {
+   "holder": "tanna_kamma",
+   "prop": "p_tie",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.105a.10",
+   "daf": "105a",
+   "sentenceId": 9
+  },
+  {
+   "holder": "r_shimon",
+   "prop": "p_bow",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.105a.10",
+   "daf": "105a",
+   "sentenceId": 9
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_string",
+   "topic": "tikun_nima_bamikdash",
+   "parties": [
+    "tanna_kamma",
+    "r_shimon"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_105a_shelo_hitiru_ela_mishum_shevut.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_link",
+    "type": "prop",
+    "label_he": "הֵיכָא קָאֵי",
+    "label_en": "The proviso about a rabbinic prohibition refers to the dispute on how to repair the string.",
+    "locus": "Eruvin.105a.10",
+    "daf": "105a",
+    "sentenceId": 9,
+    "data": {},
+    "skel": [
+     21,
+     28
+    ]
+   },
+   {
+    "id": "prop:p_tie",
+    "type": "prop",
+    "label_he": "קוֹשְׁרָהּ",
+    "label_en": "The first tanna permits tying the string.",
+    "locus": "Eruvin.105a.10",
+    "daf": "105a",
+    "sentenceId": 9,
+    "data": {},
+    "skel": [
+     45,
+     50
+    ]
+   },
+   {
+    "id": "prop:p_bow",
+    "type": "prop",
+    "label_he": "עוֹנְבָהּ",
+    "label_en": "Rabbi Shimon permits making a bow.",
+    "locus": "Eruvin.105a.10",
+    "daf": "105a",
+    "sentenceId": 9,
+    "data": {},
+    "skel": [
+     65,
+     70
+    ]
+   },
+   {
+    "id": "dispute:disp_string",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "tikun nima bamikdash",
+    "data": {
+     "topic": "tikun_nima_bamikdash"
+    }
+   },
+   {
+    "id": "voice:r_shimon",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r shimon",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   },
+   {
+    "id": "voice:tanna_kamma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "tanna kamma",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_string",
+    "target": "voice:tanna_kamma",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_string",
+    "target": "voice:r_shimon",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_link",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:tanna_kamma",
+    "target": "prop:p_tie",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_shimon",
+    "target": "prop:p_bow",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

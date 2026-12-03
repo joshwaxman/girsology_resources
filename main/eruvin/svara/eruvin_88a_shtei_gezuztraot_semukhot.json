@@ -1,0 +1,219 @@
+{
+ "sugya": "eruvin_88a_shtei_gezuztraot_semukhot",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.87b.16",
+  "end": "Eruvin.88a.7"
+ },
+ "voices": [
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  },
+  {
+   "id": "rav_huna",
+   "kind": "amora"
+  },
+  {
+   "id": "rav",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_both_forbidden",
+   "gloss_en": "If only the upper balcony has a partition, both are prohibited until the residents join.",
+   "content": null,
+   "locus": "Eruvin.87b.16",
+   "daf": "87b",
+   "sentenceId": 15
+  },
+  {
+   "id": "p_near_only",
+   "gloss_en": "The rule applies only if the balconies are close to one another.",
+   "content": null,
+   "locus": "Eruvin.88a.7",
+   "daf": "88a",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_distant_upper",
+   "gloss_en": "If separated, the upper is permitted.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "milui_migezuztra_elyona_mufleget"
+    ]
+   },
+   "locus": "Eruvin.88a.7",
+   "daf": "88a",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah",
+   "prop": "p_both_forbidden",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.87b.16",
+   "daf": "87b",
+   "sentenceId": 15
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [
+  {
+   "reporter": "rav_huna",
+   "subject": "rav",
+   "prop": "p_near_only",
+   "locus": "Eruvin.88a.7",
+   "daf": "88a",
+   "sentenceId": 6
+  },
+  {
+   "reporter": "rav_huna",
+   "subject": "rav",
+   "prop": "p_distant_upper",
+   "locus": "Eruvin.88a.7",
+   "daf": "88a",
+   "sentenceId": 6
+  }
+ ],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "split_rav",
+   "kind": "attribution",
+   "subject": "rav",
+   "label_en": "What does rav hold? (by transmitting tradition)",
+   "goal_display": "split_attribution(rav, P1, P2)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null
+  }
+ ],
+ "kb": "svara/eruvin_88a_shtei_gezuztraot_semukhot.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_both_forbidden",
+    "type": "prop",
+    "label_he": "עשו לעליונה ולא עשו לתחתונה שתיהן אסורות עד שיערבו",
+    "label_en": "If only the upper balcony has a partition, both are prohibited until the residents join.",
+    "locus": "Eruvin.87b.16",
+    "daf": "87b",
+    "sentenceId": 15,
+    "data": {},
+    "skel": [
+     25,
+     67
+    ]
+   },
+   {
+    "id": "prop:p_near_only",
+    "type": "prop",
+    "label_he": "לא שנו אלא בסמוכה",
+    "label_en": "The rule applies only if the balconies are close to one another.",
+    "locus": "Eruvin.88a.7",
+    "daf": "88a",
+    "sentenceId": 6,
+    "data": {},
+    "skel": [
+     34,
+     48
+    ]
+   },
+   {
+    "id": "prop:p_distant_upper",
+    "type": "prop",
+    "label_he": "אבל במופלגת עליונה מותרת",
+    "label_en": "If separated, the upper is permitted.",
+    "locus": "Eruvin.88a.7",
+    "daf": "88a",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "milui_migezuztra_elyona_mufleget"
+      ]
+     }
+    },
+    "skel": [
+     48,
+     69
+    ]
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rav",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:rav_huna",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav huna",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_both_forbidden",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_huna",
+    "target": "prop:p_near_only",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "rav"
+   },
+   {
+    "source": "voice:rav_huna",
+    "target": "prop:p_distant_upper",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "rav"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

@@ -1,0 +1,146 @@
+{
+ "sugya": "eruvin_85b_tefisat_yad_bunyas",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.85b.10",
+  "end": "Eruvin.85b.18"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "r_yehuda",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_hold_law",
+   "gloss_en": "A resident imposes no restriction if the owner retains a hold there.",
+   "content": null,
+   "locus": "Eruvin.85b.10",
+   "daf": "85b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_bunyas",
+   "gloss_en": "Bunyas's courtyard is the example of the owner's hold.",
+   "content": null,
+   "locus": "Eruvin.85b.18",
+   "daf": "85b",
+   "sentenceId": 17
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_yehuda",
+   "prop": "p_hold_law",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.85b.10",
+   "daf": "85b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam",
+   "prop": "p_bunyas",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.85b.18",
+   "daf": "85b",
+   "sentenceId": 17
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_85b_tefisat_yad_bunyas.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_hold_law",
+    "type": "prop",
+    "label_he": "אם יש שם תפיסת יד של בעל הבית אינו אוסר",
+    "label_en": "A resident imposes no restriction if the owner retains a hold there.",
+    "locus": "Eruvin.85b.10",
+    "daf": "85b",
+    "sentenceId": 9,
+    "data": {},
+    "skel": [
+     67,
+     97
+    ]
+   },
+   {
+    "id": "prop:p_bunyas",
+    "type": "prop",
+    "label_he": "היכי דמי תפיסת יד כגון חצירו של בונייס",
+    "label_en": "Bunyas's courtyard is the example of the owner's hold.",
+    "locus": "Eruvin.85b.18",
+    "daf": "85b",
+    "sentenceId": 17,
+    "data": {},
+    "skel": [
+     28,
+     59
+    ]
+   },
+   {
+    "id": "voice:r_yehuda",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yehuda",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:r_yehuda",
+    "target": "prop:p_hold_law",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_bunyas",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

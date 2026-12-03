@@ -1,0 +1,162 @@
+{
+ "sugya": "eruvin_104a_ulla_delet_beshabbat",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.104a.14",
+  "end": "Eruvin.104a.14"
+ },
+ "voices": [
+  {
+   "id": "stam_104a",
+   "kind": "stam"
+  },
+  {
+   "id": "ulla",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_knock",
+   "gloss_en": "While Ulla was at Rav Menashe's house, a man knocked at the door.",
+   "content": {
+    "pred": "narrative_event",
+    "args": [
+     "knock_at_rav_menashe_house"
+    ]
+   },
+   "locus": "Eruvin.104a.14",
+   "daf": "104a",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_ulla",
+   "gloss_en": "Ulla pronounces that the knocking desecrates Shabbat.",
+   "content": {
+    "pred": "asur",
+    "args": [
+     "hashmaat_kol_bidefikat_delet_beshabbat"
+    ]
+   },
+   "locus": "Eruvin.104a.14",
+   "daf": "104a",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam_104a",
+   "prop": "p_knock",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.104a.14",
+   "daf": "104a",
+   "sentenceId": 13
+  },
+  {
+   "holder": "ulla",
+   "prop": "p_ulla",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.104a.14",
+   "daf": "104a",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_104a_ulla_delet_beshabbat.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_knock",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "While Ulla was at Rav Menashe's house, a man knocked at the door.",
+    "locus": "Eruvin.104a.14",
+    "daf": "104a",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "narrative_event",
+      "args": [
+       "knock_at_rav_menashe_house"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_ulla",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Ulla pronounces that the knocking desecrates Shabbat.",
+    "locus": "Eruvin.104a.14",
+    "daf": "104a",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "asur",
+      "args": [
+       "hashmaat_kol_bidefikat_delet_beshabbat"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:stam_104a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 104a",
+    "data": {
+     "kind": "stam"
+    }
+   },
+   {
+    "id": "voice:ulla",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "ulla",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:stam_104a",
+    "target": "prop:p_knock",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:ulla",
+    "target": "prop:p_ulla",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

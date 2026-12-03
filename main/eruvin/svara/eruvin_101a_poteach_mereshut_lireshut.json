@@ -1,0 +1,256 @@
+{
+ "sugya": "eruvin_101a_poteach_mereshut_lireshut",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.101a.11",
+  "end": "Eruvin.101a.12"
+ },
+ "voices": [
+  {
+   "id": "r_meir",
+   "kind": "tanna"
+  },
+  {
+   "id": "rabbanan",
+   "kind": "collective"
+  },
+  {
+   "id": "r_yosei",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_restriction",
+   "gloss_en": "A person may not stand in one domain while opening in the other, whether from private to public or public to private, without a ten-handbreadth partition.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "poteach_mereshut_hayachid_lirshut_harabim_velehefech",
+     "asur_belo_mechitza_asara"
+    ]
+   },
+   "locus": "Eruvin.101a.11",
+   "daf": "101a",
+   "sentenceId": 10
+  },
+  {
+   "id": "p_market",
+   "gloss_en": "At the market of poultry dealers in Jerusalem they locked and left the key in the window over the opening.",
+   "content": null,
+   "locus": "Eruvin.101a.12",
+   "daf": "101a",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_wool",
+   "gloss_en": "It was a wool dealers’ market.",
+   "content": null,
+   "locus": "Eruvin.101a.12",
+   "daf": "101a",
+   "sentenceId": 11
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_meir",
+   "prop": "p_restriction",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.101a.11",
+   "daf": "101a",
+   "sentenceId": 10
+  },
+  {
+   "holder": "rabbanan",
+   "prop": "p_market",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.101a.12",
+   "daf": "101a",
+   "sentenceId": 11
+  },
+  {
+   "holder": "r_yosei",
+   "prop": "p_wool",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.101a.12",
+   "daf": "101a",
+   "sentenceId": 11
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_market",
+   "against": "p_restriction",
+   "kind": "maaseh",
+   "by": "rabbanan",
+   "source": "p_market",
+   "gloss_en": "The Sages bring the practice of locking and leaving the key over the opening as counterevidence.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Eruvin.101a.12",
+   "daf": "101a",
+   "sentenceId": 11
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_101a_poteach_mereshut_lireshut.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_restriction",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "A person may not stand in one domain while opening in the other, whether from private to public or…",
+    "locus": "Eruvin.101a.11",
+    "daf": "101a",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "poteach_mereshut_hayachid_lirshut_harabim_velehefech",
+       "asur_belo_mechitza_asara"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_market",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "At the market of poultry dealers in Jerusalem they locked and left the key in the window over the o…",
+    "locus": "Eruvin.101a.12",
+    "daf": "101a",
+    "sentenceId": 11,
+    "data": {}
+   },
+   {
+    "id": "prop:p_wool",
+    "type": "prop",
+    "label_he": "שוק של צמרים הוה",
+    "label_en": "It was a wool dealers’ market.",
+    "locus": "Eruvin.101a.12",
+    "daf": "101a",
+    "sentenceId": 11,
+    "data": {},
+    "skel": [
+     84,
+     97
+    ]
+   },
+   {
+    "id": "objection:obj_market",
+    "type": "objection",
+    "label_he": "מעשה",
+    "label_en": "The Sages bring the practice of locking and leaving the key over the opening as counterevidence.",
+    "locus": "Eruvin.101a.12",
+    "daf": "101a",
+    "sentenceId": 11,
+    "data": {
+     "kind": "maaseh",
+     "by": "rabbanan",
+     "source": "p_market",
+     "state": "live"
+    },
+    "skel": [
+     6,
+     10
+    ]
+   },
+   {
+    "id": "voice:r_meir",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r meir",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:r_yosei",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yosei",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:rabbanan",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rabbanan",
+    "data": {
+     "kind": "collective"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_market",
+    "target": "prop:p_restriction",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:rabbanan",
+    "target": "objection:obj_market",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_market",
+    "target": "prop:p_market",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_meir",
+    "target": "prop:p_restriction",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rabbanan",
+    "target": "prop:p_market",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_yosei",
+    "target": "prop:p_wool",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

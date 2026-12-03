@@ -1,0 +1,166 @@
+{
+ "sugya": "eruvin_104b_beer_haker_shmuel",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.104b.2",
+  "end": "Eruvin.104b.2"
+ },
+ "voices": [
+  {
+   "id": "stam_104b",
+   "kind": "stam"
+  },
+  {
+   "id": "shmuel",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_what_heker",
+   "gloss_en": "What is the Heker well?",
+   "content": {
+    "pred": "asks_about",
+    "args": [
+     "stam_104b",
+     "beer_haker"
+    ]
+   },
+   "locus": "Eruvin.104b.2",
+   "daf": "104b",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_shmuel_heker",
+   "gloss_en": "Shmuel reads it as a well about which matters were brought up before its use was permitted.",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "beer_haker",
+     "bor_shehikru_aleha_devarim"
+    ]
+   },
+   "locus": "Eruvin.104b.2",
+   "daf": "104b",
+   "sentenceId": 1
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam_104b",
+   "prop": "p_what_heker",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Eruvin.104b.2",
+   "daf": "104b",
+   "sentenceId": 1
+  },
+  {
+   "holder": "shmuel",
+   "prop": "p_shmuel_heker",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.104b.2",
+   "daf": "104b",
+   "sentenceId": 1
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_104b_beer_haker_shmuel.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_what_heker",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "What is the Heker well?",
+    "locus": "Eruvin.104b.2",
+    "daf": "104b",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "asks_about",
+      "args": [
+       "stam_104b",
+       "beer_haker"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_shmuel_heker",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Shmuel reads it as a well about which matters were brought up before its use was permitted.",
+    "locus": "Eruvin.104b.2",
+    "daf": "104b",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "beer_haker",
+       "bor_shehikru_aleha_devarim"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:shmuel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "shmuel",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:stam_104b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 104b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:stam_104b",
+    "target": "prop:p_what_heker",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:shmuel",
+    "target": "prop:p_shmuel_heker",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

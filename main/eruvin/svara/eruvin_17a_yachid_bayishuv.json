@@ -1,0 +1,216 @@
+{
+ "sugya": "eruvin_17a_yachid_bayishuv",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.17a.13",
+  "end": "Eruvin.17a.14"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "chachamim",
+   "kind": "tanna"
+  },
+  {
+   "id": "tanna_kamma",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_chachamim",
+   "gloss_en": "The Sages accept either kind of partition.",
+   "content": {
+    "pred": "valid_as",
+    "args": [
+     "mechitzat_sheti_o_erev",
+     "mechitza"
+    ]
+   },
+   "locus": "Eruvin.17a.13",
+   "daf": "17a",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_same_tanna",
+   "gloss_en": "Is this the same as the first tanna?",
+   "content": null,
+   "locus": "Eruvin.17a.13",
+   "daf": "17a",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_bayishuv",
+   "gloss_en": "The difference is a lone person in a settled place.",
+   "content": {
+    "pred": "nafka_mina",
+    "args": [
+     "mechitzat_sheti_o_erev",
+     "yachid_bayishuv"
+    ]
+   },
+   "locus": "Eruvin.17a.14",
+   "daf": "17a",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "chachamim",
+   "prop": "p_chachamim",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.17a.13",
+   "daf": "17a",
+   "sentenceId": 12
+  },
+  {
+   "holder": "stam",
+   "prop": "p_same_tanna",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Eruvin.17a.13",
+   "daf": "17a",
+   "sentenceId": 12
+  },
+  {
+   "holder": "stam",
+   "prop": "p_bayishuv",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.17a.14",
+   "daf": "17a",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_17a_yachid_bayishuv.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_chachamim",
+    "type": "prop",
+    "label_he": "וַחֲכָמִים אוֹמְרִים אֶחָד מִשְּׁנֵי דְּבָרִים׃ הַיְינוּ תַּנָּא קַמָּא?",
+    "label_en": "The Sages accept either kind of partition.",
+    "locus": "Eruvin.17a.13",
+    "daf": "17a",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "valid_as",
+      "args": [
+       "mechitzat_sheti_o_erev",
+       "mechitza"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     35
+    ]
+   },
+   {
+    "id": "prop:p_same_tanna",
+    "type": "prop",
+    "label_he": "וַחֲכָמִים אוֹמְרִים אֶחָד מִשְּׁנֵי דְּבָרִים׃ הַיְינוּ תַּנָּא קַמָּא?",
+    "label_en": "Is this the same as the first tanna?",
+    "locus": "Eruvin.17a.13",
+    "daf": "17a",
+    "sentenceId": 12,
+    "data": {},
+    "skel": [
+     0,
+     35
+    ]
+   },
+   {
+    "id": "prop:p_bayishuv",
+    "type": "prop",
+    "label_he": "אִיכָּא בֵּינַיְיהוּ יָחִיד בַּיִּישּׁוּב׃",
+    "label_en": "The difference is a lone person in a settled place.",
+    "locus": "Eruvin.17a.14",
+    "daf": "17a",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "nafka_mina",
+      "args": [
+       "mechitzat_sheti_o_erev",
+       "yachid_bayishuv"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     21
+    ]
+   },
+   {
+    "id": "voice:chachamim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "chachamim",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:chachamim",
+    "target": "prop:p_chachamim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_same_tanna",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_bayishuv",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

@@ -1,0 +1,176 @@
+{
+ "sugya": "eruvin_89a_rav_ushmuel_begagot",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.89a.14",
+  "end": "Eruvin.89a.14"
+ },
+ "voices": [
+  {
+   "id": "rav",
+   "kind": "amora"
+  },
+  {
+   "id": "shmuel",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_rav",
+   "gloss_en": "Rav limits carrying on the roof to four cubits.",
+   "content": null,
+   "locus": "Eruvin.89a.14",
+   "daf": "89a",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_shmuel",
+   "gloss_en": "Shmuel permits carrying throughout the roof.",
+   "content": null,
+   "locus": "Eruvin.89a.14",
+   "daf": "89a",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "rav",
+   "prop": "p_rav",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.89a.14",
+   "daf": "89a",
+   "sentenceId": 13
+  },
+  {
+   "holder": "shmuel",
+   "prop": "p_shmuel",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.89a.14",
+   "daf": "89a",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_roof_range",
+   "topic": "tiltul_begag",
+   "parties": [
+    "rav",
+    "shmuel"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_89a_rav_ushmuel_begagot.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_rav",
+    "type": "prop",
+    "label_he": "רַב אָמַר",
+    "label_en": "Rav limits carrying on the roof to four cubits.",
+    "locus": "Eruvin.89a.14",
+    "daf": "89a",
+    "sentenceId": 13,
+    "data": {},
+    "skel": [
+     38,
+     43
+    ]
+   },
+   {
+    "id": "prop:p_shmuel",
+    "type": "prop",
+    "label_he": "וּשְׁמוּאֵל אָמַר",
+    "label_en": "Shmuel permits carrying throughout the roof.",
+    "locus": "Eruvin.89a.14",
+    "daf": "89a",
+    "sentenceId": 13,
+    "data": {},
+    "skel": [
+     67,
+     76
+    ]
+   },
+   {
+    "id": "dispute:disp_roof_range",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "tiltul begag",
+    "data": {
+     "topic": "tiltul_begag"
+    }
+   },
+   {
+    "id": "voice:rav",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:shmuel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "shmuel",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_roof_range",
+    "target": "voice:rav",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_roof_range",
+    "target": "voice:shmuel",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:rav",
+    "target": "prop:p_rav",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:shmuel",
+    "target": "prop:p_shmuel",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

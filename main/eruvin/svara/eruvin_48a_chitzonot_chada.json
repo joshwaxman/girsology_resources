@@ -1,0 +1,170 @@
+{
+ "sugya": "eruvin_48a_chitzonot_chada",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.48a.23",
+  "end": "Eruvin.48a.23"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "r_shimon",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_outer_asur",
+   "gloss_en": "Rabbi Shimon’s comparison leaves the two outer courtyards prohibited to one another.",
+   "content": null,
+   "locus": "Eruvin.48a.23",
+   "daf": "48a",
+   "sentenceId": 22
+  },
+  {
+   "id": "p_all_one",
+   "gloss_en": "If the two outer courtyards joined with the middle courtyard, they might all be one entity.",
+   "content": null,
+   "locus": "Eruvin.48a.23",
+   "daf": "48a",
+   "sentenceId": 22
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam",
+   "prop": "p_all_one",
+   "stance": "entertain",
+   "ctx": "actual",
+   "locus": "Eruvin.48a.23",
+   "daf": "48a",
+   "sentenceId": 22
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_all_one",
+   "against": "p_outer_asur",
+   "kind": "svara",
+   "by": "stam",
+   "source": "p_all_one",
+   "gloss_en": "Why bar transfer between the two outer courtyards when their joining the same middle courtyard appears to unite all three?",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Eruvin.48a.23",
+   "daf": "48a",
+   "sentenceId": 22
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_48a_chitzonot_chada.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_outer_asur",
+    "type": "prop",
+    "label_he": "&star;וּשְׁתַּיִם הַחִיצוֹנוֹת כּוּ׳׃ וְאַמַּאי? כֵּיוָן דְּעָרְבִי לְהוּ חִיצוֹנוֹת בַּהֲדֵי אֶמְצָעִית, הָוְיָא לְהוּ חֲדָא!",
+    "label_en": "Rabbi Shimon’s comparison leaves the two outer courtyards prohibited to one another.",
+    "locus": "Eruvin.48a.23",
+    "daf": "48a",
+    "sentenceId": 22,
+    "data": {},
+    "skel": [
+     0,
+     59
+    ]
+   },
+   {
+    "id": "prop:p_all_one",
+    "type": "prop",
+    "label_he": "&star;וּשְׁתַּיִם הַחִיצוֹנוֹת כּוּ׳׃ וְאַמַּאי? כֵּיוָן דְּעָרְבִי לְהוּ חִיצוֹנוֹת בַּהֲדֵי אֶמְצָעִית, הָוְיָא לְהוּ חֲדָא!",
+    "label_en": "If the two outer courtyards joined with the middle courtyard, they might all be one entity.",
+    "locus": "Eruvin.48a.23",
+    "daf": "48a",
+    "sentenceId": 22,
+    "data": {},
+    "skel": [
+     0,
+     59
+    ]
+   },
+   {
+    "id": "objection:obj_all_one",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "Why bar transfer between the two outer courtyards when their joining the same middle courtyard appe…",
+    "locus": "Eruvin.48a.23",
+    "daf": "48a",
+    "sentenceId": 22,
+    "data": {
+     "kind": "svara",
+     "by": "stam",
+     "source": "p_all_one",
+     "state": "live"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_all_one",
+    "target": "prop:p_outer_asur",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam",
+    "target": "objection:obj_all_one",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_all_one",
+    "target": "prop:p_all_one",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_all_one",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

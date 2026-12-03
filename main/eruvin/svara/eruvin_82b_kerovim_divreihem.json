@@ -1,0 +1,271 @@
+{
+ "sugya": "eruvin_82b_kerovim_divreihem",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.82b.18",
+  "end": "Eruvin.82b.18"
+ },
+ "voices": [
+  {
+   "id": "stam_82b",
+   "kind": "stam"
+  },
+  {
+   "id": "baraita_82b",
+   "kind": "baraita"
+  },
+  {
+   "id": "r_yochanan_ben_beroka",
+   "kind": "tanna"
+  },
+  {
+   "id": "r_shimon",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_close",
+   "gloss_en": "The baraita calls the two measures close to equal.",
+   "content": {
+    "pred": "same",
+    "args": [
+     "shiur_r_yochanan_ben_beroka",
+     "shiur_r_shimon"
+    ]
+   },
+   "locus": "Eruvin.82b.18",
+   "daf": "82b",
+   "sentenceId": 17
+  },
+  {
+   "id": "p_raw_four",
+   "gloss_en": "The initial calculation gives four meals per kav for Rabbi Yochanan.",
+   "content": {
+    "pred": "shiur",
+    "args": [
+     "seudot_lekav_ler_yochanan_ben_beroka",
+     "arba_seudot"
+    ]
+   },
+   "locus": "Eruvin.82b.18",
+   "daf": "82b",
+   "sentenceId": 17
+  },
+  {
+   "id": "p_raw_nine",
+   "gloss_en": "Rabbi Shimon's calculation gives nine per kav.",
+   "content": {
+    "pred": "shiur",
+    "args": [
+     "seudot_lekav_ler_shimon",
+     "tesha_seudot"
+    ]
+   },
+   "locus": "Eruvin.82b.18",
+   "daf": "82b",
+   "sentenceId": 17
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_82b",
+   "prop": "p_close",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.82b.18",
+   "daf": "82b",
+   "sentenceId": 17
+  },
+  {
+   "holder": "stam_82b",
+   "prop": "p_raw_four",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.82b.18",
+   "daf": "82b",
+   "sentenceId": 17
+  },
+  {
+   "holder": "stam_82b",
+   "prop": "p_raw_nine",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.82b.18",
+   "daf": "82b",
+   "sentenceId": 17
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_four_nine",
+   "against": "p_close",
+   "kind": "svara",
+   "by": "stam_82b",
+   "source": "p_raw_four",
+   "gloss_en": "Are four meals per kav close to nine?",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Eruvin.82b.18",
+   "daf": "82b",
+   "sentenceId": 17
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/eruvin_82b_kerovim_divreihem.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_close",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The baraita calls the two measures close to equal.",
+    "locus": "Eruvin.82b.18",
+    "daf": "82b",
+    "sentenceId": 17,
+    "data": {
+     "content": {
+      "pred": "same",
+      "args": [
+       "shiur_r_yochanan_ben_beroka",
+       "shiur_r_shimon"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_raw_four",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The initial calculation gives four meals per kav for Rabbi Yochanan.",
+    "locus": "Eruvin.82b.18",
+    "daf": "82b",
+    "sentenceId": 17,
+    "data": {
+     "content": {
+      "pred": "shiur",
+      "args": [
+       "seudot_lekav_ler_yochanan_ben_beroka",
+       "arba_seudot"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_raw_nine",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Rabbi Shimon's calculation gives nine per kav.",
+    "locus": "Eruvin.82b.18",
+    "daf": "82b",
+    "sentenceId": 17,
+    "data": {
+     "content": {
+      "pred": "shiur",
+      "args": [
+       "seudot_lekav_ler_shimon",
+       "tesha_seudot"
+      ]
+     }
+    }
+   },
+   {
+    "id": "objection:obj_four_nine",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "Are four meals per kav close to nine?",
+    "locus": "Eruvin.82b.18",
+    "daf": "82b",
+    "sentenceId": 17,
+    "data": {
+     "kind": "svara",
+     "by": "stam_82b",
+     "source": "p_raw_four",
+     "state": "live"
+    }
+   },
+   {
+    "id": "voice:baraita_82b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita 82b",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:stam_82b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 82b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_four_nine",
+    "target": "prop:p_close",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam_82b",
+    "target": "objection:obj_four_nine",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_four_nine",
+    "target": "prop:p_raw_four",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:baraita_82b",
+    "target": "prop:p_close",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_82b",
+    "target": "prop:p_raw_four",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_82b",
+    "target": "prop:p_raw_nine",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}

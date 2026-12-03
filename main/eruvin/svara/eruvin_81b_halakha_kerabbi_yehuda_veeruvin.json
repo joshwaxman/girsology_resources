@@ -1,0 +1,208 @@
+{
+ "sugya": "eruvin_81b_halakha_kerabbi_yehuda_veeruvin",
+ "tractate": "Eruvin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Eruvin.81b.14",
+  "end": "Eruvin.81b.14"
+ },
+ "voices": [
+  {
+   "id": "rav_yehuda",
+   "kind": "amora"
+  },
+  {
+   "id": "shmuel",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_this_halakha",
+   "gloss_en": "Shmuel rules like Rabbi Yehuda in the consent dispute.",
+   "content": {
+    "pred": "halakha_ke",
+    "args": [
+     "eruv_chatzerot_shelo_midaat",
+     "r_yehuda"
+    ]
+   },
+   "locus": "Eruvin.81b.14",
+   "daf": "81b",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_general_eruv",
+   "gloss_en": "Shmuel says more generally that in eruv matters the ruling follows Rabbi Yehuda.",
+   "content": {
+    "pred": "halakha_ke",
+    "args": [
+     "kol_divrei_r_yehuda_beeruvin",
+     "r_yehuda"
+    ]
+   },
+   "locus": "Eruvin.81b.14",
+   "daf": "81b",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "shmuel",
+   "prop": "p_this_halakha",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.81b.14",
+   "daf": "81b",
+   "sentenceId": 13
+  },
+  {
+   "holder": "shmuel",
+   "prop": "p_general_eruv",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Eruvin.81b.14",
+   "daf": "81b",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [
+  {
+   "reporter": "rav_yehuda",
+   "subject": "shmuel",
+   "prop": "p_this_halakha",
+   "locus": "Eruvin.81b.14",
+   "daf": "81b",
+   "sentenceId": 13
+  },
+  {
+   "reporter": "rav_yehuda",
+   "subject": "shmuel",
+   "prop": "p_general_eruv",
+   "locus": "Eruvin.81b.14",
+   "daf": "81b",
+   "sentenceId": 13
+  }
+ ],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "split_shmuel",
+   "kind": "attribution",
+   "subject": "shmuel",
+   "label_en": "What does shmuel hold? (by transmitting tradition)",
+   "goal_display": "split_attribution(shmuel, P1, P2)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null
+  }
+ ],
+ "kb": "svara/eruvin_81b_halakha_kerabbi_yehuda_veeruvin.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_this_halakha",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Shmuel rules like Rabbi Yehuda in the consent dispute.",
+    "locus": "Eruvin.81b.14",
+    "daf": "81b",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "halakha_ke",
+      "args": [
+       "eruv_chatzerot_shelo_midaat",
+       "r_yehuda"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_general_eruv",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Shmuel says more generally that in eruv matters the ruling follows Rabbi Yehuda.",
+    "locus": "Eruvin.81b.14",
+    "daf": "81b",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "halakha_ke",
+      "args": [
+       "kol_divrei_r_yehuda_beeruvin",
+       "r_yehuda"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:rav_yehuda",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav yehuda",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:shmuel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "shmuel",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:shmuel",
+    "target": "prop:p_this_halakha",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:shmuel",
+    "target": "prop:p_general_eruv",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_yehuda",
+    "target": "prop:p_this_halakha",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "shmuel"
+   },
+   {
+    "source": "voice:rav_yehuda",
+    "target": "prop:p_general_eruv",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "shmuel"
+   }
+  ]
+ },
+ "kbVersion": "sha256-bc611c7c2eeb4aaf"
+}
