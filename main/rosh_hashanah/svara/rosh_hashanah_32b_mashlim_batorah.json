@@ -1,0 +1,330 @@
+{
+ "sugya": "rosh_hashanah_32b_mashlim_batorah",
+ "tractate": "Rosh_Hashanah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Rosh_Hashanah.32b.13",
+  "end": "Rosh_Hashanah.32b.13"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "r_yosei",
+   "kind": "tanna"
+  },
+  {
+   "id": "baraita_r_yosei",
+   "kind": "baraita"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_after",
+   "gloss_en": "The initial inference is that Torah works only after the fact.",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "im_hishlim_batorah",
+     "bediavad_velo_lekhatkhila"
+    ]
+   },
+   "locus": "Rosh_Hashanah.32b.13",
+   "daf": "32b",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_praise",
+   "gloss_en": "Rabbi Yosei praises concluding with Torah in the baraita.",
+   "content": {
+    "pred": "praised",
+    "args": [
+     "hamashlim_batorah"
+    ]
+   },
+   "locus": "Rosh_Hashanah.32b.13",
+   "daf": "32b",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_restate",
+   "gloss_en": "Read the Mishnah to say that he concludes with Torah.",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "shitat_r_yosei_besiyum_pesukei_mussaf",
+     "mashlim_batorah"
+    ]
+   },
+   "locus": "Rosh_Hashanah.32b.13",
+   "daf": "32b",
+   "sentenceId": 12
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_yosei",
+   "prop": "p_praise",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Rosh_Hashanah.32b.13",
+   "daf": "32b",
+   "sentenceId": 12
+  },
+  {
+   "holder": "stam",
+   "prop": "p_restate",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Rosh_Hashanah.32b.13",
+   "daf": "32b",
+   "sentenceId": 12
+  },
+  {
+   "holder": "stam",
+   "prop": "p_after",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_after)",
+   "locus": "Rosh_Hashanah.32b.13",
+   "daf": "32b",
+   "sentenceId": 12
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_after",
+   "assumes": "p_after",
+   "verdict": "abandoned",
+   "opened_by": "stam",
+   "discharge_locus": "Rosh_Hashanah.32b.13",
+   "discharge_concludes": "p_restate",
+   "entails_identity": null,
+   "quarantined": [
+    "p_after"
+   ],
+   "locus": "Rosh_Hashanah.32b.13",
+   "daf": "32b",
+   "sentenceId": 12
+  }
+ ],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_after",
+   "against": "p_after",
+   "kind": "tanya",
+   "by": "stam",
+   "source": "p_praise",
+   "gloss_en": "The baraita praises concluding with Torah, against the after-the-fact implication.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Rosh_Hashanah.32b.13",
+   "daf": "32b",
+   "sentenceId": 12
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/rosh_hashanah_32b_mashlim_batorah.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_after",
+    "type": "prop",
+    "label_he": "דִּיעֲבַד אִין לְכַתְּחִילָּה לָא",
+    "label_en": "The initial inference is that Torah works only after the fact.",
+    "locus": "Rosh_Hashanah.32b.13",
+    "daf": "32b",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "im_hishlim_batorah",
+       "bediavad_velo_lekhatkhila"
+      ]
+     }
+    },
+    "skel": [
+     54,
+     71
+    ]
+   },
+   {
+    "id": "prop:p_praise",
+    "type": "prop",
+    "label_he": "הַמַּשְׁלִים בַּתּוֹרָה הֲרֵי זֶה מְשׁוּבָּח",
+    "label_en": "Rabbi Yosei praises concluding with Torah in the baraita.",
+    "locus": "Rosh_Hashanah.32b.13",
+    "daf": "32b",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "praised",
+      "args": [
+       "hamashlim_batorah"
+      ]
+     }
+    },
+    "skel": [
+     88,
+     109
+    ]
+   },
+   {
+    "id": "prop:p_restate",
+    "type": "prop",
+    "label_he": "אֵימָא מַשְׁלִים",
+    "label_en": "Read the Mishnah to say that he concludes with Torah.",
+    "locus": "Rosh_Hashanah.32b.13",
+    "daf": "32b",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "shitat_r_yosei_besiyum_pesukei_mussaf",
+       "mashlim_batorah"
+      ]
+     }
+    },
+    "skel": [
+     109,
+     118
+    ]
+   },
+   {
+    "id": "objection:obj_after",
+    "type": "objection",
+    "label_he": "תניא",
+    "label_en": "The baraita praises concluding with Torah, against the after-the-fact implication.",
+    "locus": "Rosh_Hashanah.32b.13",
+    "daf": "32b",
+    "sentenceId": 12,
+    "data": {
+     "kind": "tanya",
+     "by": "stam",
+     "source": "p_praise",
+     "state": "live"
+    },
+    "skel": [
+     73,
+     77
+    ]
+   },
+   {
+    "id": "hypothesis:hyp_after",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: The initial inference is that Torah works only after the fact.",
+    "locus": "Rosh_Hashanah.32b.13",
+    "daf": "32b",
+    "sentenceId": 12,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam",
+     "discharge_locus": "Rosh_Hashanah.32b.13"
+    }
+   },
+   {
+    "id": "voice:r_yosei",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yosei",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_after",
+    "target": "prop:p_after",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam",
+    "target": "objection:obj_after",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_after",
+    "target": "prop:p_praise",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_after",
+    "target": "prop:p_after",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_after",
+    "target": "prop:p_restate",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_after",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_yosei",
+    "target": "prop:p_praise",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_restate",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_after",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_after)"
+   }
+  ]
+ },
+ "kbVersion": "sha256-3617f66041b2aba4"
+}

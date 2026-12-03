@@ -1,0 +1,212 @@
+{
+ "sugya": "rosh_hashanah_24a_tzefonah_oderomah",
+ "tractate": "Rosh_Hashanah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Rosh_Hashanah.24a.2",
+  "end": "Rosh_Hashanah.24a.2"
+ },
+ "voices": [
+  {
+   "id": "baraita_one",
+   "kind": "baraita"
+  },
+  {
+   "id": "baraita_two",
+   "kind": "baraita"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_north",
+   "gloss_en": "The first baraita validates saying it was to the north and rejects south.",
+   "content": null,
+   "locus": "Rosh_Hashanah.24a.2",
+   "daf": "24a",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_south",
+   "gloss_en": "The other baraita validates south and rejects north.",
+   "content": null,
+   "locus": "Rosh_Hashanah.24a.2",
+   "daf": "24a",
+   "sentenceId": 1
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_one",
+   "prop": "p_north",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Rosh_Hashanah.24a.2",
+   "daf": "24a",
+   "sentenceId": 1
+  },
+  {
+   "holder": "baraita_two",
+   "prop": "p_south",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Rosh_Hashanah.24a.2",
+   "daf": "24a",
+   "sentenceId": 1
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_reversal",
+   "against": "p_north",
+   "kind": "tanya",
+   "by": "stam",
+   "source": "p_south",
+   "gloss_en": "The second baraita reverses the first.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Rosh_Hashanah.24a.2",
+   "daf": "24a",
+   "sentenceId": 1
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/rosh_hashanah_24a_tzefonah_oderomah.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_north",
+    "type": "prop",
+    "label_he": "לִצְפוֹנָהּ — דְּבָרָיו קַיָּימִין, לִדְרוֹמָהּ — לֹא אָמַר כְּלוּם",
+    "label_en": "The first baraita validates saying it was to the north and rejects south.",
+    "locus": "Rosh_Hashanah.24a.2",
+    "daf": "24a",
+    "sentenceId": 1,
+    "data": {},
+    "skel": [
+     30,
+     62
+    ]
+   },
+   {
+    "id": "prop:p_south",
+    "type": "prop",
+    "label_he": "לִדְרוֹמָהּ — דְּבָרָיו קַיָּימִין, לִצְפוֹנָהּ — לֹא אָמַר כְּלוּם",
+    "label_en": "The other baraita validates south and rejects north.",
+    "locus": "Rosh_Hashanah.24a.2",
+    "daf": "24a",
+    "sentenceId": 1,
+    "data": {},
+    "skel": [
+     73,
+     105
+    ]
+   },
+   {
+    "id": "objection:obj_reversal",
+    "type": "objection",
+    "label_he": "תניא",
+    "label_en": "The second baraita reverses the first.",
+    "locus": "Rosh_Hashanah.24a.2",
+    "daf": "24a",
+    "sentenceId": 1,
+    "data": {
+     "kind": "tanya",
+     "by": "stam",
+     "source": "p_south",
+     "state": "live"
+    },
+    "skel": [
+     64,
+     68
+    ]
+   },
+   {
+    "id": "voice:baraita_one",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita one",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:baraita_two",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita two",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_reversal",
+    "target": "prop:p_north",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam",
+    "target": "objection:obj_reversal",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_reversal",
+    "target": "prop:p_south",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:baraita_one",
+    "target": "prop:p_north",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_two",
+    "target": "prop:p_south",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-3617f66041b2aba4"
+}

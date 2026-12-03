@@ -1,0 +1,273 @@
+{
+ "sugya": "rosh_hashanah_8b_yovel_beasarah_betishrei",
+ "tractate": "Rosh_Hashanah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Rosh_Hashanah.2a.3",
+  "end": "Rosh_Hashanah.8b.8"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishna_yovel",
+   "gloss_en": "The Mishnah counts Jubilee among the years that begin on 1 Tishrei.",
+   "content": {
+    "pred": "zman",
+    "args": [
+     "rosh_hashanah_leyovel",
+     "echad_betishrei"
+    ]
+   },
+   "locus": "Rosh_Hashanah.2a.3",
+   "daf": "2a",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_kippur_shofar",
+   "gloss_en": "The Torah places sounding the Jubilee shofar on Yom Kippur.",
+   "content": {
+    "pred": "pasuk",
+    "args": [
+     "beyom_hakippurim_taaviru_shofar"
+    ]
+   },
+   "locus": "Rosh_Hashanah.8b.8",
+   "daf": "8b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_yovel_tenth",
+   "gloss_en": "Does the Jubilee not begin on 10 Tishrei, given the shofar verse?",
+   "content": {
+    "pred": "zman",
+    "args": [
+     "rosh_hashanah_leyovel",
+     "asara_betishrei"
+    ]
+   },
+   "locus": "Rosh_Hashanah.8b.8",
+   "daf": "8b",
+   "sentenceId": 7
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_mishna_yovel",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Rosh_Hashanah.2a.3",
+   "daf": "2a",
+   "sentenceId": 2
+  },
+  {
+   "holder": "stam",
+   "prop": "p_kippur_shofar",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Rosh_Hashanah.8b.8",
+   "daf": "8b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam",
+   "prop": "p_yovel_tenth",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Rosh_Hashanah.8b.8",
+   "daf": "8b",
+   "sentenceId": 7
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_timing",
+   "against": "p_mishna_yovel",
+   "kind": "svara",
+   "by": "stam",
+   "source": "p_kippur_shofar",
+   "gloss_en": "The shofar verse seems to make Jubilee begin on the tenth. The resolution is in the next frozen unit.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Rosh_Hashanah.8b.8",
+   "daf": "8b",
+   "sentenceId": 7
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/rosh_hashanah_8b_yovel_beasarah_betishrei.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishna_yovel",
+    "type": "prop",
+    "label_he": "בְּאֶחָד בְּתִשְׁרִי רֹאשׁ הַשָּׁנָה לַשָּׁנִים וְלַשְּׁמִיטִּין וְלַיּוֹבְלוֹת",
+    "label_en": "The Mishnah counts Jubilee among the years that begin on 1 Tishrei.",
+    "locus": "Rosh_Hashanah.2a.3",
+    "daf": "2a",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "zman",
+      "args": [
+       "rosh_hashanah_leyovel",
+       "echad_betishrei"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     37
+    ]
+   },
+   {
+    "id": "prop:p_kippur_shofar",
+    "type": "prop",
+    "label_he": "בְּיוֹם הַכִּפּוּרִים תַּעֲבִירוּ שׁוֹפָר",
+    "label_en": "The Torah places sounding the Jubilee shofar on Yom Kippur.",
+    "locus": "Rosh_Hashanah.8b.8",
+    "daf": "8b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "pasuk",
+      "args": [
+       "beyom_hakippurim_taaviru_shofar"
+      ]
+     }
+    },
+    "skel": [
+     50,
+     71
+    ]
+   },
+   {
+    "id": "prop:p_yovel_tenth",
+    "type": "prop",
+    "label_he": "יוֹבְלוֹת בַּעֲשָׂרָה בְּתִשְׁרִי הוּא",
+    "label_en": "Does the Jubilee not begin on 10 Tishrei, given the shofar verse?",
+    "locus": "Rosh_Hashanah.8b.8",
+    "daf": "8b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "zman",
+      "args": [
+       "rosh_hashanah_leyovel",
+       "asara_betishrei"
+      ]
+     }
+    },
+    "skel": [
+     26,
+     45
+    ]
+   },
+   {
+    "id": "objection:obj_timing",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "The shofar verse seems to make Jubilee begin on the tenth. The resolution is in the next frozen uni…",
+    "locus": "Rosh_Hashanah.8b.8",
+    "daf": "8b",
+    "sentenceId": 7,
+    "data": {
+     "kind": "svara",
+     "by": "stam",
+     "source": "p_kippur_shofar",
+     "state": "live"
+    }
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_timing",
+    "target": "prop:p_mishna_yovel",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam",
+    "target": "objection:obj_timing",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_timing",
+    "target": "prop:p_kippur_shofar",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_mishna_yovel",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_kippur_shofar",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_yovel_tenth",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-3617f66041b2aba4"
+}
