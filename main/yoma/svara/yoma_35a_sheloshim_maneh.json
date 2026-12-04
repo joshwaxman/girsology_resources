@@ -1,0 +1,220 @@
+{
+ "sugya": "yoma_35a_sheloshim_maneh",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.34b.8",
+  "end": "Yoma.35a.3"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "chachamim",
+   "kind": "collective"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_total_thirty",
+   "gloss_en": "The Sages give eighteen maneh for the morning clothes, twelve for the afternoon, for a total of thirty.",
+   "content": {
+    "pred": "cost",
+    "args": [
+     "bigdei_butz_boker_vearvit",
+     "sheloshim_maneh"
+    ]
+   },
+   "locus": "Yoma.34b.8",
+   "daf": "34b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_no_lower_total",
+   "gloss_en": "On the Sages' scale, they do not make the garments for less than this total.",
+   "content": {
+    "pred": "minimum_cost",
+    "args": [
+     "bigdei_butz_boker_vearvit",
+     "sheloshim_maneh"
+    ]
+   },
+   "locus": "Yoma.35a.3",
+   "daf": "35a",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_cost_may_shift",
+   "gloss_en": "One may decrease the amount on these and increase it on the other garments.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "shiur_bigdei_butz_batzir_mehanei_vetafei_ahanei"
+    ]
+   },
+   "locus": "Yoma.35a.3",
+   "daf": "35a",
+   "sentenceId": 2
+  }
+ ],
+ "commits": [
+  {
+   "holder": "chachamim",
+   "prop": "p_total_thirty",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.34b.8",
+   "daf": "34b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam",
+   "prop": "p_no_lower_total",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.35a.3",
+   "daf": "35a",
+   "sentenceId": 2
+  },
+  {
+   "holder": "stam",
+   "prop": "p_cost_may_shift",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.35a.3",
+   "daf": "35a",
+   "sentenceId": 2
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_35a_sheloshim_maneh.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_total_thirty",
+    "type": "prop",
+    "label_he": "בשחר היה לובש של שמונה עשר מנה ובין הערבים של שנים עשר מנה הכל השלשים מנה",
+    "label_en": "The Sages give eighteen maneh for the morning clothes, twelve for the afternoon, for a total of thi…",
+    "locus": "Yoma.34b.8",
+    "daf": "34b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "cost",
+      "args": [
+       "bigdei_butz_boker_vearvit",
+       "sheloshim_maneh"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_no_lower_total",
+    "type": "prop",
+    "label_he": "דבציר מהני לא נעביד",
+    "label_en": "On the Sages' scale, they do not make the garments for less than this total.",
+    "locus": "Yoma.35a.3",
+    "daf": "35a",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "minimum_cost",
+      "args": [
+       "bigdei_butz_boker_vearvit",
+       "sheloshim_maneh"
+      ]
+     }
+    },
+    "skel": [
+     62,
+     78
+    ]
+   },
+   {
+    "id": "prop:p_cost_may_shift",
+    "type": "prop",
+    "label_he": "הא אי בציר מהני וטפי אהני לית לן בה",
+    "label_en": "One may decrease the amount on these and increase it on the other garments.",
+    "locus": "Yoma.35a.3",
+    "daf": "35a",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "shiur_bigdei_butz_batzir_mehanei_vetafei_ahanei"
+      ]
+     }
+    },
+    "skel": [
+     78,
+     105
+    ]
+   },
+   {
+    "id": "voice:chachamim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "chachamim",
+    "data": {
+     "kind": "collective"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:chachamim",
+    "target": "prop:p_total_thirty",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_no_lower_total",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_cost_may_shift",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

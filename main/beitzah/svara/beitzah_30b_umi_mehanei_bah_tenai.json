@@ -1,0 +1,184 @@
+{
+ "sugya": "beitzah_30b_umi_mehanei_bah_tenai",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.30b.8",
+  "end": "Beitzah.30b.8"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "baraita_wood",
+   "kind": "baraita"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_festival_sukkah_ban",
+   "gloss_en": "All agree that the festival sukkah is prohibited for this use during the festival.",
+   "content": null,
+   "locus": "Beitzah.30b.8",
+   "daf": "30b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_condition_clause",
+   "gloss_en": "The baraita says that if one stipulated concerning it, its use follows the stipulation.",
+   "content": null,
+   "locus": "Beitzah.30b.8",
+   "daf": "30b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_condition_works",
+   "gloss_en": "Can a stipulation be effective in that case?",
+   "content": null,
+   "locus": "Beitzah.30b.8",
+   "daf": "30b",
+   "sentenceId": 7
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_wood",
+   "prop": "p_festival_sukkah_ban",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.30b.8",
+   "daf": "30b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "baraita_wood",
+   "prop": "p_condition_clause",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.30b.8",
+   "daf": "30b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam",
+   "prop": "p_condition_works",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Beitzah.30b.8",
+   "daf": "30b",
+   "sentenceId": 7
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_30b_umi_mehanei_bah_tenai.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_festival_sukkah_ban",
+    "type": "prop",
+    "label_he": "ושוין בסוכת החג בחג שהיא אסורה",
+    "label_en": "All agree that the festival sukkah is prohibited for this use during the festival.",
+    "locus": "Beitzah.30b.8",
+    "daf": "30b",
+    "sentenceId": 7,
+    "data": {},
+    "skel": [
+     0,
+     25
+    ]
+   },
+   {
+    "id": "prop:p_condition_clause",
+    "type": "prop",
+    "label_he": "ואם התנה עליה הכל לפי תנאו",
+    "label_en": "The baraita says that if one stipulated concerning it, its use follows the stipulation.",
+    "locus": "Beitzah.30b.8",
+    "daf": "30b",
+    "sentenceId": 7,
+    "data": {},
+    "skel": [
+     25,
+     46
+    ]
+   },
+   {
+    "id": "prop:p_condition_works",
+    "type": "prop",
+    "label_he": "ומי מהני בה תנאי",
+    "label_en": "Can a stipulation be effective in that case?",
+    "locus": "Beitzah.30b.8",
+    "daf": "30b",
+    "sentenceId": 7,
+    "data": {},
+    "skel": [
+     46,
+     59
+    ]
+   },
+   {
+    "id": "voice:baraita_wood",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita wood",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:baraita_wood",
+    "target": "prop:p_festival_sukkah_ban",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_wood",
+    "target": "prop:p_condition_clause",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_condition_works",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

@@ -1,0 +1,170 @@
+{
+ "sugya": "meilah_21a_devarim_shebalev",
+ "tractate": "Meilah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Meilah.21a.2",
+  "end": "Meilah.21a.6"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_either",
+   "gloss_en": "The principal remains liable despite claiming his unspoken preference favored the other allowed place.",
+   "content": {
+    "pred": "chayav",
+    "args": [
+     "baal_habayit_amar_chalon_o_deluskema_vehevi"
+    ]
+   },
+   "locus": "Meilah.21a.2",
+   "daf": "21a",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_no_effect",
+   "gloss_en": "Unexpressed matters are not legally operative words.",
+   "content": {
+    "pred": "principle",
+    "args": [
+     "devarim_shebalev_einam_devarim"
+    ]
+   },
+   "locus": "Meilah.21a.6",
+   "daf": "21a",
+   "sentenceId": 5
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_either",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.21a.2",
+   "daf": "21a",
+   "sentenceId": 1
+  },
+  {
+   "holder": "stam",
+   "prop": "p_no_effect",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.21a.6",
+   "daf": "21a",
+   "sentenceId": 5
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/meilah_21a_devarim_shebalev.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_either",
+    "type": "prop",
+    "label_he": "בַּעַל הַבַּיִת מָעַל",
+    "label_en": "The principal remains liable despite claiming his unspoken preference favored the other allowed pla…",
+    "locus": "Meilah.21a.2",
+    "daf": "21a",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "chayav",
+      "args": [
+       "baal_habayit_amar_chalon_o_deluskema_vehevi"
+      ]
+     }
+    },
+    "skel": [
+     80,
+     90
+    ]
+   },
+   {
+    "id": "prop:p_no_effect",
+    "type": "prop",
+    "label_he": "דְּבָרִים שֶׁבַּלֵּב אֵינָם דְּבָרִים",
+    "label_en": "Unexpressed matters are not legally operative words.",
+    "locus": "Meilah.21a.6",
+    "daf": "21a",
+    "sentenceId": 5,
+    "data": {
+     "content": {
+      "pred": "principle",
+      "args": [
+       "devarim_shebalev_einam_devarim"
+      ]
+     }
+    },
+    "skel": [
+     13,
+     31
+    ]
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_either",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_no_effect",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

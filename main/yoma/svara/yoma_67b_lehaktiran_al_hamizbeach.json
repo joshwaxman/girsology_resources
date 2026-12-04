@@ -1,0 +1,202 @@
+{
+ "sugya": "yoma_67b_lehaktiran_al_hamizbeach",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.67b.15",
+  "end": "Yoma.67b.15"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "mishnah_yoma",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_burned_them_reading",
+   "gloss_en": "Would the Mishnah mean that the High Priest burned the portions at this point?",
+   "content": null,
+   "locus": "Yoma.67b.15",
+   "daf": "67b",
+   "sentenceId": 14
+  },
+  {
+   "id": "p_intended_for_the_altar",
+   "gloss_en": "Read the phrase as “in order to burn them on the altar.”",
+   "content": {
+    "pred": "mishnah_reading",
+    "args": [
+     "lehaktiran_al_gabei_mizbeach"
+    ]
+   },
+   "locus": "Yoma.67b.15",
+   "daf": "67b",
+   "sentenceId": 14
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam",
+   "prop": "p_burned_them_reading",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_burned_immediately)",
+   "locus": "Yoma.67b.15",
+   "daf": "67b",
+   "sentenceId": 14
+  },
+  {
+   "holder": "stam",
+   "prop": "p_intended_for_the_altar",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.67b.15",
+   "daf": "67b",
+   "sentenceId": 14
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_burned_immediately",
+   "assumes": "p_burned_them_reading",
+   "verdict": "abandoned",
+   "opened_by": "stam",
+   "discharge_locus": "Yoma.67b.15",
+   "discharge_concludes": "p_intended_for_the_altar",
+   "entails_identity": null,
+   "quarantined": [
+    "p_burned_them_reading"
+   ],
+   "locus": "Yoma.67b.15",
+   "daf": "67b",
+   "sentenceId": 14
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_67b_lehaktiran_al_hamizbeach.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_burned_them_reading",
+    "type": "prop",
+    "label_he": "והקטירן סלקא דעתך",
+    "label_en": "Would the Mishnah mean that the High Priest burned the portions at this point?",
+    "locus": "Yoma.67b.15",
+    "daf": "67b",
+    "sentenceId": 14,
+    "data": {},
+    "skel": [
+     2,
+     17
+    ]
+   },
+   {
+    "id": "prop:p_intended_for_the_altar",
+    "type": "prop",
+    "label_he": "אלא אימא להקטירן על גבי מזבח",
+    "label_en": "Read the phrase as “in order to burn them on the altar.”",
+    "locus": "Yoma.67b.15",
+    "daf": "67b",
+    "sentenceId": 14,
+    "data": {
+     "content": {
+      "pred": "mishnah_reading",
+      "args": [
+       "lehaktiran_al_gabei_mizbeach"
+      ]
+     }
+    },
+    "skel": [
+     17,
+     40
+    ]
+   },
+   {
+    "id": "hypothesis:hyp_burned_immediately",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: Would the Mishnah mean that the High Priest burned the portions at this point?",
+    "locus": "Yoma.67b.15",
+    "daf": "67b",
+    "sentenceId": 14,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam",
+     "discharge_locus": "Yoma.67b.15"
+    },
+    "skel": [
+     9,
+     17
+    ]
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:hyp_burned_immediately",
+    "target": "prop:p_burned_them_reading",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_burned_immediately",
+    "target": "prop:p_intended_for_the_altar",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_burned_immediately",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_burned_them_reading",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_burned_immediately)"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_intended_for_the_altar",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

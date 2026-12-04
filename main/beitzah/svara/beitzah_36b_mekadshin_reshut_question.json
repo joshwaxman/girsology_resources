@@ -1,0 +1,142 @@
+{
+ "sugya": "beitzah_36b_mekadshin_reshut_question",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.36b.10",
+  "end": "Beitzah.36b.18"
+ },
+ "voices": [
+  {
+   "id": "stam_beitzah",
+   "kind": "stam"
+  },
+  {
+   "id": "matnitin_shevut_reshut_mitzva",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishnah_betrothal_reshut",
+   "gloss_en": "The Mishnah lists betrothal among the acts in the reshut category.",
+   "content": null,
+   "locus": "Beitzah.36b.10",
+   "daf": "36b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_betrothal_mitzvah_question",
+   "gloss_en": "Does one not perform a mitzvah by betrothing?",
+   "content": null,
+   "locus": "Beitzah.36b.18",
+   "daf": "36b",
+   "sentenceId": 17
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_shevut_reshut_mitzva",
+   "prop": "p_mishnah_betrothal_reshut",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.36b.10",
+   "daf": "36b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam_beitzah",
+   "prop": "p_betrothal_mitzvah_question",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Beitzah.36b.18",
+   "daf": "36b",
+   "sentenceId": 17
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_36b_mekadshin_reshut_question.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishnah_betrothal_reshut",
+    "type": "prop",
+    "label_he": "וְאֵלּוּ הֵן מִשּׁוּם רְשׁוּת ... וְלֹא מְקַדְּשִׁין",
+    "label_en": "The Mishnah lists betrothal among the acts in the reshut category.",
+    "locus": "Beitzah.36b.10",
+    "daf": "36b",
+    "sentenceId": 9,
+    "data": {}
+   },
+   {
+    "id": "prop:p_betrothal_mitzvah_question",
+    "type": "prop",
+    "label_he": "וְהָא מִצְוָה קָעָבֵיד!",
+    "label_en": "Does one not perform a mitzvah by betrothing?",
+    "locus": "Beitzah.36b.18",
+    "daf": "36b",
+    "sentenceId": 17,
+    "data": {},
+    "skel": [
+     9,
+     21
+    ]
+   },
+   {
+    "id": "voice:matnitin_shevut_reshut_mitzva",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin shevut reshut mitzva",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_beitzah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam beitzah",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_shevut_reshut_mitzva",
+    "target": "prop:p_mishnah_betrothal_reshut",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_beitzah",
+    "target": "prop:p_betrothal_mitzvah_question",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

@@ -1,0 +1,343 @@
+{
+ "sugya": "horayot_5b_gerirah_shevet_echad",
+ "tractate": "Horayot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Horayot.5a.3",
+  "end": "Horayot.5b.4"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "r_yehuda",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_local_court",
+   "gloss_en": "Rabbi Yehuda rules that if a tribe acts on its own court’s ruling, that tribe alone is liable.",
+   "content": {
+    "pred": "conditional_din",
+    "args": [
+     "shevet_follows_own_court",
+     "other_tribes_exempt"
+    ]
+   },
+   "locus": "Horayot.5a.3",
+   "daf": "5a",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_draw_one_tribe",
+   "gloss_en": "If one tribe acts on the High Court’s instruction, do the other tribes bring offerings according to Rabbi Yehuda?",
+   "content": null,
+   "locus": "Horayot.5b.4",
+   "daf": "5b",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_only_majority",
+   "gloss_en": "Perhaps the other tribes bring only alongside seven sinning tribes because they are a majority, and do not bring alongside one.",
+   "content": {
+    "pred": "conditional_din",
+    "args": [
+     "shevet_follows_great_court",
+     "other_tribes_exempt"
+    ]
+   },
+   "locus": "Horayot.5b.4",
+   "daf": "5b",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_even_one",
+   "gloss_en": "Perhaps the two cases do not differ and the others bring alongside one tribe as well.",
+   "content": {
+    "pred": "conditional_din",
+    "args": [
+     "shevet_follows_great_court",
+     "other_tribes_incur_bulls"
+    ]
+   },
+   "locus": "Horayot.5b.4",
+   "daf": "5b",
+   "sentenceId": 3
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_yehuda",
+   "prop": "p_local_court",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Horayot.5a.3",
+   "daf": "5a",
+   "sentenceId": 2
+  },
+  {
+   "holder": "stam",
+   "prop": "p_draw_one_tribe",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Horayot.5b.4",
+   "daf": "5b",
+   "sentenceId": 3
+  },
+  {
+   "holder": "stam",
+   "prop": "p_only_majority",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_only_majority)",
+   "locus": "Horayot.5b.4",
+   "daf": "5b",
+   "sentenceId": 3
+  },
+  {
+   "holder": "stam",
+   "prop": "p_even_one",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_even_one)",
+   "locus": "Horayot.5b.4",
+   "daf": "5b",
+   "sentenceId": 3
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_only_majority",
+   "assumes": "p_only_majority",
+   "verdict": "open",
+   "opened_by": "stam",
+   "discharge_locus": null,
+   "discharge_concludes": null,
+   "entails_identity": null,
+   "quarantined": [
+    "p_only_majority"
+   ],
+   "locus": "Horayot.5b.4",
+   "daf": "5b",
+   "sentenceId": 3
+  },
+  {
+   "id": "hyp_even_one",
+   "assumes": "p_even_one",
+   "verdict": "open",
+   "opened_by": "stam",
+   "discharge_locus": null,
+   "discharge_concludes": null,
+   "entails_identity": null,
+   "quarantined": [
+    "p_even_one"
+   ],
+   "locus": "Horayot.5b.4",
+   "daf": "5b",
+   "sentenceId": 3
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/horayot_5b_gerirah_shevet_echad.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_local_court",
+    "type": "prop",
+    "label_he": "אותו שבט הוא חייב, ושאר כל השבטים פטורין, דברי רבי יהודה",
+    "label_en": "Rabbi Yehuda rules that if a tribe acts on its own court’s ruling, that tribe alone is liable.",
+    "locus": "Horayot.5a.3",
+    "daf": "5a",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "conditional_din",
+      "args": [
+       "shevet_follows_own_court",
+       "other_tribes_exempt"
+      ]
+     }
+    },
+    "skel": [
+     41,
+     85
+    ]
+   },
+   {
+    "id": "prop:p_draw_one_tribe",
+    "type": "prop",
+    "label_he": "שבט אחד לרבי יהודה בהוראת בית דין הגדול, מי מייתו שאר שבטים או לא?",
+    "label_en": "If one tribe acts on the High Court’s instruction, do the other tribes bring offerings according to…",
+    "locus": "Horayot.5b.4",
+    "daf": "5b",
+    "sentenceId": 3,
+    "data": {},
+    "skel": [
+     27,
+     78
+    ]
+   },
+   {
+    "id": "prop:p_only_majority",
+    "type": "prop",
+    "label_he": "שבעה שבטים הוא דמייתו שאר שבטים בהדייהו, משום דאיכא רובא, אבל חד שבט, דליכא רובא – לא",
+    "label_en": "Perhaps the other tribes bring only alongside seven sinning tribes because they are a majority, and…",
+    "locus": "Horayot.5b.4",
+    "daf": "5b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "conditional_din",
+      "args": [
+       "shevet_follows_great_court",
+       "other_tribes_exempt"
+      ]
+     }
+    },
+    "skel": [
+     86,
+     151
+    ]
+   },
+   {
+    "id": "prop:p_even_one",
+    "type": "prop",
+    "label_he": "או דילמא לא שנא",
+    "label_en": "Perhaps the two cases do not differ and the others bring alongside one tribe as well.",
+    "locus": "Horayot.5b.4",
+    "daf": "5b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "conditional_din",
+      "args": [
+       "shevet_follows_great_court",
+       "other_tribes_incur_bulls"
+      ]
+     }
+    }
+   },
+   {
+    "id": "hypothesis:hyp_only_majority",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: Perhaps the other tribes bring only alongside seven sinning tribes because they are a majo…",
+    "locus": "Horayot.5b.4",
+    "daf": "5b",
+    "sentenceId": 3,
+    "data": {
+     "verdict": "open",
+     "opened_by": "stam"
+    }
+   },
+   {
+    "id": "hypothesis:hyp_even_one",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: Perhaps the two cases do not differ and the others bring alongside one tribe as well.",
+    "locus": "Horayot.5b.4",
+    "daf": "5b",
+    "sentenceId": 3,
+    "data": {
+     "verdict": "open",
+     "opened_by": "stam"
+    }
+   },
+   {
+    "id": "voice:r_yehuda",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yehuda",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:hyp_only_majority",
+    "target": "prop:p_only_majority",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_only_majority",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_even_one",
+    "target": "prop:p_even_one",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_even_one",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_yehuda",
+    "target": "prop:p_local_court",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_draw_one_tribe",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_only_majority",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_only_majority)"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_even_one",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_even_one)"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

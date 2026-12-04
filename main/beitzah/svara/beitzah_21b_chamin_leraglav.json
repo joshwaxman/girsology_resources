@@ -1,0 +1,227 @@
+{
+ "sugya": "beitzah_21b_chamin_leraglav",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.21b.12",
+  "end": "Beitzah.21b.12"
+ },
+ "voices": [
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  },
+  {
+   "id": "beit_shammai",
+   "kind": "school"
+  },
+  {
+   "id": "beit_hillel",
+   "kind": "school"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_bs_water_for_feet",
+   "gloss_en": "One may heat water for washing one's feet only if it is fit for drinking.",
+   "content": null,
+   "locus": "Beitzah.21b.12",
+   "daf": "21b",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_bh_water_for_feet",
+   "gloss_en": "One may heat water for washing one's feet.",
+   "content": null,
+   "locus": "Beitzah.21b.12",
+   "daf": "21b",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_fire_for_warming",
+   "gloss_en": "One may make a fire and warm oneself by it.",
+   "content": null,
+   "locus": "Beitzah.21b.12",
+   "daf": "21b",
+   "sentenceId": 11
+  }
+ ],
+ "commits": [
+  {
+   "holder": "beit_shammai",
+   "prop": "p_bs_water_for_feet",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.21b.12",
+   "daf": "21b",
+   "sentenceId": 11
+  },
+  {
+   "holder": "beit_hillel",
+   "prop": "p_bh_water_for_feet",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.21b.12",
+   "daf": "21b",
+   "sentenceId": 11
+  },
+  {
+   "holder": "mishnah",
+   "prop": "p_fire_for_warming",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.21b.12",
+   "daf": "21b",
+   "sentenceId": 11
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_water_for_feet",
+   "topic": "festival_heating_water_for_feet",
+   "parties": [
+    "beit_shammai",
+    "beit_hillel"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_21b_chamin_leraglav.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_bs_water_for_feet",
+    "type": "prop",
+    "label_he": "לֹא יָחֵם אָדָם חַמִּין לְרַגְלָיו אֶלָּא אִם כֵּן רְאוּיִין לִשְׁתִיָּה",
+    "label_en": "One may heat water for washing one's feet only if it is fit for drinking.",
+    "locus": "Beitzah.21b.12",
+    "daf": "21b",
+    "sentenceId": 11,
+    "data": {},
+    "skel": [
+     17,
+     53
+    ]
+   },
+   {
+    "id": "prop:p_bh_water_for_feet",
+    "type": "prop",
+    "label_he": "וּבֵית הִלֵּל מַתִּירִין",
+    "label_en": "One may heat water for washing one's feet.",
+    "locus": "Beitzah.21b.12",
+    "daf": "21b",
+    "sentenceId": 11,
+    "data": {},
+    "skel": [
+     53,
+     66
+    ]
+   },
+   {
+    "id": "prop:p_fire_for_warming",
+    "type": "prop",
+    "label_he": "עוֹשֶׂה אָדָם מְדוּרָה וּמִתְחַמֵּם כְּנֶגְדָּהּ",
+    "label_en": "One may make a fire and warm oneself by it.",
+    "locus": "Beitzah.21b.12",
+    "daf": "21b",
+    "sentenceId": 11,
+    "data": {},
+    "skel": [
+     66,
+     89
+    ]
+   },
+   {
+    "id": "dispute:disp_water_for_feet",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "festival heating water for feet",
+    "data": {
+     "topic": "festival_heating_water_for_feet"
+    }
+   },
+   {
+    "id": "voice:beit_hillel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit hillel",
+    "data": {
+     "kind": "school"
+    }
+   },
+   {
+    "id": "voice:beit_shammai",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit shammai",
+    "data": {
+     "kind": "school"
+    }
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_water_for_feet",
+    "target": "voice:beit_shammai",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_water_for_feet",
+    "target": "voice:beit_hillel",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:beit_shammai",
+    "target": "prop:p_bs_water_for_feet",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:beit_hillel",
+    "target": "prop:p_bh_water_for_feet",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_fire_for_warming",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

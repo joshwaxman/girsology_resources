@@ -1,0 +1,225 @@
+{
+ "sugya": "yoma_18a_solet_ubeitzim",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.18a.14",
+  "end": "Yoma.18a.14"
+ },
+ "voices": [
+  {
+   "id": "r_yehuda_ben_nekosa",
+   "kind": "tanna"
+  },
+  {
+   "id": "baraita_respondents",
+   "kind": "collective"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_ben_nekosa_feed",
+   "gloss_en": "Feed the High Priest fine flour and eggs to loosen his bowels.",
+   "content": null,
+   "locus": "Yoma.18a.14",
+   "daf": "18a",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_food_heating",
+   "gloss_en": "All the more, you would thereby bring him to heating or arousal.",
+   "content": null,
+   "locus": "Yoma.18a.14",
+   "daf": "18a",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_yehuda_ben_nekosa",
+   "prop": "p_ben_nekosa_feed",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.18a.14",
+   "daf": "18a",
+   "sentenceId": 13
+  },
+  {
+   "holder": "baraita_respondents",
+   "prop": "p_food_heating",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.18a.14",
+   "daf": "18a",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_eggs_for_high_priest",
+   "topic": "solet_ubeitzim_lakohen_hagadol",
+   "parties": [
+    "r_yehuda_ben_nekosa",
+    "baraita_respondents"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_food_heating",
+   "against": "p_ben_nekosa_feed",
+   "kind": "svara",
+   "by": "baraita_respondents",
+   "source": "p_food_heating",
+   "gloss_en": "The respondents object that the proposed food would bring the High Priest to arousal.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Yoma.18a.14",
+   "daf": "18a",
+   "sentenceId": 13
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_18a_solet_ubeitzim.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_ben_nekosa_feed",
+    "type": "prop",
+    "label_he": "מאכילין אותו סלתות וביצים כדי למסמסו",
+    "label_en": "Feed the High Priest fine flour and eggs to loosen his bowels.",
+    "locus": "Yoma.18a.14",
+    "daf": "18a",
+    "sentenceId": 13,
+    "data": {},
+    "skel": [
+     48,
+     79
+    ]
+   },
+   {
+    "id": "prop:p_food_heating",
+    "type": "prop",
+    "label_he": "כל שכן שאתה מביאו לידי חימום",
+    "label_en": "All the more, you would thereby bring him to heating or arousal.",
+    "locus": "Yoma.18a.14",
+    "daf": "18a",
+    "sentenceId": 13,
+    "data": {},
+    "skel": [
+     85,
+     108
+    ]
+   },
+   {
+    "id": "objection:obj_food_heating",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "The respondents object that the proposed food would bring the High Priest to arousal.",
+    "locus": "Yoma.18a.14",
+    "daf": "18a",
+    "sentenceId": 13,
+    "data": {
+     "kind": "svara",
+     "by": "baraita_respondents",
+     "source": "p_food_heating",
+     "state": "live"
+    }
+   },
+   {
+    "id": "dispute:disp_eggs_for_high_priest",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "solet ubeitzim lakohen hagadol",
+    "data": {
+     "topic": "solet_ubeitzim_lakohen_hagadol"
+    }
+   },
+   {
+    "id": "voice:baraita_respondents",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita respondents",
+    "data": {
+     "kind": "collective"
+    }
+   },
+   {
+    "id": "voice:r_yehuda_ben_nekosa",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yehuda ben nekosa",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_food_heating",
+    "target": "prop:p_ben_nekosa_feed",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:baraita_respondents",
+    "target": "objection:obj_food_heating",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_food_heating",
+    "target": "prop:p_food_heating",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_eggs_for_high_priest",
+    "target": "voice:r_yehuda_ben_nekosa",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_eggs_for_high_priest",
+    "target": "voice:baraita_respondents",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_yehuda_ben_nekosa",
+    "target": "prop:p_ben_nekosa_feed",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_respondents",
+    "target": "prop:p_food_heating",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

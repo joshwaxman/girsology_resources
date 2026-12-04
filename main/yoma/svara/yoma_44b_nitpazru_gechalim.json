@@ -1,0 +1,160 @@
+{
+ "sugya": "yoma_44b_nitpazru_gechalim",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.44b.11",
+  "end": "Yoma.44b.11"
+ },
+ "voices": [
+  {
+   "id": "mishnah_yoma",
+   "kind": "mishnah"
+  },
+  {
+   "id": "tanna_gechalim",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_pan_of_four",
+   "gloss_en": "The cited Mishnah mentions scooping with four kav.",
+   "content": null,
+   "locus": "Yoma.44b.11",
+   "daf": "44b",
+   "sentenceId": 10
+  },
+  {
+   "id": "p_sweep_scattered_coals",
+   "gloss_en": "If a kav of coals scatters, he sweeps it into the channel.",
+   "content": {
+    "pred": "swept_into",
+    "args": [
+     "kav_gechalim_shenitpazer",
+     "amat_hamayim"
+    ]
+   },
+   "locus": "Yoma.44b.11",
+   "daf": "44b",
+   "sentenceId": 10
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_yoma",
+   "prop": "p_pan_of_four",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.44b.11",
+   "daf": "44b",
+   "sentenceId": 10
+  },
+  {
+   "holder": "tanna_gechalim",
+   "prop": "p_sweep_scattered_coals",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.44b.11",
+   "daf": "44b",
+   "sentenceId": 10
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_44b_nitpazru_gechalim.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_pan_of_four",
+    "type": "prop",
+    "label_he": "בכל יום בשל ארבעת קבין",
+    "label_en": "The cited Mishnah mentions scooping with four kav.",
+    "locus": "Yoma.44b.11",
+    "daf": "44b",
+    "sentenceId": 10,
+    "data": {},
+    "skel": [
+     0,
+     18
+    ]
+   },
+   {
+    "id": "prop:p_sweep_scattered_coals",
+    "type": "prop",
+    "label_he": "נתפזרו לו קב גחלים מכבדן לאמה",
+    "label_en": "If a kav of coals scatters, he sweeps it into the channel.",
+    "locus": "Yoma.44b.11",
+    "daf": "44b",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "swept_into",
+      "args": [
+       "kav_gechalim_shenitpazer",
+       "amat_hamayim"
+      ]
+     }
+    },
+    "skel": [
+     24,
+     48
+    ]
+   },
+   {
+    "id": "voice:mishnah_yoma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah yoma",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:tanna_gechalim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "tanna gechalim",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah_yoma",
+    "target": "prop:p_pan_of_four",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:tanna_gechalim",
+    "target": "prop:p_sweep_scattered_coals",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

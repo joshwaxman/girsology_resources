@@ -1,0 +1,156 @@
+{
+ "sugya": "yoma_44b_hatorah_chasa",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.43b.10",
+  "end": "Yoma.44b.9"
+ },
+ "voices": [
+  {
+   "id": "mishnah_yoma",
+   "kind": "mishnah"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_pan_lemma",
+   "gloss_en": "Ordinarily they scoop in silver.",
+   "content": null,
+   "locus": "Yoma.43b.10",
+   "daf": "43b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_why_pan",
+   "gloss_en": "The Torah has regard for Israel’s money.",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "mathta_kesef_yom_yom",
+     "chasa_al_mamonan_shel_yisrael"
+    ]
+   },
+   "locus": "Yoma.44b.9",
+   "daf": "44b",
+   "sentenceId": 8
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_yoma",
+   "prop": "p_pan_lemma",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.43b.10",
+   "daf": "43b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam",
+   "prop": "p_why_pan",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.44b.9",
+   "daf": "44b",
+   "sentenceId": 8
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_44b_hatorah_chasa.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_pan_lemma",
+    "type": "prop",
+    "label_he": "בכל יום היה חותה בשל כסף",
+    "label_en": "Ordinarily they scoop in silver.",
+    "locus": "Yoma.43b.10",
+    "daf": "43b",
+    "sentenceId": 9,
+    "data": {},
+    "skel": [
+     0,
+     19
+    ]
+   },
+   {
+    "id": "prop:p_why_pan",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The Torah has regard for Israel’s money.",
+    "locus": "Yoma.44b.9",
+    "daf": "44b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "mathta_kesef_yom_yom",
+       "chasa_al_mamonan_shel_yisrael"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:mishnah_yoma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah yoma",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah_yoma",
+    "target": "prop:p_pan_lemma",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_why_pan",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

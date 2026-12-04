@@ -1,0 +1,213 @@
+{
+ "sugya": "horayot_12b_tadir_umekudash",
+ "tractate": "Horayot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Horayot.12b.20",
+  "end": "Horayot.12b.20"
+ },
+ "voices": [
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_more_frequent_first",
+   "gloss_en": "When two things present themselves, the more frequent takes precedence.",
+   "content": {
+    "pred": "precedes",
+    "args": [
+     "tadir",
+     "sheeino_tadir"
+    ]
+   },
+   "locus": "Horayot.12b.20",
+   "daf": "12b",
+   "sentenceId": 19
+  },
+  {
+   "id": "p_more_sanctified_first",
+   "gloss_en": "The more sanctified of two takes precedence.",
+   "content": {
+    "pred": "precedes",
+    "args": [
+     "yoter_mekudash_mechavero",
+     "pachot_mekudash_mechavero"
+    ]
+   },
+   "locus": "Horayot.12b.20",
+   "daf": "12b",
+   "sentenceId": 19
+  },
+  {
+   "id": "p_priest_bull_first",
+   "gloss_en": "When both bulls are pending, the anointed priest's bull precedes the congregation's bull in every sacrificial action.",
+   "content": {
+    "pred": "precedes",
+    "args": [
+     "par_kohen_mashiach",
+     "par_heelem_davar_shel_tzibbur"
+    ]
+   },
+   "locus": "Horayot.12b.20",
+   "daf": "12b",
+   "sentenceId": 19
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_more_frequent_first",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Horayot.12b.20",
+   "daf": "12b",
+   "sentenceId": 19
+  },
+  {
+   "holder": "matnitin",
+   "prop": "p_more_sanctified_first",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Horayot.12b.20",
+   "daf": "12b",
+   "sentenceId": 19
+  },
+  {
+   "holder": "matnitin",
+   "prop": "p_priest_bull_first",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Horayot.12b.20",
+   "daf": "12b",
+   "sentenceId": 19
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/horayot_12b_tadir_umekudash.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_more_frequent_first",
+    "type": "prop",
+    "label_he": "כל התדיר מחבירו קודם את חבירו",
+    "label_en": "When two things present themselves, the more frequent takes precedence.",
+    "locus": "Horayot.12b.20",
+    "daf": "12b",
+    "sentenceId": 19,
+    "data": {
+     "content": {
+      "pred": "precedes",
+      "args": [
+       "tadir",
+       "sheeino_tadir"
+      ]
+     }
+    },
+    "skel": [
+     4,
+     28
+    ]
+   },
+   {
+    "id": "prop:p_more_sanctified_first",
+    "type": "prop",
+    "label_he": "וכל המקודש מחבירו קודם את חבירו",
+    "label_en": "The more sanctified of two takes precedence.",
+    "locus": "Horayot.12b.20",
+    "daf": "12b",
+    "sentenceId": 19,
+    "data": {
+     "content": {
+      "pred": "precedes",
+      "args": [
+       "yoter_mekudash_mechavero",
+       "pachot_mekudash_mechavero"
+      ]
+     }
+    },
+    "skel": [
+     28,
+     54
+    ]
+   },
+   {
+    "id": "prop:p_priest_bull_first",
+    "type": "prop",
+    "label_he": "פר המשיח קודם לפר העדה בכל מעשיו",
+    "label_en": "When both bulls are pending, the anointed priest's bull precedes the congregation's bull in every s…",
+    "locus": "Horayot.12b.20",
+    "daf": "12b",
+    "sentenceId": 19,
+    "data": {
+     "content": {
+      "pred": "precedes",
+      "args": [
+       "par_kohen_mashiach",
+       "par_heelem_davar_shel_tzibbur"
+      ]
+     }
+    },
+    "skel": [
+     74,
+     100
+    ]
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_more_frequent_first",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_more_sanctified_first",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_priest_bull_first",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

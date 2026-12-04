@@ -1,0 +1,160 @@
+{
+ "sugya": "yoma_17b_makriv_chelek_barosh",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.17b.3",
+  "end": "Yoma.17b.3"
+ },
+ "voices": [
+  {
+   "id": "mishnah_yoma",
+   "kind": "mishnah"
+  },
+  {
+   "id": "baraita_chelek_barosh",
+   "kind": "baraita"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_chooses_first",
+   "gloss_en": "The high priest has first choice in the offering and in taking a share.",
+   "content": null,
+   "locus": "Yoma.17b.3",
+   "daf": "17b",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_declares_offering",
+   "gloss_en": "The baraita specifies how he chooses an offering: he says, ‘I am offering this burnt offering,’ or ‘I am offering this meal offering.’",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "makriv_chelek_barosh",
+     "amirah_ola_zo_o_mincha_zo"
+    ]
+   },
+   "locus": "Yoma.17b.3",
+   "daf": "17b",
+   "sentenceId": 2
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_yoma",
+   "prop": "p_chooses_first",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.17b.3",
+   "daf": "17b",
+   "sentenceId": 2
+  },
+  {
+   "holder": "baraita_chelek_barosh",
+   "prop": "p_declares_offering",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.17b.3",
+   "daf": "17b",
+   "sentenceId": 2
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_17b_makriv_chelek_barosh.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_chooses_first",
+    "type": "prop",
+    "label_he": "שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
+    "label_en": "The high priest has first choice in the offering and in taking a share.",
+    "locus": "Yoma.17b.3",
+    "daf": "17b",
+    "sentenceId": 2,
+    "data": {},
+    "skel": [
+     0,
+     32
+    ]
+   },
+   {
+    "id": "prop:p_declares_offering",
+    "type": "prop",
+    "label_he": "כיצד מקריב חלק בראש אומר עולה זו אני מקריב מנחה זו אני מקריב",
+    "label_en": "The baraita specifies how he chooses an offering: he says, ‘I am offering this burnt offering,’ or…",
+    "locus": "Yoma.17b.3",
+    "daf": "17b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "makriv_chelek_barosh",
+       "amirah_ola_zo_o_mincha_zo"
+      ]
+     }
+    },
+    "skel": [
+     39,
+     87
+    ]
+   },
+   {
+    "id": "voice:baraita_chelek_barosh",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita chelek barosh",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:mishnah_yoma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah yoma",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah_yoma",
+    "target": "prop:p_chooses_first",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_chelek_barosh",
+    "target": "prop:p_declares_offering",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

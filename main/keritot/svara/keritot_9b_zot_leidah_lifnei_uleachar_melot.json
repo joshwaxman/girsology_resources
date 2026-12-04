@@ -1,0 +1,382 @@
+{
+ "sugya": "keritot_9b_zot_leidah_lifnei_uleachar_melot",
+ "tractate": "Keritot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Keritot.9b.19",
+  "end": "Keritot.9b.21"
+ },
+ "voices": [
+  {
+   "id": "stam_keritot",
+   "kind": "stam"
+  },
+  {
+   "id": "baraita_hayoledet",
+   "kind": "baraita"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_first_exclusion_reading",
+   "gloss_en": "The earlier formulation makes 'this' necessary to exclude combining the childbirth offering with the ziva offering.",
+   "content": null,
+   "locus": "Keritot.9b.19",
+   "daf": "9b",
+   "sentenceId": 18
+  },
+  {
+   "id": "p_eating_blood_counterexample",
+   "gloss_en": "The Gemara asks whether the same thought would even combine childbirth with an offering for eating blood.",
+   "content": null,
+   "locus": "Keritot.9b.20",
+   "daf": "9b",
+   "sentenceId": 19
+  },
+  {
+   "id": "p_both_births_different_terms",
+   "gloss_en": "The Gemara instead reads the proposed extension as combining a birth before the term is complete with another birth after it.",
+   "content": null,
+   "locus": "Keritot.9b.21",
+   "daf": "9b",
+   "sentenceId": 20
+  },
+  {
+   "id": "p_zot_restricts_term",
+   "gloss_en": "On the revised formulation, 'this' excludes treating the births on either side of the completed term as one offering.",
+   "content": {
+    "pred": "derived_from",
+    "args": [
+     "ein_korban_echad_lifnei_uleachar_melot",
+     "zot_torat_hayoledet"
+    ]
+   },
+   "locus": "Keritot.9b.21",
+   "daf": "9b",
+   "sentenceId": 20
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_hayoledet",
+   "prop": "p_first_exclusion_reading",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_first_exclusion)",
+   "locus": "Keritot.9b.19",
+   "daf": "9b",
+   "sentenceId": 18
+  },
+  {
+   "holder": "stam_keritot",
+   "prop": "p_eating_blood_counterexample",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Keritot.9b.20",
+   "daf": "9b",
+   "sentenceId": 19
+  },
+  {
+   "holder": "stam_keritot",
+   "prop": "p_both_births_different_terms",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_cross_term_combination)",
+   "locus": "Keritot.9b.21",
+   "daf": "9b",
+   "sentenceId": 20
+  },
+  {
+   "holder": "stam_keritot",
+   "prop": "p_zot_restricts_term",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Keritot.9b.21",
+   "daf": "9b",
+   "sentenceId": 20
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_first_exclusion",
+   "assumes": "p_first_exclusion_reading",
+   "verdict": "abandoned",
+   "opened_by": "stam_keritot",
+   "discharge_locus": "Keritot.9b.21",
+   "discharge_concludes": "p_zot_restricts_term",
+   "entails_identity": null,
+   "quarantined": [
+    "p_first_exclusion_reading"
+   ],
+   "locus": "Keritot.9b.19",
+   "daf": "9b",
+   "sentenceId": 18
+  },
+  {
+   "id": "hyp_cross_term_combination",
+   "assumes": "p_both_births_different_terms",
+   "verdict": "abandoned",
+   "opened_by": "stam_keritot",
+   "discharge_locus": "Keritot.9b.21",
+   "discharge_concludes": "p_zot_restricts_term",
+   "entails_identity": null,
+   "quarantined": [
+    "p_both_births_different_terms"
+   ],
+   "locus": "Keritot.9b.21",
+   "daf": "9b",
+   "sentenceId": 20
+  }
+ ],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "ob_ziva_as_target",
+   "against": "p_first_exclusion_reading",
+   "kind": "svara",
+   "by": "stam_keritot",
+   "source": "p_eating_blood_counterexample",
+   "gloss_en": "That premise would make the equally separate case of eating blood and giving birth a candidate for a single offering.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Keritot.9b.20",
+   "daf": "9b",
+   "sentenceId": 19
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/keritot_9b_zot_leidah_lifnei_uleachar_melot.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_first_exclusion_reading",
+    "type": "prop",
+    "label_he": "יכול אף על הלידה ועל הזיבה תלמוד לומר זאת",
+    "label_en": "The earlier formulation makes 'this' necessary to exclude combining the childbirth offering with th…",
+    "locus": "Keritot.9b.19",
+    "daf": "9b",
+    "sentenceId": 18,
+    "data": {},
+    "skel": [
+     74,
+     107
+    ]
+   },
+   {
+    "id": "prop:p_eating_blood_counterexample",
+    "type": "prop",
+    "label_he": "אלא מעתה אכלה דם וילדה הכי נמי דאין מביאה אלא קרבן אחד",
+    "label_en": "The Gemara asks whether the same thought would even combine childbirth with an offering for eating…",
+    "locus": "Keritot.9b.20",
+    "daf": "9b",
+    "sentenceId": 19,
+    "data": {},
+    "skel": [
+     42,
+     85
+    ]
+   },
+   {
+    "id": "prop:p_both_births_different_terms",
+    "type": "prop",
+    "label_he": "יכול על הלידה שלפני מלאת ועל הלידה שלאחר מלאת",
+    "label_en": "The Gemara instead reads the proposed extension as combining a birth before the term is complete wi…",
+    "locus": "Keritot.9b.21",
+    "daf": "9b",
+    "sentenceId": 20,
+    "data": {},
+    "skel": [
+     7,
+     44
+    ]
+   },
+   {
+    "id": "prop:p_zot_restricts_term",
+    "type": "prop",
+    "label_he": "תלמוד לומר זאת",
+    "label_en": "On the revised formulation, 'this' excludes treating the births on either side of the completed ter…",
+    "locus": "Keritot.9b.21",
+    "daf": "9b",
+    "sentenceId": 20,
+    "data": {
+     "content": {
+      "pred": "derived_from",
+      "args": [
+       "ein_korban_echad_lifnei_uleachar_melot",
+       "zot_torat_hayoledet"
+      ]
+     }
+    },
+    "skel": [
+     44,
+     56
+    ]
+   },
+   {
+    "id": "objection:ob_ziva_as_target",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "That premise would make the equally separate case of eating blood and giving birth a candidate for…",
+    "locus": "Keritot.9b.20",
+    "daf": "9b",
+    "sentenceId": 19,
+    "data": {
+     "kind": "svara",
+     "by": "stam_keritot",
+     "source": "p_eating_blood_counterexample",
+     "state": "live"
+    }
+   },
+   {
+    "id": "hypothesis:hyp_first_exclusion",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: The earlier formulation makes 'this' necessary to exclude combining the childbirth offerin…",
+    "locus": "Keritot.9b.19",
+    "daf": "9b",
+    "sentenceId": 18,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_keritot",
+     "discharge_locus": "Keritot.9b.21"
+    }
+   },
+   {
+    "id": "hypothesis:hyp_cross_term_combination",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: The Gemara instead reads the proposed extension as combining a birth before the term is co…",
+    "locus": "Keritot.9b.21",
+    "daf": "9b",
+    "sentenceId": 20,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_keritot",
+     "discharge_locus": "Keritot.9b.21"
+    }
+   },
+   {
+    "id": "voice:baraita_hayoledet",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita hayoledet",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:stam_keritot",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam keritot",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:ob_ziva_as_target",
+    "target": "prop:p_first_exclusion_reading",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam_keritot",
+    "target": "objection:ob_ziva_as_target",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:ob_ziva_as_target",
+    "target": "prop:p_eating_blood_counterexample",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_first_exclusion",
+    "target": "prop:p_first_exclusion_reading",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_first_exclusion",
+    "target": "prop:p_zot_restricts_term",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_keritot",
+    "target": "hypothesis:hyp_first_exclusion",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_cross_term_combination",
+    "target": "prop:p_both_births_different_terms",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_cross_term_combination",
+    "target": "prop:p_zot_restricts_term",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_keritot",
+    "target": "hypothesis:hyp_cross_term_combination",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:baraita_hayoledet",
+    "target": "prop:p_first_exclusion_reading",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_first_exclusion)"
+   },
+   {
+    "source": "voice:stam_keritot",
+    "target": "prop:p_eating_blood_counterexample",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:stam_keritot",
+    "target": "prop:p_both_births_different_terms",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_cross_term_combination)"
+   },
+   {
+    "source": "voice:stam_keritot",
+    "target": "prop:p_zot_restricts_term",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

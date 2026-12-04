@@ -1,0 +1,172 @@
+{
+ "sugya": "yoma_78b_kakotevet_proem",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.78b.12",
+  "end": "Yoma.78b.12"
+ },
+ "voices": [
+  {
+   "id": "mishnah",
+   "kind": "mishnah"
+  },
+  {
+   "id": "rav_pappa",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_large_date_threshold",
+   "gloss_en": "The Mishnah's liability threshold for eating on Yom Kippur is the bulk of a large date.",
+   "content": {
+    "pred": "measure",
+    "args": [
+     "yom_kippur_eating_liability",
+     "large_date_bulk"
+    ]
+   },
+   "locus": "Yoma.78b.12",
+   "daf": "78b",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_pappa_date_question_intro",
+   "gloss_en": "Rav Pappa opens a question about the Mishnah's large-date measure. Its wording begins in the following unit.",
+   "content": {
+    "pred": "query",
+    "args": [
+     "large_date_bulk"
+    ]
+   },
+   "locus": "Yoma.78b.12",
+   "daf": "78b",
+   "sentenceId": 11
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah",
+   "prop": "p_large_date_threshold",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.78b.12",
+   "daf": "78b",
+   "sentenceId": 11
+  },
+  {
+   "holder": "rav_pappa",
+   "prop": "p_pappa_date_question_intro",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Yoma.78b.12",
+   "daf": "78b",
+   "sentenceId": 11
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_78b_kakotevet_proem.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_large_date_threshold",
+    "type": "prop",
+    "label_he": "האוכל ככותבת הגסה",
+    "label_en": "The Mishnah's liability threshold for eating on Yom Kippur is the bulk of a large date.",
+    "locus": "Yoma.78b.12",
+    "daf": "78b",
+    "sentenceId": 11,
+    "data": {
+     "content": {
+      "pred": "measure",
+      "args": [
+       "yom_kippur_eating_liability",
+       "large_date_bulk"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     15
+    ]
+   },
+   {
+    "id": "prop:p_pappa_date_question_intro",
+    "type": "prop",
+    "label_he": "בעי רב פפא",
+    "label_en": "Rav Pappa opens a question about the Mishnah's large-date measure. Its wording begins in the follow…",
+    "locus": "Yoma.78b.12",
+    "daf": "78b",
+    "sentenceId": 11,
+    "data": {
+     "content": {
+      "pred": "query",
+      "args": [
+       "large_date_bulk"
+      ]
+     }
+    },
+    "skel": [
+     15,
+     23
+    ]
+   },
+   {
+    "id": "voice:mishnah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rav_pappa",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav pappa",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah",
+    "target": "prop:p_large_date_threshold",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_pappa",
+    "target": "prop:p_pappa_date_question_intro",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

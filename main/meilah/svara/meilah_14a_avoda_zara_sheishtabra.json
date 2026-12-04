@@ -1,0 +1,200 @@
+{
+ "sugya": "meilah_14a_avoda_zara_sheishtabra",
+ "tractate": "Meilah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Meilah.14a.1",
+  "end": "Meilah.14a.1"
+ },
+ "voices": [
+  {
+   "id": "r_yochanan",
+   "kind": "amora"
+  },
+  {
+   "id": "reish_lakish",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_prohibited",
+   "gloss_en": "Rabbi Yochanan forbids an idol that broke on its own.",
+   "content": {
+    "pred": "asur",
+    "args": [
+     "avoda_zara_shenishtabra_meeileha"
+    ]
+   },
+   "locus": "Meilah.14a.1",
+   "daf": "14a",
+   "sentenceId": 0
+  },
+  {
+   "id": "p_permitted",
+   "gloss_en": "Reish Lakish permits it.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "avoda_zara_shenishtabra_meeileha"
+    ]
+   },
+   "locus": "Meilah.14a.1",
+   "daf": "14a",
+   "sentenceId": 0
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_yochanan",
+   "prop": "p_prohibited",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.14a.1",
+   "daf": "14a",
+   "sentenceId": 0
+  },
+  {
+   "holder": "reish_lakish",
+   "prop": "p_permitted",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.14a.1",
+   "daf": "14a",
+   "sentenceId": 0
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "mach_idol_break",
+   "topic": "avoda_zara_shenishtabra_meeileha",
+   "parties": [
+    "r_yochanan",
+    "reish_lakish"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/meilah_14a_avoda_zara_sheishtabra.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_prohibited",
+    "type": "prop",
+    "label_he": "גְּמָ׳ אִיתְּמַר, עֲבוֹדָה זָרָה שֶׁנִּשְׁתַּבְּרָה מֵאֵלֶיהָ. רַבִּי יוֹחָנָן אָמַר: אֲסוּרָה. וְרֵישׁ לָקִישׁ אָמַר: מוּתֶּרֶת׃",
+    "label_en": "Rabbi Yochanan forbids an idol that broke on its own.",
+    "locus": "Meilah.14a.1",
+    "daf": "14a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "asur",
+      "args": [
+       "avoda_zara_shenishtabra_meeileha"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     59
+    ]
+   },
+   {
+    "id": "prop:p_permitted",
+    "type": "prop",
+    "label_he": "גְּמָ׳ אִיתְּמַר, עֲבוֹדָה זָרָה שֶׁנִּשְׁתַּבְּרָה מֵאֵלֶיהָ. רַבִּי יוֹחָנָן אָמַר: אֲסוּרָה. וְרֵישׁ לָקִישׁ אָמַר: מוּתֶּרֶת׃",
+    "label_en": "Reish Lakish permits it.",
+    "locus": "Meilah.14a.1",
+    "daf": "14a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "avoda_zara_shenishtabra_meeileha"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     59
+    ]
+   },
+   {
+    "id": "dispute:mach_idol_break",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "avoda zara shenishtabra meeileha",
+    "data": {
+     "topic": "avoda_zara_shenishtabra_meeileha"
+    }
+   },
+   {
+    "id": "voice:r_yochanan",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yochanan",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:reish_lakish",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "reish lakish",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:mach_idol_break",
+    "target": "voice:r_yochanan",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:mach_idol_break",
+    "target": "voice:reish_lakish",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_yochanan",
+    "target": "prop:p_prohibited",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:reish_lakish",
+    "target": "prop:p_permitted",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

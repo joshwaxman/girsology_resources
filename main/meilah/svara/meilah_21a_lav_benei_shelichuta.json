@@ -1,0 +1,219 @@
+{
+ "sugya": "meilah_21a_lav_benei_shelichuta",
+ "tractate": "Meilah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Meilah.21a.3",
+  "end": "Meilah.21a.7"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_liable",
+   "gloss_en": "The principal is liable when these emissaries carry out his instruction.",
+   "content": {
+    "pred": "chayav",
+    "args": [
+     "baal_habayit_keshecheresh_shoteh_vekatan_asu_shelichuto"
+    ]
+   },
+   "locus": "Meilah.21a.3",
+   "daf": "21a",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_not_agents",
+   "gloss_en": "The Gemara objects that these people are not fit for agency.",
+   "content": {
+    "pred": "pasul",
+    "args": [
+     "shellichut_cheresh_shoteh_vekatan"
+    ]
+   },
+   "locus": "Meilah.21a.7",
+   "daf": "21a",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_liable",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.21a.3",
+   "daf": "21a",
+   "sentenceId": 2
+  },
+  {
+   "holder": "stam",
+   "prop": "p_not_agents",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.21a.7",
+   "daf": "21a",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_incompetent",
+   "against": "p_liable",
+   "kind": "svara",
+   "by": "stam",
+   "source": "p_not_agents",
+   "gloss_en": "How can the principal be liable when these people cannot be appointed agents?",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Meilah.21a.7",
+   "daf": "21a",
+   "sentenceId": 6
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/meilah_21a_lav_benei_shelichuta.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_liable",
+    "type": "prop",
+    "label_he": "אִם עָשׂוּ שְׁלִיחוּתוֹ בַּעַל הַבַּיִת מָעַל",
+    "label_en": "The principal is liable when these emissaries carry out his instruction.",
+    "locus": "Meilah.21a.3",
+    "daf": "21a",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "chayav",
+      "args": [
+       "baal_habayit_keshecheresh_shoteh_vekatan_asu_shelichuto"
+      ]
+     }
+    },
+    "skel": [
+     17,
+     39
+    ]
+   },
+   {
+    "id": "prop:p_not_agents",
+    "type": "prop",
+    "label_he": "וְהָא לָאו בְּנֵי שְׁלִיחוּתָא נִינְהוּ",
+    "label_en": "The Gemara objects that these people are not fit for agency.",
+    "locus": "Meilah.21a.7",
+    "daf": "21a",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "pasul",
+      "args": [
+       "shellichut_cheresh_shoteh_vekatan"
+      ]
+     }
+    },
+    "skel": [
+     26,
+     47
+    ]
+   },
+   {
+    "id": "objection:obj_incompetent",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "How can the principal be liable when these people cannot be appointed agents?",
+    "locus": "Meilah.21a.7",
+    "daf": "21a",
+    "sentenceId": 6,
+    "data": {
+     "kind": "svara",
+     "by": "stam",
+     "source": "p_not_agents",
+     "state": "live"
+    }
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_incompetent",
+    "target": "prop:p_liable",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam",
+    "target": "objection:obj_incompetent",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_incompetent",
+    "target": "prop:p_not_agents",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_liable",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_not_agents",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

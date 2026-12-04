@@ -1,0 +1,196 @@
+{
+ "sugya": "meilah_18a_orlah_vekilai_hakerem",
+ "tractate": "Meilah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Meilah.18a.1",
+  "end": "Meilah.18a.1"
+ },
+ "voices": [
+  {
+   "id": "tanna_kamma",
+   "kind": "tanna"
+  },
+  {
+   "id": "r_shimon",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_join",
+   "gloss_en": "Orlah and vineyard mixtures join with one another.",
+   "content": {
+    "pred": "mitztaref",
+    "args": [
+     "orlah",
+     "kilayim_bakerem"
+    ]
+   },
+   "locus": "Meilah.18a.1",
+   "daf": "18a",
+   "sentenceId": 0
+  },
+  {
+   "id": "p_dont_join",
+   "gloss_en": "They do not join with one another.",
+   "content": {
+    "pred": "eino_mitztaref",
+    "args": [
+     "orlah",
+     "kilayim_bakerem"
+    ]
+   },
+   "locus": "Meilah.18a.1",
+   "daf": "18a",
+   "sentenceId": 0
+  }
+ ],
+ "commits": [
+  {
+   "holder": "tanna_kamma",
+   "prop": "p_join",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.18a.1",
+   "daf": "18a",
+   "sentenceId": 0
+  },
+  {
+   "holder": "r_shimon",
+   "prop": "p_dont_join",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.18a.1",
+   "daf": "18a",
+   "sentenceId": 0
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_tziruf_orlah_vekilayim",
+   "topic": "tziruf_orlah_vekilayim",
+   "parties": [
+    "tanna_kamma",
+    "r_shimon"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/meilah_18a_orlah_vekilai_hakerem.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_join",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Orlah and vineyard mixtures join with one another.",
+    "locus": "Meilah.18a.1",
+    "daf": "18a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "mitztaref",
+      "args": [
+       "orlah",
+       "kilayim_bakerem"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_dont_join",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "They do not join with one another.",
+    "locus": "Meilah.18a.1",
+    "daf": "18a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "eino_mitztaref",
+      "args": [
+       "orlah",
+       "kilayim_bakerem"
+      ]
+     }
+    }
+   },
+   {
+    "id": "dispute:disp_tziruf_orlah_vekilayim",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "tziruf orlah vekilayim",
+    "data": {
+     "topic": "tziruf_orlah_vekilayim"
+    }
+   },
+   {
+    "id": "voice:r_shimon",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r shimon",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:tanna_kamma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "tanna kamma",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_tziruf_orlah_vekilayim",
+    "target": "voice:tanna_kamma",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_tziruf_orlah_vekilayim",
+    "target": "voice:r_shimon",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:tanna_kamma",
+    "target": "prop:p_join",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_shimon",
+    "target": "prop:p_dont_join",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

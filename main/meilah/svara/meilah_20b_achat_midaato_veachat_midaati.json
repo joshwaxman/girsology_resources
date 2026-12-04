@@ -1,0 +1,485 @@
+{
+ "sugya": "meilah_20b_achat_midaato_veachat_midaati",
+ "tractate": "Meilah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Meilah.20a.13",
+  "end": "Meilah.21a.1"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "rav_sheshet",
+   "kind": "amora"
+  },
+  {
+   "id": "matnitin",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_all_three",
+   "gloss_en": "The Mishnah finds liability for all who participated when the principal said one, the agent said two, and the guests took three.",
+   "content": {
+    "pred": "chayav",
+    "args": [
+     "baal_habayit_shaliach_veorchim_beshalosh_chatichot"
+    ]
+   },
+   "locus": "Meilah.20a.13",
+   "daf": "20a",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_general",
+   "gloss_en": "The previous inference would establish that an agent who adds to his instructions continues to act as an agent.",
+   "content": {
+    "pred": "reason",
+    "args": [
+     "shaliach_mosif_al_shelichuto",
+     "havei_shaliach"
+    ]
+   },
+   "locus": "Meilah.20b.10",
+   "daf": "20b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_dual_authority",
+   "gloss_en": "Rav Sheshet sets the case where the agent says to take one on the principal’s authority and one on his own.",
+   "content": {
+    "pred": "okimta",
+    "args": [
+     "matnitin_kulam_maalu",
+     "tol_achat_midaato_veachat_midaati"
+    ]
+   },
+   "locus": "Meilah.20b.11",
+   "daf": "20b",
+   "sentenceId": 10
+  },
+  {
+   "id": "p_uprooted",
+   "gloss_en": "One might have thought that the added instruction displaced the principal’s agency and exempted him.",
+   "content": {
+    "pred": "exempts",
+    "args": [
+     "baal_habayit",
+     "akirat_hashlichut_al_yedei_tosefet"
+    ]
+   },
+   "locus": "Meilah.21a.1",
+   "daf": "21a",
+   "sentenceId": 0
+  },
+  {
+   "id": "p_kept",
+   "gloss_en": "The principal incurs misuse liability for the piece taken on his authority in the Mishnah’s case.",
+   "content": {
+    "pred": "chayav",
+    "args": [
+     "baal_habayit_bachaticha_shemidaato"
+    ]
+   },
+   "locus": "Meilah.21a.1",
+   "daf": "21a",
+   "sentenceId": 0
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin",
+   "prop": "p_all_three",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.20a.13",
+   "daf": "20a",
+   "sentenceId": 12
+  },
+  {
+   "holder": "rav_sheshet",
+   "prop": "p_dual_authority",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.20b.11",
+   "daf": "20b",
+   "sentenceId": 10
+  },
+  {
+   "holder": "rav_sheshet",
+   "prop": "p_kept",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Meilah.21a.1",
+   "daf": "21a",
+   "sentenceId": 0
+  },
+  {
+   "holder": "stam",
+   "prop": "p_general",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_general)",
+   "locus": "Meilah.20b.10",
+   "daf": "20b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "rav_sheshet",
+   "prop": "p_uprooted",
+   "stance": "entertain",
+   "ctx": "hyp(hyp_uprooted)",
+   "locus": "Meilah.21a.1",
+   "daf": "21a",
+   "sentenceId": 0
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "hyp_general",
+   "assumes": "p_general",
+   "verdict": "abandoned",
+   "opened_by": "stam",
+   "discharge_locus": "Meilah.20b.11",
+   "discharge_concludes": "p_dual_authority",
+   "entails_identity": null,
+   "quarantined": [
+    "p_general"
+   ],
+   "locus": "Meilah.20b.10",
+   "daf": "20b",
+   "sentenceId": 9
+  },
+  {
+   "id": "hyp_uprooted",
+   "assumes": "p_uprooted",
+   "verdict": "abandoned",
+   "opened_by": "rav_sheshet",
+   "discharge_locus": "Meilah.21a.1",
+   "discharge_concludes": "p_kept",
+   "entails_identity": null,
+   "quarantined": [
+    "p_uprooted"
+   ],
+   "locus": "Meilah.21a.1",
+   "daf": "21a",
+   "sentenceId": 0
+  }
+ ],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_apportion",
+   "against": "p_general",
+   "kind": "svara",
+   "by": "rav_sheshet",
+   "source": "p_dual_authority",
+   "gloss_en": "This case is expressly apportioned and cannot establish the unqualified inference.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Meilah.20b.11",
+   "daf": "20b",
+   "sentenceId": 10
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/meilah_20b_achat_midaato_veachat_midaati.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_all_three",
+    "type": "prop",
+    "label_he": "כּוּלָּם מָעֲלוּ",
+    "label_en": "The Mishnah finds liability for all who participated when the principal said one, the agent said tw…",
+    "locus": "Meilah.20a.13",
+    "daf": "20a",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "chayav",
+      "args": [
+       "baal_habayit_shaliach_veorchim_beshalosh_chatichot"
+      ]
+     }
+    },
+    "skel": [
+     97,
+     105
+    ]
+   },
+   {
+    "id": "prop:p_general",
+    "type": "prop",
+    "label_he": "שְׁמַע מִינַּהּ מוֹסִיף עַל שְׁלִיחוּתוֹ הָוֵי שָׁלִיחַ",
+    "label_en": "The previous inference would establish that an agent who adds to his instructions continues to act…",
+    "locus": "Meilah.20b.10",
+    "daf": "20b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "reason",
+      "args": [
+       "shaliach_mosif_al_shelichuto",
+       "havei_shaliach"
+      ]
+     }
+    },
+    "skel": [
+     16,
+     44
+    ]
+   },
+   {
+    "id": "prop:p_dual_authority",
+    "type": "prop",
+    "label_he": "טוֹל אַחַת מִדַּעְתּוֹ וְאַחַת מִדַּעְתִּי",
+    "label_en": "Rav Sheshet sets the case where the agent says to take one on the principal’s authority and one on…",
+    "locus": "Meilah.20b.11",
+    "daf": "20b",
+    "sentenceId": 10,
+    "data": {
+     "content": {
+      "pred": "okimta",
+      "args": [
+       "matnitin_kulam_maalu",
+       "tol_achat_midaato_veachat_midaati"
+      ]
+     }
+    },
+    "skel": [
+     16,
+     36
+    ]
+   },
+   {
+    "id": "prop:p_uprooted",
+    "type": "prop",
+    "label_he": "עָקַר שָׁלִיחַ שְׁלִיחוּתֵיהּ דְּבַעַל הַבַּיִת וְלָא לִמְעוֹל",
+    "label_en": "One might have thought that the added instruction displaced the principal’s agency and exempted him.",
+    "locus": "Meilah.21a.1",
+    "daf": "21a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "exempts",
+      "args": [
+       "baal_habayit",
+       "akirat_hashlichut_al_yedei_tosefet"
+      ]
+     }
+    },
+    "skel": [
+     8,
+     39
+    ]
+   },
+   {
+    "id": "prop:p_kept",
+    "type": "prop",
+    "label_he": "קָא מַשְׁמַע לַן",
+    "label_en": "The principal incurs misuse liability for the piece taken on his authority in the Mishnah’s case.",
+    "locus": "Meilah.21a.1",
+    "daf": "21a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "chayav",
+      "args": [
+       "baal_habayit_bachaticha_shemidaato"
+      ]
+     }
+    },
+    "skel": [
+     39,
+     47
+    ]
+   },
+   {
+    "id": "objection:obj_apportion",
+    "type": "objection",
+    "label_he": "סברא",
+    "label_en": "This case is expressly apportioned and cannot establish the unqualified inference.",
+    "locus": "Meilah.20b.11",
+    "daf": "20b",
+    "sentenceId": 10,
+    "data": {
+     "kind": "svara",
+     "by": "rav_sheshet",
+     "source": "p_dual_authority",
+     "state": "live"
+    }
+   },
+   {
+    "id": "hypothesis:hyp_general",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: The previous inference would establish that an agent who adds to his instructions continue…",
+    "locus": "Meilah.20b.10",
+    "daf": "20b",
+    "sentenceId": 9,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam",
+     "discharge_locus": "Meilah.20b.11"
+    }
+   },
+   {
+    "id": "hypothesis:hyp_uprooted",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: One might have thought that the added instruction displaced the principal’s agency and exe…",
+    "locus": "Meilah.21a.1",
+    "daf": "21a",
+    "sentenceId": 0,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "rav_sheshet",
+     "discharge_locus": "Meilah.21a.1"
+    }
+   },
+   {
+    "id": "voice:matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rav_sheshet",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav sheshet",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_apportion",
+    "target": "prop:p_general",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:rav_sheshet",
+    "target": "objection:obj_apportion",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_apportion",
+    "target": "prop:p_dual_authority",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_general",
+    "target": "prop:p_general",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_general",
+    "target": "prop:p_dual_authority",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam",
+    "target": "hypothesis:hyp_general",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_uprooted",
+    "target": "prop:p_uprooted",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:hyp_uprooted",
+    "target": "prop:p_kept",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:rav_sheshet",
+    "target": "hypothesis:hyp_uprooted",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin",
+    "target": "prop:p_all_three",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_sheshet",
+    "target": "prop:p_dual_authority",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_sheshet",
+    "target": "prop:p_kept",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_general",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_general)"
+   },
+   {
+    "source": "voice:rav_sheshet",
+    "target": "prop:p_uprooted",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(hyp_uprooted)"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

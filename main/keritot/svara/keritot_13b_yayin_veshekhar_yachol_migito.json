@@ -1,0 +1,184 @@
+{
+ "sugya": "keritot_13b_yayin_veshekhar_yachol_migito",
+ "tractate": "Keritot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Keritot.12b.22",
+  "end": "Keritot.13b.6"
+ },
+ "voices": [
+  {
+   "id": "baraita_yayin",
+   "kind": "baraita"
+  },
+  {
+   "id": "r_elazar",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_elazar_mishnah",
+   "gloss_en": "Rabbi Elazar exempts if one interrupted the drink or added water.",
+   "content": null,
+   "locus": "Keritot.12b.22",
+   "daf": "12b",
+   "sentenceId": 21
+  },
+  {
+   "id": "p_yayin_shekhar_verse",
+   "gloss_en": "The baraita quotes Vayikra 10:9, 'Wine and intoxicating drink do not drink'.",
+   "content": null,
+   "locus": "Keritot.13b.6",
+   "daf": "13b",
+   "sentenceId": 5
+  },
+  {
+   "id": "p_even_migito_query",
+   "gloss_en": "The baraita provisionally asks whether this covers even a minimal quantity and wine taken from the press.",
+   "content": null,
+   "locus": "Keritot.13b.6",
+   "daf": "13b",
+   "sentenceId": 5
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_elazar",
+   "prop": "p_elazar_mishnah",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Keritot.12b.22",
+   "daf": "12b",
+   "sentenceId": 21
+  },
+  {
+   "holder": "baraita_yayin",
+   "prop": "p_yayin_shekhar_verse",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Keritot.13b.6",
+   "daf": "13b",
+   "sentenceId": 5
+  },
+  {
+   "holder": "baraita_yayin",
+   "prop": "p_even_migito_query",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Keritot.13b.6",
+   "daf": "13b",
+   "sentenceId": 5
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/keritot_13b_yayin_veshekhar_yachol_migito.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_elazar_mishnah",
+    "type": "prop",
+    "label_he": "רבי אלעזר אומר אם פסק בה או אם נתן בו מים כל שהוא פטור",
+    "label_en": "Rabbi Elazar exempts if one interrupted the drink or added water.",
+    "locus": "Keritot.12b.22",
+    "daf": "12b",
+    "sentenceId": 21,
+    "data": {},
+    "skel": [
+     69,
+     110
+    ]
+   },
+   {
+    "id": "prop:p_yayin_shekhar_verse",
+    "type": "prop",
+    "label_he": "יין ושכר אל תשת",
+    "label_en": "The baraita quotes Vayikra 10:9, 'Wine and intoxicating drink do not drink'.",
+    "locus": "Keritot.13b.6",
+    "daf": "13b",
+    "sentenceId": 5,
+    "data": {},
+    "skel": [
+     21,
+     33
+    ]
+   },
+   {
+    "id": "prop:p_even_migito_query",
+    "type": "prop",
+    "label_he": "יכול אפילו כל שהוא אפילו מגתו",
+    "label_en": "The baraita provisionally asks whether this covers even a minimal quantity and wine taken from the…",
+    "locus": "Keritot.13b.6",
+    "daf": "13b",
+    "sentenceId": 5,
+    "data": {},
+    "skel": [
+     33,
+     57
+    ]
+   },
+   {
+    "id": "voice:baraita_yayin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita yayin",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:r_elazar",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r elazar",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:r_elazar",
+    "target": "prop:p_elazar_mishnah",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_yayin",
+    "target": "prop:p_yayin_shekhar_verse",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_yayin",
+    "target": "prop:p_even_migito_query",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

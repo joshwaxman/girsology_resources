@@ -1,0 +1,190 @@
+{
+ "sugya": "beitzah_10a_ninea_ze_vaze",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.10a.10",
+  "end": "Beitzah.10a.10"
+ },
+ "voices": [
+  {
+   "id": "beit_shammai",
+   "kind": "school"
+  },
+  {
+   "id": "beit_hillel",
+   "kind": "school"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_shake",
+   "gloss_en": "Beit Shammai require shaking before the festival before one may take the fledglings.",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "netilat_gozalim_beyom_tov",
+     "niinua_mibeod_yom"
+    ]
+   },
+   "locus": "Beitzah.10a.10",
+   "daf": "10a",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_designate",
+   "gloss_en": "Beit Hillel suffice with standing and saying which fledglings one will take.",
+   "content": null,
+   "locus": "Beitzah.10a.10",
+   "daf": "10a",
+   "sentenceId": 9
+  }
+ ],
+ "commits": [
+  {
+   "holder": "beit_shammai",
+   "prop": "p_shake",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.10a.10",
+   "daf": "10a",
+   "sentenceId": 9
+  },
+  {
+   "holder": "beit_hillel",
+   "prop": "p_designate",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.10a.10",
+   "daf": "10a",
+   "sentenceId": 9
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_preparing_fledglings",
+   "topic": "hachanat_gozalim",
+   "parties": [
+    "beit_shammai",
+    "beit_hillel"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_10a_ninea_ze_vaze.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_shake",
+    "type": "prop",
+    "label_he": "לא יטול אלא אם כן נענע מבעוד יום",
+    "label_en": "Beit Shammai require shaking before the festival before one may take the fledglings.",
+    "locus": "Beitzah.10a.10",
+    "daf": "10a",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "netilat_gozalim_beyom_tov",
+       "niinua_mibeod_yom"
+      ]
+     }
+    },
+    "skel": [
+     17,
+     42
+    ]
+   },
+   {
+    "id": "prop:p_designate",
+    "type": "prop",
+    "label_he": "עומד ואומר זה וזה אני נוטל",
+    "label_en": "Beit Hillel suffice with standing and saying which fledglings one will take.",
+    "locus": "Beitzah.10a.10",
+    "daf": "10a",
+    "sentenceId": 9,
+    "data": {},
+    "skel": [
+     55,
+     76
+    ]
+   },
+   {
+    "id": "dispute:disp_preparing_fledglings",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "hachanat gozalim",
+    "data": {
+     "topic": "hachanat_gozalim"
+    }
+   },
+   {
+    "id": "voice:beit_hillel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit hillel",
+    "data": {
+     "kind": "school"
+    }
+   },
+   {
+    "id": "voice:beit_shammai",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit shammai",
+    "data": {
+     "kind": "school"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_preparing_fledglings",
+    "target": "voice:beit_shammai",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_preparing_fledglings",
+    "target": "voice:beit_hillel",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:beit_shammai",
+    "target": "prop:p_shake",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:beit_hillel",
+    "target": "prop:p_designate",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

@@ -1,0 +1,204 @@
+{
+ "sugya": "beitzah_11b_terisin_matnitin",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.11b.3",
+  "end": "Beitzah.11b.3"
+ },
+ "voices": [
+  {
+   "id": "beit_shammai",
+   "kind": "school"
+  },
+  {
+   "id": "beit_hillel",
+   "kind": "school"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_bs_remove_shutters",
+   "gloss_en": "Beit Shammai prohibit removing shutters on a Festival.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "hotzaat_terisin_beyom_tov",
+     "asur"
+    ]
+   },
+   "locus": "Beitzah.11b.3",
+   "daf": "11b",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_bh_remove_shutters",
+   "gloss_en": "Beit Hillel allow taking the shutters off and even replacing them.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "hotzaat_terisin_beyom_tov",
+     "mutar"
+    ]
+   },
+   "locus": "Beitzah.11b.3",
+   "daf": "11b",
+   "sentenceId": 2
+  }
+ ],
+ "commits": [
+  {
+   "holder": "beit_shammai",
+   "prop": "p_bs_remove_shutters",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.11b.3",
+   "daf": "11b",
+   "sentenceId": 2
+  },
+  {
+   "holder": "beit_hillel",
+   "prop": "p_bh_remove_shutters",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.11b.3",
+   "daf": "11b",
+   "sentenceId": 2
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_shutters",
+   "topic": "hotzaat_terisin_beyom_tov",
+   "parties": [
+    "beit_shammai",
+    "beit_hillel"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_11b_terisin_matnitin.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_bs_remove_shutters",
+    "type": "prop",
+    "label_he": "בית שמאי אומרים אין מסלקין את התריסין ביום טוב",
+    "label_en": "Beit Shammai prohibit removing shutters on a Festival.",
+    "locus": "Beitzah.11b.3",
+    "daf": "11b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "hotzaat_terisin_beyom_tov",
+       "asur"
+      ]
+     }
+    },
+    "skel": [
+     4,
+     42
+    ]
+   },
+   {
+    "id": "prop:p_bh_remove_shutters",
+    "type": "prop",
+    "label_he": "ובית הלל מתירין אף להחזיר",
+    "label_en": "Beit Hillel allow taking the shutters off and even replacing them.",
+    "locus": "Beitzah.11b.3",
+    "daf": "11b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "hotzaat_terisin_beyom_tov",
+       "mutar"
+      ]
+     }
+    },
+    "skel": [
+     42,
+     63
+    ]
+   },
+   {
+    "id": "dispute:disp_shutters",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "hotzaat terisin beyom tov",
+    "data": {
+     "topic": "hotzaat_terisin_beyom_tov"
+    }
+   },
+   {
+    "id": "voice:beit_hillel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit hillel",
+    "data": {
+     "kind": "school"
+    }
+   },
+   {
+    "id": "voice:beit_shammai",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit shammai",
+    "data": {
+     "kind": "school"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_shutters",
+    "target": "voice:beit_shammai",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_shutters",
+    "target": "voice:beit_hillel",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:beit_shammai",
+    "target": "prop:p_bs_remove_shutters",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:beit_hillel",
+    "target": "prop:p_bh_remove_shutters",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

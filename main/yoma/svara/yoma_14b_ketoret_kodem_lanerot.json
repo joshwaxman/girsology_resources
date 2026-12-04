@@ -1,0 +1,256 @@
+{
+ "sugya": "yoma_14b_ketoret_kodem_lanerot",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.14b.2",
+  "end": "Yoma.14b.2"
+ },
+ "voices": [
+  {
+   "id": "mishnah_yoma",
+   "kind": "mishnah"
+  },
+  {
+   "id": "mishnah_tamid",
+   "kind": "mishnah"
+  },
+  {
+   "id": "stam",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_yoma_lemma",
+   "gloss_en": "He burns the incense and tends the lamps.",
+   "content": null,
+   "locus": "Yoma.14b.2",
+   "daf": "14b",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_yoma_order_inference",
+   "gloss_en": "The opening inference takes the Yoma Mishnah to put incense before lamp tending.",
+   "content": {
+    "pred": "precedes",
+    "args": [
+     "haktarat_haketoret",
+     "hatavat_hanerot"
+    ]
+   },
+   "locus": "Yoma.14b.2",
+   "daf": "14b",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_tamid_lottery",
+   "gloss_en": "The cited Tamid Mishnah lists the winners for clearing the inner altar, the menorah, and the incense, in that order.",
+   "content": null,
+   "locus": "Yoma.14b.2",
+   "daf": "14b",
+   "sentenceId": 1
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_yoma",
+   "prop": "p_yoma_lemma",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.14b.2",
+   "daf": "14b",
+   "sentenceId": 1
+  },
+  {
+   "holder": "stam",
+   "prop": "p_yoma_order_inference",
+   "stance": "entertain",
+   "ctx": "actual",
+   "locus": "Yoma.14b.2",
+   "daf": "14b",
+   "sentenceId": 1
+  },
+  {
+   "holder": "mishnah_tamid",
+   "prop": "p_tamid_lottery",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.14b.2",
+   "daf": "14b",
+   "sentenceId": 1
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_tamid_lamps_first",
+   "against": "p_yoma_order_inference",
+   "kind": "tnan",
+   "by": "stam",
+   "source": "p_tamid_lottery",
+   "gloss_en": "The Tamid Mishnah puts the menorah before the incense, reversing the order inferred from the Yoma Mishnah.",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Yoma.14b.2",
+   "daf": "14b",
+   "sentenceId": 1
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_14b_ketoret_kodem_lanerot.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_yoma_lemma",
+    "type": "prop",
+    "label_he": "ומקטיר את הקטורת ומיטיב את הנרות",
+    "label_en": "He burns the incense and tends the lamps.",
+    "locus": "Yoma.14b.2",
+    "daf": "14b",
+    "sentenceId": 1,
+    "data": {}
+   },
+   {
+    "id": "prop:p_yoma_order_inference",
+    "type": "prop",
+    "label_he": "אלמא קטורת ברישא והדר נרות",
+    "label_en": "The opening inference takes the Yoma Mishnah to put incense before lamp tending.",
+    "locus": "Yoma.14b.2",
+    "daf": "14b",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "precedes",
+      "args": [
+       "haktarat_haketoret",
+       "hatavat_hanerot"
+      ]
+     }
+    },
+    "skel": [
+     26,
+     48
+    ]
+   },
+   {
+    "id": "prop:p_tamid_lottery",
+    "type": "prop",
+    "label_he": "מי שזכה בדישון מזבח הפנימי ומי שזכה במנורה ומי שזכה בקטורת",
+    "label_en": "The cited Tamid Mishnah lists the winners for clearing the inner altar, the menorah, and the incens…",
+    "locus": "Yoma.14b.2",
+    "daf": "14b",
+    "sentenceId": 1,
+    "data": {},
+    "skel": [
+     55,
+     103
+    ]
+   },
+   {
+    "id": "objection:obj_tamid_lamps_first",
+    "type": "objection",
+    "label_he": "תנן",
+    "label_en": "The Tamid Mishnah puts the menorah before the incense, reversing the order inferred from the Yoma M…",
+    "locus": "Yoma.14b.2",
+    "daf": "14b",
+    "sentenceId": 1,
+    "data": {
+     "kind": "tnan",
+     "by": "stam",
+     "source": "p_tamid_lottery",
+     "state": "live"
+    }
+   },
+   {
+    "id": "voice:mishnah_tamid",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah tamid",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:mishnah_yoma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah yoma",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_tamid_lamps_first",
+    "target": "prop:p_yoma_order_inference",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam",
+    "target": "objection:obj_tamid_lamps_first",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_tamid_lamps_first",
+    "target": "prop:p_tamid_lottery",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:mishnah_yoma",
+    "target": "prop:p_yoma_lemma",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam",
+    "target": "prop:p_yoma_order_inference",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain"
+   },
+   {
+    "source": "voice:mishnah_tamid",
+    "target": "prop:p_tamid_lottery",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

@@ -1,0 +1,197 @@
+{
+ "sugya": "keritot_13b_shehiyah_baachilah_uvishtiyah",
+ "tractate": "Keritot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Keritot.12b.22",
+  "end": "Keritot.13b.5"
+ },
+ "voices": [
+  {
+   "id": "stam_keritot",
+   "kind": "stam"
+  },
+  {
+   "id": "mishnah_keritot",
+   "kind": "mishnah"
+  },
+  {
+   "id": "rav_yehuda",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishnah_order",
+   "gloss_en": "The Mishnah places the words 'entered the Sanctuary and stayed for the time of eating a peras' before pronouncing liability.",
+   "content": null,
+   "locus": "Keritot.12b.22",
+   "daf": "12b",
+   "sentenceId": 21
+  },
+  {
+   "id": "p_why_shehiyah",
+   "gloss_en": "Why is 'and he remained' needed?",
+   "content": null,
+   "locus": "Keritot.13b.5",
+   "daf": "13b",
+   "sentenceId": 4
+  },
+  {
+   "id": "p_rav_yehuda_time_ingestion",
+   "gloss_en": "Rav Yehuda applies the span for eating a peras to eating the impure food or drinking the impure liquid or quarter-log of wine before entering the Sanctuary.",
+   "content": null,
+   "locus": "Keritot.13b.5",
+   "daf": "13b",
+   "sentenceId": 4
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_keritot",
+   "prop": "p_mishnah_order",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Keritot.12b.22",
+   "daf": "12b",
+   "sentenceId": 21
+  },
+  {
+   "holder": "stam_keritot",
+   "prop": "p_why_shehiyah",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Keritot.13b.5",
+   "daf": "13b",
+   "sentenceId": 4
+  },
+  {
+   "holder": "rav_yehuda",
+   "prop": "p_rav_yehuda_time_ingestion",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Keritot.13b.5",
+   "daf": "13b",
+   "sentenceId": 4
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/keritot_13b_shehiyah_baachilah_uvishtiyah.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishnah_order",
+    "type": "prop",
+    "label_he": "ונכנס למקדש ושהה כדי אכילת פרס חייב",
+    "label_en": "The Mishnah places the words 'entered the Sanctuary and stayed for the time of eating a peras' befo…",
+    "locus": "Keritot.12b.22",
+    "daf": "12b",
+    "sentenceId": 21,
+    "data": {},
+    "skel": [
+     40,
+     69
+    ]
+   },
+   {
+    "id": "prop:p_why_shehiyah",
+    "type": "prop",
+    "label_he": "למה לי שהייה דקתני ושהה",
+    "label_en": "Why is 'and he remained' needed?",
+    "locus": "Keritot.13b.5",
+    "daf": "13b",
+    "sentenceId": 4,
+    "data": {},
+    "skel": [
+     17,
+     36
+    ]
+   },
+   {
+    "id": "prop:p_rav_yehuda_time_ingestion",
+    "type": "prop",
+    "label_he": "ושהה באכילתן ובשתייתן כדי אכילת פרס ונכנס למקדש חייב",
+    "label_en": "Rav Yehuda applies the span for eating a peras to eating the impure food or drinking the impure liq…",
+    "locus": "Keritot.13b.5",
+    "daf": "13b",
+    "sentenceId": 4,
+    "data": {},
+    "skel": [
+     94,
+     138
+    ]
+   },
+   {
+    "id": "voice:mishnah_keritot",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah keritot",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rav_yehuda",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav yehuda",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:stam_keritot",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam keritot",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah_keritot",
+    "target": "prop:p_mishnah_order",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_keritot",
+    "target": "prop:p_why_shehiyah",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:rav_yehuda",
+    "target": "prop:p_rav_yehuda_time_ingestion",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

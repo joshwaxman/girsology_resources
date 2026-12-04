@@ -1,0 +1,150 @@
+{
+ "sugya": "beitzah_17b_hitchil_beisato",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.15b.3",
+  "end": "Beitzah.17b.13"
+ },
+ "voices": [
+  {
+   "id": "abaye",
+   "kind": "amora"
+  },
+  {
+   "id": "mishnah_eruv_tavshilin",
+   "kind": "mishnah"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_no_start_lost_eruv",
+   "gloss_en": "If the eruv was eaten or lost, one may not begin to cook in reliance on it.",
+   "content": null,
+   "locus": "Beitzah.15b.3",
+   "daf": "15b",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_started_dough_completes",
+   "gloss_en": "On the tradition Abaye cites, if one began his dough and the eruv was then eaten, he may complete it.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "gemar_isa_shehitchil_kodem_achilat_eruv"
+    ]
+   },
+   "locus": "Beitzah.17b.13",
+   "daf": "17b",
+   "sentenceId": 12
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_eruv_tavshilin",
+   "prop": "p_no_start_lost_eruv",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.15b.3",
+   "daf": "15b",
+   "sentenceId": 2
+  },
+  {
+   "holder": "abaye",
+   "prop": "p_started_dough_completes",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.17b.13",
+   "daf": "17b",
+   "sentenceId": 12
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_17b_hitchil_beisato.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_no_start_lost_eruv",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "If the eruv was eaten or lost, one may not begin to cook in reliance on it.",
+    "locus": "Beitzah.15b.3",
+    "daf": "15b",
+    "sentenceId": 2,
+    "data": {}
+   },
+   {
+    "id": "prop:p_started_dough_completes",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "On the tradition Abaye cites, if one began his dough and the eruv was then eaten, he may complete i…",
+    "locus": "Beitzah.17b.13",
+    "daf": "17b",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "gemar_isa_shehitchil_kodem_achilat_eruv"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:abaye",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "abaye",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:mishnah_eruv_tavshilin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah eruv tavshilin",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah_eruv_tavshilin",
+    "target": "prop:p_no_start_lost_eruv",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:abaye",
+    "target": "prop:p_started_dough_completes",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

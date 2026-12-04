@@ -1,0 +1,157 @@
+{
+ "sugya": "yoma_19b_maasikin_bapeh",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.19b.14",
+  "end": "Yoma.19b.14"
+ },
+ "voices": [
+  {
+   "id": "baraita_maasikin",
+   "kind": "baraita"
+  },
+  {
+   "id": "pirchei_kehuna",
+   "kind": "collective"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_vocal_activity",
+   "gloss_en": "They occupied the High Priest with their voices, using neither a nevel nor a kinnor.",
+   "content": null,
+   "locus": "Yoma.19b.14",
+   "daf": "19b",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_if_hashem_builds",
+   "gloss_en": "They said, 'Unless the Lord builds the house, its builders labor on it in vain.'",
+   "content": null,
+   "locus": "Yoma.19b.14",
+   "daf": "19b",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_maasikin",
+   "prop": "p_vocal_activity",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.19b.14",
+   "daf": "19b",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [
+  {
+   "reporter": "baraita_maasikin",
+   "subject": "pirchei_kehuna",
+   "prop": "p_if_hashem_builds",
+   "locus": "Yoma.19b.14",
+   "daf": "19b",
+   "sentenceId": 13
+  }
+ ],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "split_pirchei_kehuna",
+   "kind": "attribution",
+   "subject": "pirchei_kehuna",
+   "label_en": "What does pirchei_kehuna hold? (by transmitting tradition)",
+   "goal_display": "split_attribution(pirchei_kehuna, P1, P2)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null
+  }
+ ],
+ "kb": "svara/yoma_19b_maasikin_bapeh.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_vocal_activity",
+    "type": "prop",
+    "label_he": "לא היו מעסיקין אותו לא בנבל ולא בכנור, אלא בפה",
+    "label_en": "They occupied the High Priest with their voices, using neither a nevel nor a kinnor.",
+    "locus": "Yoma.19b.14",
+    "daf": "19b",
+    "sentenceId": 13,
+    "data": {},
+    "skel": [
+     33,
+     69
+    ]
+   },
+   {
+    "id": "prop:p_if_hashem_builds",
+    "type": "prop",
+    "label_he": "אם ה׳ לא יבנה בית שוא עמלו בוניו בו",
+    "label_en": "They said, 'Unless the Lord builds the house, its builders labor on it in vain.'",
+    "locus": "Yoma.19b.14",
+    "daf": "19b",
+    "sentenceId": 13,
+    "data": {},
+    "skel": [
+     81,
+     107
+    ]
+   },
+   {
+    "id": "voice:baraita_maasikin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita maasikin",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:pirchei_kehuna",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "pirchei kehuna",
+    "data": {
+     "kind": "collective"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:baraita_maasikin",
+    "target": "prop:p_vocal_activity",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_maasikin",
+    "target": "prop:p_if_hashem_builds",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "pirchei_kehuna"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

@@ -1,0 +1,176 @@
+{
+ "sugya": "beitzah_31b_bayit_male_peirot",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.31b.6",
+  "end": "Beitzah.31b.6"
+ },
+ "voices": [
+  {
+   "id": "tanna_kamma",
+   "kind": "mishnah"
+  },
+  {
+   "id": "r_meir",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_take_through_breach",
+   "gloss_en": "If a house full of produce developed a breach, one may take produce through the breach.",
+   "content": null,
+   "locus": "Beitzah.31b.6",
+   "daf": "31b",
+   "sentenceId": 5
+  },
+  {
+   "id": "p_make_breach_for_produce",
+   "gloss_en": "Rabbi Meir allows making the breach in the first place and taking produce through it.",
+   "content": null,
+   "locus": "Beitzah.31b.6",
+   "daf": "31b",
+   "sentenceId": 5
+  }
+ ],
+ "commits": [
+  {
+   "holder": "tanna_kamma",
+   "prop": "p_take_through_breach",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.31b.6",
+   "daf": "31b",
+   "sentenceId": 5
+  },
+  {
+   "holder": "r_meir",
+   "prop": "p_make_breach_for_produce",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.31b.6",
+   "daf": "31b",
+   "sentenceId": 5
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_make_breach_for_produce",
+   "topic": "opening_house_for_produce_on_festival",
+   "parties": [
+    "tanna_kamma",
+    "r_meir"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_31b_bayit_male_peirot.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_take_through_breach",
+    "type": "prop",
+    "label_he": "בַּיִת שֶׁהוּא מָלֵא פֵּירוֹת וְנִפְחַת נוֹטֵל מִמְּקוֹם הַפְּחָת",
+    "label_en": "If a house full of produce developed a breach, one may take produce through the breach.",
+    "locus": "Beitzah.31b.6",
+    "daf": "31b",
+    "sentenceId": 5,
+    "data": {},
+    "skel": [
+     4,
+     37
+    ]
+   },
+   {
+    "id": "prop:p_make_breach_for_produce",
+    "type": "prop",
+    "label_he": "רַבִּי מֵאִיר אוֹמֵר אַף פּוֹחֵת לְכַתְּחִלָּה וְנוֹטֵל",
+    "label_en": "Rabbi Meir allows making the breach in the first place and taking produce through it.",
+    "locus": "Beitzah.31b.6",
+    "daf": "31b",
+    "sentenceId": 5,
+    "data": {},
+    "skel": [
+     37,
+     65
+    ]
+   },
+   {
+    "id": "dispute:disp_make_breach_for_produce",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "opening house for produce on festival",
+    "data": {
+     "topic": "opening_house_for_produce_on_festival"
+    }
+   },
+   {
+    "id": "voice:r_meir",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r meir",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:tanna_kamma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "tanna kamma",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_make_breach_for_produce",
+    "target": "voice:tanna_kamma",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_make_breach_for_produce",
+    "target": "voice:r_meir",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:tanna_kamma",
+    "target": "prop:p_take_through_breach",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_meir",
+    "target": "prop:p_make_breach_for_produce",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

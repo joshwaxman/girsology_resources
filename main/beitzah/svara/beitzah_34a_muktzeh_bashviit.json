@@ -1,0 +1,172 @@
+{
+ "sugya": "beitzah_34a_muktzeh_bashviit",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.34b.1",
+  "end": "Beitzah.34b.1"
+ },
+ "voices": [
+  {
+   "id": "r_eliezer",
+   "kind": "tanna"
+  },
+  {
+   "id": "rabbanan",
+   "kind": "collective"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_r_eliezer_mikan",
+   "gloss_en": "Rabbi Eliezer allows one who stands by the stored produce on the eve of Shabbat in the Sabbatical year to say, 'I will eat from here tomorrow.'",
+   "content": null,
+   "locus": "Beitzah.34b.1",
+   "daf": "34b",
+   "sentenceId": 0
+  },
+  {
+   "id": "p_sages_mark_boundaries",
+   "gloss_en": "The Sages require marking and saying, 'From here to here.'",
+   "content": null,
+   "locus": "Beitzah.34b.1",
+   "daf": "34b",
+   "sentenceId": 0
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_eliezer",
+   "prop": "p_r_eliezer_mikan",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.34b.1",
+   "daf": "34b",
+   "sentenceId": 0
+  },
+  {
+   "holder": "rabbanan",
+   "prop": "p_sages_mark_boundaries",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.34b.1",
+   "daf": "34b",
+   "sentenceId": 0
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_stored_produce_designation",
+   "topic": "hazmanat_muktzeh_bashviit",
+   "parties": [
+    "r_eliezer",
+    "rabbanan"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_34a_muktzeh_bashviit.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_r_eliezer_mikan",
+    "type": "prop",
+    "label_he": "עֶרֶב שַׁבָּת בַּשְּׁבִיעִית, וְאוֹמֵר: מִכָּאן אֲנִי אוֹכֵל לְמָחָר",
+    "label_en": "Rabbi Eliezer allows one who stands by the stored produce on the eve of Shabbat in the Sabbatical y…",
+    "locus": "Beitzah.34b.1",
+    "daf": "34b",
+    "sentenceId": 0,
+    "data": {},
+    "skel": [
+     0,
+     33
+    ]
+   },
+   {
+    "id": "prop:p_sages_mark_boundaries",
+    "type": "prop",
+    "label_he": "עַד אשֶׁיִּרְשׁוֹם וְיֹאמַר מִכָּאן וְעַד כָּאן",
+    "label_en": "The Sages require marking and saying, 'From here to here.'",
+    "locus": "Beitzah.34b.1",
+    "daf": "34b",
+    "sentenceId": 0,
+    "data": {}
+   },
+   {
+    "id": "dispute:disp_stored_produce_designation",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "hazmanat muktzeh bashviit",
+    "data": {
+     "topic": "hazmanat_muktzeh_bashviit"
+    }
+   },
+   {
+    "id": "voice:r_eliezer",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r eliezer",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:rabbanan",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rabbanan",
+    "data": {
+     "kind": "collective"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_stored_produce_designation",
+    "target": "voice:r_eliezer",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_stored_produce_designation",
+    "target": "voice:rabbanan",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_eliezer",
+    "target": "prop:p_r_eliezer_mikan",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rabbanan",
+    "target": "prop:p_sages_mark_boundaries",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

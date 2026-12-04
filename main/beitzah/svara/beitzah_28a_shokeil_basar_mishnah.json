@@ -1,0 +1,192 @@
+{
+ "sugya": "beitzah_28a_shokeil_basar_mishnah",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.28a.1",
+  "end": "Beitzah.28a.1"
+ },
+ "voices": [
+  {
+   "id": "r_yehuda",
+   "kind": "tanna"
+  },
+  {
+   "id": "chachamim",
+   "kind": "collective"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_r_yehuda_cleaver_or_vessel",
+   "gloss_en": "Rabbi Yehuda permits weighing meat against a vessel or against the cleaver.",
+   "content": {
+    "pred": "mutar",
+    "args": [
+     "shokel_basar_keneged_keli_o_kofitz"
+    ]
+   },
+   "locus": "Beitzah.28a.1",
+   "daf": "28a",
+   "sentenceId": 0
+  },
+  {
+   "id": "p_chachamim_no_pan",
+   "gloss_en": "The Rabbis say one may not use the scale pan at all.",
+   "content": {
+    "pred": "asur",
+    "args": [
+     "shimush_bekaf_moznayim"
+    ]
+   },
+   "locus": "Beitzah.28a.1",
+   "daf": "28a",
+   "sentenceId": 0
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_yehuda",
+   "prop": "p_r_yehuda_cleaver_or_vessel",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.28a.1",
+   "daf": "28a",
+   "sentenceId": 0
+  },
+  {
+   "holder": "chachamim",
+   "prop": "p_chachamim_no_pan",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.28a.1",
+   "daf": "28a",
+   "sentenceId": 0
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "dis_meat_balance",
+   "topic": "shekilat_basar_beyom_tov",
+   "parties": [
+    "r_yehuda",
+    "chachamim"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_28a_shokeil_basar_mishnah.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_r_yehuda_cleaver_or_vessel",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "Rabbi Yehuda permits weighing meat against a vessel or against the cleaver.",
+    "locus": "Beitzah.28a.1",
+    "daf": "28a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "mutar",
+      "args": [
+       "shokel_basar_keneged_keli_o_kofitz"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_chachamim_no_pan",
+    "type": "prop",
+    "label_he": "טענה",
+    "label_en": "The Rabbis say one may not use the scale pan at all.",
+    "locus": "Beitzah.28a.1",
+    "daf": "28a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "asur",
+      "args": [
+       "shimush_bekaf_moznayim"
+      ]
+     }
+    }
+   },
+   {
+    "id": "dispute:dis_meat_balance",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "shekilat basar beyom tov",
+    "data": {
+     "topic": "shekilat_basar_beyom_tov"
+    }
+   },
+   {
+    "id": "voice:chachamim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "chachamim",
+    "data": {
+     "kind": "collective"
+    }
+   },
+   {
+    "id": "voice:r_yehuda",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yehuda",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:dis_meat_balance",
+    "target": "voice:r_yehuda",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:dis_meat_balance",
+    "target": "voice:chachamim",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_yehuda",
+    "target": "prop:p_r_yehuda_cleaver_or_vessel",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:chachamim",
+    "target": "prop:p_chachamim_no_pan",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

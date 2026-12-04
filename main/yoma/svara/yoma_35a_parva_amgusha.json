@@ -1,0 +1,160 @@
+{
+ "sugya": "yoma_35a_parva_amgusha",
+ "tractate": "Yoma",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Yoma.35a.1",
+  "end": "Yoma.35a.1"
+ },
+ "voices": [
+  {
+   "id": "stam",
+   "kind": "stam"
+  },
+  {
+   "id": "rav_yosef",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_parva_question",
+   "gloss_en": "Who or what is Parva?",
+   "content": null,
+   "locus": "Yoma.35a.1",
+   "daf": "35a",
+   "sentenceId": 0
+  },
+  {
+   "id": "p_parva_magus",
+   "gloss_en": "Rav Yosef identifies Parva as a magus.",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "parva_name",
+     "parva_amgusha"
+    ]
+   },
+   "locus": "Yoma.35a.1",
+   "daf": "35a",
+   "sentenceId": 0
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam",
+   "prop": "p_parva_question",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Yoma.35a.1",
+   "daf": "35a",
+   "sentenceId": 0
+  },
+  {
+   "holder": "rav_yosef",
+   "prop": "p_parva_magus",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Yoma.35a.1",
+   "daf": "35a",
+   "sentenceId": 0
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/yoma_35a_parva_amgusha.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_parva_question",
+    "type": "prop",
+    "label_he": "מאי פרוה",
+    "label_en": "Who or what is Parva?",
+    "locus": "Yoma.35a.1",
+    "daf": "35a",
+    "sentenceId": 0,
+    "data": {},
+    "skel": [
+     2,
+     9
+    ]
+   },
+   {
+    "id": "prop:p_parva_magus",
+    "type": "prop",
+    "label_he": "אמר רב יוסף פרוה אמגושא.",
+    "label_en": "Rav Yosef identifies Parva as a magus.",
+    "locus": "Yoma.35a.1",
+    "daf": "35a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "parva_name",
+       "parva_amgusha"
+      ]
+     }
+    },
+    "skel": [
+     9,
+     28
+    ]
+   },
+   {
+    "id": "voice:rav_yosef",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav yosef",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:stam",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:stam",
+    "target": "prop:p_parva_question",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:rav_yosef",
+    "target": "prop:p_parva_magus",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}

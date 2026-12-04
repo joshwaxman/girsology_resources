@@ -1,0 +1,204 @@
+{
+ "sugya": "beitzah_12a_hotzaat_katan_lulav_sefer",
+ "tractate": "Beitzah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Beitzah.12a.2",
+  "end": "Beitzah.12a.2"
+ },
+ "voices": [
+  {
+   "id": "beit_shammai",
+   "kind": "school"
+  },
+  {
+   "id": "beit_hillel",
+   "kind": "school"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_bs_carry",
+   "gloss_en": "Beit Shammai prohibit carrying out a child, a lulav, or a Torah scroll into the public domain.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "hotzaat_katan_lulav_sefer_beyom_tov",
+     "asur"
+    ]
+   },
+   "locus": "Beitzah.12a.2",
+   "daf": "12a",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_bh_carry",
+   "gloss_en": "Beit Hillel permit carrying out those objects into the public domain.",
+   "content": {
+    "pred": "din",
+    "args": [
+     "hotzaat_katan_lulav_sefer_beyom_tov",
+     "mutar"
+    ]
+   },
+   "locus": "Beitzah.12a.2",
+   "daf": "12a",
+   "sentenceId": 1
+  }
+ ],
+ "commits": [
+  {
+   "holder": "beit_shammai",
+   "prop": "p_bs_carry",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.12a.2",
+   "daf": "12a",
+   "sentenceId": 1
+  },
+  {
+   "holder": "beit_hillel",
+   "prop": "p_bh_carry",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Beitzah.12a.2",
+   "daf": "12a",
+   "sentenceId": 1
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_carry_festival",
+   "topic": "hotzaat_katan_lulav_sefer_beyom_tov",
+   "parties": [
+    "beit_shammai",
+    "beit_hillel"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/beitzah_12a_hotzaat_katan_lulav_sefer.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_bs_carry",
+    "type": "prop",
+    "label_he": "אין מוציאין לא את הקטן ולא את הלולב ולא את ספר תורה לרשות הרבים",
+    "label_en": "Beit Shammai prohibit carrying out a child, a lulav, or a Torah scroll into the public domain.",
+    "locus": "Beitzah.12a.2",
+    "daf": "12a",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "hotzaat_katan_lulav_sefer_beyom_tov",
+       "asur"
+      ]
+     }
+    },
+    "skel": [
+     17,
+     67
+    ]
+   },
+   {
+    "id": "prop:p_bh_carry",
+    "type": "prop",
+    "label_he": "ובית הלל מתירין",
+    "label_en": "Beit Hillel permit carrying out those objects into the public domain.",
+    "locus": "Beitzah.12a.2",
+    "daf": "12a",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "hotzaat_katan_lulav_sefer_beyom_tov",
+       "mutar"
+      ]
+     }
+    },
+    "skel": [
+     67,
+     80
+    ]
+   },
+   {
+    "id": "dispute:disp_carry_festival",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "hotzaat katan lulav sefer beyom tov",
+    "data": {
+     "topic": "hotzaat_katan_lulav_sefer_beyom_tov"
+    }
+   },
+   {
+    "id": "voice:beit_hillel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit hillel",
+    "data": {
+     "kind": "school"
+    }
+   },
+   {
+    "id": "voice:beit_shammai",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "beit shammai",
+    "data": {
+     "kind": "school"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_carry_festival",
+    "target": "voice:beit_shammai",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_carry_festival",
+    "target": "voice:beit_hillel",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:beit_shammai",
+    "target": "prop:p_bs_carry",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:beit_hillel",
+    "target": "prop:p_bh_carry",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-303d700fe441d847"
+}
