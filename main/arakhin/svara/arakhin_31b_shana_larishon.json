@@ -1,0 +1,174 @@
+{
+ "sugya": "arakhin_31b_shana_larishon",
+ "tractate": "Arakhin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Arakhin.31b.4",
+  "end": "Arakhin.31b.4"
+ },
+ "voices": [
+  {
+   "id": "matnitin_batei_arei_choma",
+   "kind": "mishnah",
+   "note": "the mishna on houses in walled cities (Arakhin 9:3), cited at 31b.4"
+  },
+  {
+   "id": "baraita_shana_larishon",
+   "kind": "baraita",
+   "note": "תנו רבנן at 31b.4"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_ein_monin_ela_mishaa_shemachar",
+   "gloss_en": "the mishna: [if the buyer resold the house,] one counts the year for him only from the time that he [the owner] sold",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "shana_lerishon"
+    ]
+   },
+   "locus": "Arakhin.31b.4",
+   "daf": "31b",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_baraita_shana_larishon",
+   "gloss_en": "the baraita: 'year' -- I do not know whether a year for the first [buyer] or a year for the second; when it says 'until the completion of a full year for him' (Lev 25:30), it is a year for the first",
+   "content": {
+    "pred": "derived_from",
+    "args": [
+     "shana_lerishon",
+     "ad_melot_lo_shana_temima"
+    ]
+   },
+   "locus": "Arakhin.31b.4",
+   "daf": "31b",
+   "sentenceId": 3
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_batei_arei_choma",
+   "prop": "p_ein_monin_ela_mishaa_shemachar",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.31b.4",
+   "daf": "31b",
+   "sentenceId": 3
+  },
+  {
+   "holder": "baraita_shana_larishon",
+   "prop": "p_baraita_shana_larishon",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.31b.4",
+   "daf": "31b",
+   "sentenceId": 3
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/arakhin_31b_shana_larishon.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_ein_monin_ela_mishaa_shemachar",
+    "type": "prop",
+    "label_he": "אין מונין לו שנה אלא משעה שמכר",
+    "label_en": "the mishna: [if the buyer resold the house,] one counts the year for him only from the time that he…",
+    "locus": "Arakhin.31b.4",
+    "daf": "31b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "shana_lerishon"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     24
+    ]
+   },
+   {
+    "id": "prop:p_baraita_shana_larishon",
+    "type": "prop",
+    "label_he": "שנה — איני יודע אם שנה לראשון אם שנה לשני, כשהוא אומר ״עד מלאת לו שנה תמימה״ — הוי שנה לראשון",
+    "label_en": "the baraita: 'year' -- I do not know whether a year for the first [buyer] or a year for the second;…",
+    "locus": "Arakhin.31b.4",
+    "daf": "31b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "derived_from",
+      "args": [
+       "shana_lerishon",
+       "ad_melot_lo_shana_temima"
+      ]
+     }
+    },
+    "skel": [
+     33,
+     101
+    ]
+   },
+   {
+    "id": "voice:baraita_shana_larishon",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita shana larishon",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:matnitin_batei_arei_choma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin batei arei choma",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_batei_arei_choma",
+    "target": "prop:p_ein_monin_ela_mishaa_shemachar",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_shana_larishon",
+    "target": "prop:p_baraita_shana_larishon",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7f2de226d374c2e9"
+}

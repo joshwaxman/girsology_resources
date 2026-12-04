@@ -1,0 +1,216 @@
+{
+ "sugya": "arakhin_20a_erekh_yadi_noten_dameha",
+ "tractate": "Arakhin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Arakhin.20a.8",
+  "end": "Arakhin.20a.16"
+ },
+ "voices": [
+  {
+   "id": "matnitin_20a",
+   "kind": "mishnah",
+   "note": "the mishna at 20a.8, cited as lemma at 20a.16"
+  },
+  {
+   "id": "rav",
+   "kind": "amora"
+  },
+  {
+   "id": "rav_giddel",
+   "kind": "amora",
+   "note": "transmits Rav"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_erekh_yadi_lo_klum",
+   "gloss_en": "the mishna: 'the valuation of my forearm' or 'of my leg is upon me' -- he has said nothing",
+   "content": {
+    "pred": "din",
+    "args": [
+     "erekh_yadi_veragli_alai",
+     "lo_amar_klum"
+    ]
+   },
+   "locus": "Arakhin.20a.8",
+   "daf": "20a",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_rav_noten_dameha",
+   "gloss_en": "Rav: and he gives its [the limb's] assessment",
+   "content": {
+    "pred": "din",
+    "args": [
+     "erekh_yadi_veragli_alai",
+     "noten_dmei_haever"
+    ]
+   },
+   "locus": "Arakhin.20a.16",
+   "daf": "20a",
+   "sentenceId": 15
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_20a",
+   "prop": "p_erekh_yadi_lo_klum",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.20a.8",
+   "daf": "20a",
+   "sentenceId": 7
+  },
+  {
+   "holder": "rav",
+   "prop": "p_rav_noten_dameha",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.20a.16",
+   "daf": "20a",
+   "sentenceId": 15
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [
+  {
+   "reporter": "rav_giddel",
+   "subject": "rav",
+   "prop": "p_rav_noten_dameha",
+   "locus": "Arakhin.20a.16",
+   "daf": "20a",
+   "sentenceId": 15
+  }
+ ],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "split_rav",
+   "kind": "attribution",
+   "subject": "rav",
+   "label_en": "What does rav hold? (by transmitting tradition)",
+   "goal_display": "split_attribution(rav, P1, P2)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null
+  }
+ ],
+ "kb": "svara/arakhin_20a_erekh_yadi_noten_dameha.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_erekh_yadi_lo_klum",
+    "type": "prop",
+    "label_he": "״ערך ידי״ ו״ערך רגלי עלי״ -- לא אמר כלום",
+    "label_en": "the mishna: 'the valuation of my forearm' or 'of my leg is upon me' -- he has said nothing",
+    "locus": "Arakhin.20a.8",
+    "daf": "20a",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "erekh_yadi_veragli_alai",
+       "lo_amar_klum"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     17
+    ]
+   },
+   {
+    "id": "prop:p_rav_noten_dameha",
+    "type": "prop",
+    "label_he": "ונותן דמיה",
+    "label_en": "Rav: and he gives its [the limb's] assessment",
+    "locus": "Arakhin.20a.16",
+    "daf": "20a",
+    "sentenceId": 15,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "erekh_yadi_veragli_alai",
+       "noten_dmei_haever"
+      ]
+     }
+    },
+    "skel": [
+     31,
+     40
+    ]
+   },
+   {
+    "id": "voice:matnitin_20a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 20a",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rav",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:rav_giddel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav giddel",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_20a",
+    "target": "prop:p_erekh_yadi_lo_klum",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav",
+    "target": "prop:p_rav_noten_dameha",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_giddel",
+    "target": "prop:p_rav_noten_dameha",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "rav"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7f2de226d374c2e9"
+}

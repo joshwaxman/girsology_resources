@@ -1,0 +1,170 @@
+{
+ "sugya": "arakhin_31b_met_halokeach",
+ "tractate": "Arakhin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Arakhin.31b.3",
+  "end": "Arakhin.31b.3"
+ },
+ "voices": [
+  {
+   "id": "matnitin_batei_arei_choma",
+   "kind": "mishnah",
+   "note": "the mishna on houses in walled cities (Arakhin 9:3), cited at 31b.3"
+  },
+  {
+   "id": "stam_arakhin_31b3",
+   "kind": "stam",
+   "note": "anonymous voice of the Gemara: פשיטא / מהו דתימא / קא משמע לן"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_geula_miyad_ben_halokeach",
+   "gloss_en": "the mishna: if the buyer [of a house in a walled city] died, [the seller] redeems it from the buyer's son",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "geula_miyad_ben_halokeach"
+    ]
+   },
+   "locus": "Arakhin.31b.3",
+   "daf": "31b",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_vehayta_geulato_mikol_makom",
+   "gloss_en": "'and he shall have the right of redemption' (Lev 25:29) -- in any case: so the house is redeemed even from the buyer's son",
+   "content": {
+    "pred": "derived_from",
+    "args": [
+     "geula_miyad_ben_halokeach",
+     "vehayta_geulato"
+    ]
+   },
+   "locus": "Arakhin.31b.3",
+   "daf": "31b",
+   "sentenceId": 2
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_batei_arei_choma",
+   "prop": "p_geula_miyad_ben_halokeach",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.31b.3",
+   "daf": "31b",
+   "sentenceId": 2
+  },
+  {
+   "holder": "stam_arakhin_31b3",
+   "prop": "p_vehayta_geulato_mikol_makom",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.31b.3",
+   "daf": "31b",
+   "sentenceId": 2
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/arakhin_31b_met_halokeach.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_geula_miyad_ben_halokeach",
+    "type": "prop",
+    "label_he": "מת הלוקח יגאל מיד בנו",
+    "label_en": "the mishna: if the buyer [of a house in a walled city] died, [the seller] redeems it from the buyer…",
+    "locus": "Arakhin.31b.3",
+    "daf": "31b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "geula_miyad_ben_halokeach"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     17
+    ]
+   },
+   {
+    "id": "prop:p_vehayta_geulato_mikol_makom",
+    "type": "prop",
+    "label_he": "קא משמע לן: ״והיתה גאולתו״ — מכל מקום",
+    "label_en": "'and he shall have the right of redemption' (Lev 25:29) -- in any case: so the house is redeemed ev…",
+    "locus": "Arakhin.31b.3",
+    "daf": "31b",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "derived_from",
+      "args": [
+       "geula_miyad_ben_halokeach",
+       "vehayta_geulato"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:matnitin_batei_arei_choma",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin batei arei choma",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_arakhin_31b3",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam arakhin 31b3",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_batei_arei_choma",
+    "target": "prop:p_geula_miyad_ben_halokeach",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_arakhin_31b3",
+    "target": "prop:p_vehayta_geulato_mikol_makom",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7f2de226d374c2e9"
+}

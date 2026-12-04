@@ -1,0 +1,77 @@
+% Compiled from temurah_12a_mechumatz_lo_kerabbi_eliezer.svara.yaml by compile_svara.py
+% sugya: temurah_12a_mechumatz_lo_kerabbi_eliezer  tractate: Temurah
+% Facts only -- all rules live in engine/svara_core.pl
+
+% --------------------------------------------------------------------
+% ontology: time boundaries
+% --------------------------------------------------------------------
+
+% --------------------------------------------------------------------
+% voices
+% --------------------------------------------------------------------
+voice(matnitin_12a, mishnah).
+voice(stam_12a, stam).
+voice(r_abba, amora).
+voice(r_yochanan, amora).
+voice(mishnat_seor, mishnah).
+voice(r_eliezer, tanna).
+voice(chachamim, collective).
+
+% --------------------------------------------------------------------
+% L1: reified propositions (content is a TERM, not a formula)
+% --------------------------------------------------------------------
+prop(p_mishna_mechumatz).
+gloss(p_mishna_mechumatz, 'the mishna: and what was leavened [by teruma leaven] leavens only according to proportion').
+locus(p_mishna_mechumatz, 'Temurah.12a.6').
+content(p_mishna_mechumatz, din(mechumatz, mechametz_lefi_cheshbon)).
+prop(p_yochanan_mechumatz_lo_re).
+gloss(p_yochanan_mechumatz_lo_re, 'R\' Abba said R\' Yochanan said: the mishna is not like R\' Eliezer').
+locus(p_yochanan_mechumatz_lo_re, 'Temurah.12a.12').
+content(p_yochanan_mechumatz_lo_re, not_follows_view_of(matnitin_mechumatz_lefi_cheshbon, r_eliezer)).
+prop(p_re_achar_acharon).
+gloss(p_re_achar_acharon, 'leaven of chullin and of teruma fell into a dough, neither enough alone to leaven, and they combined and leavened -- R\' Eliezer: I follow the last').
+locus(p_re_achar_acharon, 'Temurah.12a.13').
+content(p_re_achar_acharon, din_mishnah(seor_chullin_veteruma_nitztarfu, holchin_achar_acharon)).
+prop(p_chachamim_kedei_lehachmitz).
+gloss(p_chachamim_kedei_lehachmitz, 'and the Sages say: whether the forbidden fell first or last, it is never forbidden unless it contains enough to leaven').
+locus(p_chachamim_kedei_lehachmitz, 'Temurah.12a.13').
+content(p_chachamim_kedei_lehachmitz, din_mishnah(seor_chullin_veteruma_nitztarfu, asur_rak_kshyesh_bo_kedei_lehachmitz)).
+
+% --------------------------------------------------------------------
+% L2: commitments (holder x prop x stance x context)
+% --------------------------------------------------------------------
+% Temurah.12a.6
+commit(matnitin_12a, din(mechumatz, mechametz_lefi_cheshbon), assert, actual).
+% Temurah.12a.12
+commit(r_yochanan, not_follows_view_of(matnitin_mechumatz_lefi_cheshbon, r_eliezer), assert, actual).
+% Temurah.12a.13
+commit(r_eliezer, din_mishnah(seor_chullin_veteruma_nitztarfu, holchin_achar_acharon), assert, actual).
+% Temurah.12a.13
+commit(chachamim, din_mishnah(seor_chullin_veteruma_nitztarfu, asur_rak_kshyesh_bo_kedei_lehachmitz), assert, actual).
+
+% --------------------------------------------------------------------
+% L3: dispute frames (scope for the corpus-economy principle)
+% --------------------------------------------------------------------
+dispute(m_seor_nitztarfu, seor_chullin_veteruma_nitztarfu).
+party(m_seor_nitztarfu, r_eliezer).
+party(m_seor_nitztarfu, chachamim).
+
+% --------------------------------------------------------------------
+% L2': attribution as a reified, chain-qualified report
+% --------------------------------------------------------------------
+% `תרי תנאי אליבא ד־` -- attribution is NOT a function.
+% Temurah.12a.12
+commit(r_abba, holds(r_yochanan, not_follows_view_of(matnitin_mechumatz_lefi_cheshbon, r_eliezer)), assert, actual).
+% Temurah.12a.13
+commit(mishnat_seor, holds(r_eliezer, din_mishnah(seor_chullin_veteruma_nitztarfu, holchin_achar_acharon)), assert, actual).
+% Temurah.12a.13
+commit(mishnat_seor, holds(chachamim, din_mishnah(seor_chullin_veteruma_nitztarfu, asur_rak_kshyesh_bo_kedei_lehachmitz)), assert, actual).
+
+% --------------------------------------------------------------------
+% L3: support edges (evidence FOR a position; never establishes)
+% --------------------------------------------------------------------
+% Temurah.12a.13 -- דתנן -- R' Eliezer follows the last leaven to fall rather than its proportion, so a mishna ruling 'only according to proportion' is not his (kind tanya_kevatei for a bare דתנן, under protest)
+support(not_follows_view_of(matnitin_mechumatz_lefi_cheshbon, r_eliezer), s_ditnan_seor).
+support_kind(s_ditnan_seor, tanya_kevatei).
+support_by(s_ditnan_seor, stam_12a).
+support_source(s_ditnan_seor, p_re_achar_acharon).

@@ -1,0 +1,158 @@
+{
+ "sugya": "makkot_20b_peat_zekano",
+ "tractate": "Makkot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Makkot.20b.9",
+  "end": "Makkot.20b.9"
+ },
+ "voices": [
+  {
+   "id": "baraita_peat_zekano",
+   "kind": "baraita",
+   "note": "ת\"ר at 20b.9 defining פאת זקנו"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_peat_zekano_sof_zekano",
+   "gloss_en": "'the edge of his beard' is the end of his beard",
+   "content": {
+    "pred": "defined_as",
+    "args": [
+     "peat_zekano",
+     "sof_zekano"
+    ]
+   },
+   "locus": "Makkot.20b.9",
+   "daf": "20b",
+   "sentenceId": 8
+  },
+  {
+   "id": "p_sof_zekano_shibolet",
+   "gloss_en": "and what is the end of his beard? the 'stalk' of his beard",
+   "content": {
+    "pred": "defined_as",
+    "args": [
+     "sof_zekano",
+     "shibolet_zekano"
+    ]
+   },
+   "locus": "Makkot.20b.9",
+   "daf": "20b",
+   "sentenceId": 8
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_peat_zekano",
+   "prop": "p_peat_zekano_sof_zekano",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Makkot.20b.9",
+   "daf": "20b",
+   "sentenceId": 8
+  },
+  {
+   "holder": "baraita_peat_zekano",
+   "prop": "p_sof_zekano_shibolet",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Makkot.20b.9",
+   "daf": "20b",
+   "sentenceId": 8
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/makkot_20b_peat_zekano.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_peat_zekano_sof_zekano",
+    "type": "prop",
+    "label_he": "פאת זקנו -- סוף זקנו",
+    "label_en": "'the edge of his beard' is the end of his beard",
+    "locus": "Makkot.20b.9",
+    "daf": "20b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "defined_as",
+      "args": [
+       "peat_zekano",
+       "sof_zekano"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_sof_zekano_shibolet",
+    "type": "prop",
+    "label_he": "ואיזהו סוף זקנו -- שיבולת זקנו",
+    "label_en": "and what is the end of his beard? the 'stalk' of his beard",
+    "locus": "Makkot.20b.9",
+    "daf": "20b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "defined_as",
+      "args": [
+       "sof_zekano",
+       "shibolet_zekano"
+      ]
+     }
+    },
+    "skel": [
+     35,
+     48
+    ]
+   },
+   {
+    "id": "voice:baraita_peat_zekano",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita peat zekano",
+    "data": {
+     "kind": "baraita"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:baraita_peat_zekano",
+    "target": "prop:p_peat_zekano_sof_zekano",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_peat_zekano",
+    "target": "prop:p_sof_zekano_shibolet",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7f2de226d374c2e9"
+}

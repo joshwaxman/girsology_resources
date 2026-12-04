@@ -1,0 +1,331 @@
+{
+ "sugya": "arakhin_3b_kohanim_tzitzit",
+ "tractate": "Arakhin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Arakhin.3b.7",
+  "end": "Arakhin.3b.9"
+ },
+ "voices": [
+  {
+   "id": "baraita_hakol_chayavin_tzitzit",
+   "kind": "baraita",
+   "note": "the baraita cited at 3b.7"
+  },
+  {
+   "id": "stam_arakhin_3b",
+   "kind": "stam",
+   "note": "the Gemara's own voice: פשיטא, איצטריך, סלקא דעתך אמינא, קא משמע לן"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_hakol_chayavin_tzitzit",
+   "gloss_en": "everyone is obligated in tzitzit: priests, Levites and Israelites",
+   "content": {
+    "pred": "obligated_in",
+    "args": [
+     "kohanim_leviim_veyisraelim",
+     "tzitzit"
+    ]
+   },
+   "locus": "Arakhin.3b.7",
+   "daf": "3b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_ha_tzitzit_lo_ishtri_kilayim",
+   "gloss_en": "(entertained) since it is written 'you shall not wear shaatnez... you shall make yourself twisted cords' (Devarim 22:11-12), only one for whom kilayim is not permitted in wearing is obligated in tzitzit",
+   "content": {
+    "pred": "obligated_in",
+    "args": [
+     "mi_shelo_hutar_lo_kilayim",
+     "tzitzit"
+    ]
+   },
+   "locus": "Arakhin.3b.8",
+   "daf": "3b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_ha_kohanim_patur_tzitzit",
+   "gloss_en": "(entertained) and these priests, since kilayim is permitted to them, should not be obligated [in tzitzit]",
+   "content": {
+    "pred": "exempt",
+    "args": [
+     "kohanim",
+     "tzitzit"
+    ]
+   },
+   "locus": "Arakhin.3b.8",
+   "daf": "3b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_kilayim_kohanim_rak_beidan_avoda",
+   "gloss_en": "granted [kilayim] is permitted [to priests] at the time of the service; when it is not the time of the service it is not permitted",
+   "content": {
+    "pred": "din",
+    "args": [
+     "kilayim_lakohanim_shelo_beidan_avoda",
+     "asur"
+    ]
+   },
+   "locus": "Arakhin.3b.9",
+   "daf": "3b",
+   "sentenceId": 8
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_hakol_chayavin_tzitzit",
+   "prop": "p_hakol_chayavin_tzitzit",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.3b.7",
+   "daf": "3b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "stam_arakhin_3b",
+   "prop": "p_ha_tzitzit_lo_ishtri_kilayim",
+   "stance": "entertain",
+   "ctx": "hyp(h_kohanim_patur_tzitzit)",
+   "locus": "Arakhin.3b.8",
+   "daf": "3b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam_arakhin_3b",
+   "prop": "p_ha_kohanim_patur_tzitzit",
+   "stance": "entertain",
+   "ctx": "hyp(h_kohanim_patur_tzitzit)",
+   "locus": "Arakhin.3b.8",
+   "daf": "3b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam_arakhin_3b",
+   "prop": "p_kilayim_kohanim_rak_beidan_avoda",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.3b.9",
+   "daf": "3b",
+   "sentenceId": 8
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "h_kohanim_patur_tzitzit",
+   "assumes": "p_ha_kohanim_patur_tzitzit",
+   "verdict": "abandoned",
+   "opened_by": "stam_arakhin_3b",
+   "discharge_locus": "Arakhin.3b.9",
+   "discharge_concludes": null,
+   "entails_identity": null,
+   "quarantined": [
+    "p_ha_kohanim_patur_tzitzit",
+    "p_ha_tzitzit_lo_ishtri_kilayim"
+   ],
+   "locus": "Arakhin.3b.8",
+   "daf": "3b",
+   "sentenceId": 7
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/arakhin_3b_kohanim_tzitzit.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_hakol_chayavin_tzitzit",
+    "type": "prop",
+    "label_he": "הכל חייבין בציצית, כהנים לויים וישראלים",
+    "label_en": "everyone is obligated in tzitzit: priests, Levites and Israelites",
+    "locus": "Arakhin.3b.7",
+    "daf": "3b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "obligated_in",
+      "args": [
+       "kohanim_leviim_veyisraelim",
+       "tzitzit"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_ha_tzitzit_lo_ishtri_kilayim",
+    "type": "prop",
+    "label_he": "הואיל וכתיב לא תלבש שעטנז... גדלים תעשה לך -- מאן דלא אישתרי כלאים לגביה בלבישה הוא דמחייב במצות ציצית",
+    "label_en": "(entertained) since it is written 'you shall not wear shaatnez... you shall make yourself twisted c…",
+    "locus": "Arakhin.3b.8",
+    "daf": "3b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "obligated_in",
+      "args": [
+       "mi_shelo_hutar_lo_kilayim",
+       "tzitzit"
+      ]
+     }
+    },
+    "skel": [
+     28,
+     60
+    ]
+   },
+   {
+    "id": "prop:p_ha_kohanim_patur_tzitzit",
+    "type": "prop",
+    "label_he": "והני כהנים, הואיל ואישתרי כלאים לגבייהו -- לא ליחייבו",
+    "label_en": "(entertained) and these priests, since kilayim is permitted to them, should not be obligated [in tz…",
+    "locus": "Arakhin.3b.8",
+    "daf": "3b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "exempt",
+      "args": [
+       "kohanim",
+       "tzitzit"
+      ]
+     }
+    },
+    "skel": [
+     107,
+     140
+    ]
+   },
+   {
+    "id": "prop:p_kilayim_kohanim_rak_beidan_avoda",
+    "type": "prop",
+    "label_he": "נהי דאישתרי בעידן עבודה, בלא עידן עבודה לא אישתרי",
+    "label_en": "granted [kilayim] is permitted [to priests] at the time of the service; when it is not the time of…",
+    "locus": "Arakhin.3b.9",
+    "daf": "3b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "kilayim_lakohanim_shelo_beidan_avoda",
+       "asur"
+      ]
+     }
+    },
+    "skel": [
+     8,
+     48
+    ]
+   },
+   {
+    "id": "hypothesis:h_kohanim_patur_tzitzit",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: (entertained) and these priests, since kilayim is permitted to them, should not be obligat…",
+    "locus": "Arakhin.3b.8",
+    "daf": "3b",
+    "sentenceId": 7,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_arakhin_3b",
+     "discharge_locus": "Arakhin.3b.9"
+    },
+    "skel": [
+     15,
+     23
+    ]
+   },
+   {
+    "id": "voice:baraita_hakol_chayavin_tzitzit",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita hakol chayavin tzitzit",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:stam_arakhin_3b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam arakhin 3b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:h_kohanim_patur_tzitzit",
+    "target": "prop:p_ha_kohanim_patur_tzitzit",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_kohanim_patur_tzitzit",
+    "target": "prop:p_ha_tzitzit_lo_ishtri_kilayim",
+    "type": "quarantines",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_arakhin_3b",
+    "target": "hypothesis:h_kohanim_patur_tzitzit",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:baraita_hakol_chayavin_tzitzit",
+    "target": "prop:p_hakol_chayavin_tzitzit",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_arakhin_3b",
+    "target": "prop:p_ha_tzitzit_lo_ishtri_kilayim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_kohanim_patur_tzitzit)"
+   },
+   {
+    "source": "voice:stam_arakhin_3b",
+    "target": "prop:p_ha_kohanim_patur_tzitzit",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_kohanim_patur_tzitzit)"
+   },
+   {
+    "source": "voice:stam_arakhin_3b",
+    "target": "prop:p_kilayim_kohanim_rak_beidan_avoda",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7f2de226d374c2e9"
+}

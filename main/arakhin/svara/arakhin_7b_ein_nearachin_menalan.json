@@ -1,0 +1,280 @@
+{
+ "sugya": "arakhin_7b_ein_nearachin_menalan",
+ "tractate": "Arakhin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Arakhin.7b.15",
+  "end": "Arakhin.7b.18"
+ },
+ "voices": [
+  {
+   "id": "matnitin_7b",
+   "kind": "mishnah",
+   "note": "the mishna at 7b.15-16 whose two bounds are cited as lemmas"
+  },
+  {
+   "id": "stam_7b",
+   "kind": "stam",
+   "note": "anonymous redactorial voice; asks מנלן and answers from the verses"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishna_pachot_misela",
+   "gloss_en": "one is not valuated at less than a sela",
+   "content": {
+    "pred": "min_amount",
+    "args": [
+     "erekh",
+     "sela"
+    ]
+   },
+   "locus": "Arakhin.7b.15",
+   "daf": "7b",
+   "sentenceId": 14
+  },
+  {
+   "id": "p_mishna_yoter_al_chamishim",
+   "gloss_en": "nor at more than fifty sela",
+   "content": {
+    "pred": "max_amount",
+    "args": [
+     "erekh",
+     "chamishim_sela"
+    ]
+   },
+   "locus": "Arakhin.7b.15",
+   "daf": "7b",
+   "sentenceId": 14
+  },
+  {
+   "id": "p_vechol_erkecha_lo_pachot",
+   "gloss_en": "as it is written 'and all your valuations shall be by the sacred shekel' (Vayikra 27:25): all valuations you assess shall not be less than a shekel",
+   "content": {
+    "pred": "derived_from",
+    "args": [
+     "erekh_lo_pachot_misela",
+     "vechol_erkecha_beshekel_hakodesh"
+    ]
+   },
+   "locus": "Arakhin.7b.17",
+   "daf": "7b",
+   "sentenceId": 16
+  },
+  {
+   "id": "p_chamishim_lo_yoter",
+   "gloss_en": "nor more than fifty sela -- as it is written 'fifty'",
+   "content": {
+    "pred": "derived_from",
+    "args": [
+     "erekh_lo_yoter_al_chamishim",
+     "chamishim_shekel_kesef"
+    ]
+   },
+   "locus": "Arakhin.7b.18",
+   "daf": "7b",
+   "sentenceId": 17
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_7b",
+   "prop": "p_mishna_pachot_misela",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.7b.15",
+   "daf": "7b",
+   "sentenceId": 14
+  },
+  {
+   "holder": "matnitin_7b",
+   "prop": "p_mishna_yoter_al_chamishim",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.7b.15",
+   "daf": "7b",
+   "sentenceId": 14
+  },
+  {
+   "holder": "stam_7b",
+   "prop": "p_vechol_erkecha_lo_pachot",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.7b.17",
+   "daf": "7b",
+   "sentenceId": 16
+  },
+  {
+   "holder": "stam_7b",
+   "prop": "p_chamishim_lo_yoter",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.7b.18",
+   "daf": "7b",
+   "sentenceId": 17
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/arakhin_7b_ein_nearachin_menalan.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishna_pachot_misela",
+    "type": "prop",
+    "label_he": "אין נערכין פחות מסלע",
+    "label_en": "one is not valuated at less than a sela",
+    "locus": "Arakhin.7b.15",
+    "daf": "7b",
+    "sentenceId": 14,
+    "data": {
+     "content": {
+      "pred": "min_amount",
+      "args": [
+       "erekh",
+       "sela"
+      ]
+     }
+    },
+    "skel": [
+     4,
+     21
+    ]
+   },
+   {
+    "id": "prop:p_mishna_yoter_al_chamishim",
+    "type": "prop",
+    "label_he": "ולא יתר על חמשים סלע",
+    "label_en": "nor at more than fifty sela",
+    "locus": "Arakhin.7b.15",
+    "daf": "7b",
+    "sentenceId": 14,
+    "data": {
+     "content": {
+      "pred": "max_amount",
+      "args": [
+       "erekh",
+       "chamishim_sela"
+      ]
+     }
+    },
+    "skel": [
+     21,
+     37
+    ]
+   },
+   {
+    "id": "prop:p_vechol_erkecha_lo_pachot",
+    "type": "prop",
+    "label_he": "דכתיב: וכל ערכך יהיה בשקל הקדש -- כל ערכין שאתה מעריך לא יהו פחותין משקל",
+    "label_en": "as it is written 'and all your valuations shall be by the sacred shekel' (Vayikra 27:25): all valua…",
+    "locus": "Arakhin.7b.17",
+    "daf": "7b",
+    "sentenceId": 16,
+    "data": {
+     "content": {
+      "pred": "derived_from",
+      "args": [
+       "erekh_lo_pachot_misela",
+       "vechol_erkecha_beshekel_hakodesh"
+      ]
+     }
+    },
+    "skel": [
+     23,
+     47
+    ]
+   },
+   {
+    "id": "prop:p_chamishim_lo_yoter",
+    "type": "prop",
+    "label_he": "ולא יתר על חמשים סלעים -- דכתיב: חמשים",
+    "label_en": "nor more than fifty sela -- as it is written 'fifty'",
+    "locus": "Arakhin.7b.18",
+    "daf": "7b",
+    "sentenceId": 17,
+    "data": {
+     "content": {
+      "pred": "derived_from",
+      "args": [
+       "erekh_lo_yoter_al_chamishim",
+       "chamishim_shekel_kesef"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     18
+    ]
+   },
+   {
+    "id": "voice:matnitin_7b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 7b",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_7b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 7b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_7b",
+    "target": "prop:p_mishna_pachot_misela",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:matnitin_7b",
+    "target": "prop:p_mishna_yoter_al_chamishim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_7b",
+    "target": "prop:p_vechol_erkecha_lo_pachot",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_7b",
+    "target": "prop:p_chamishim_lo_yoter",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7f2de226d374c2e9"
+}

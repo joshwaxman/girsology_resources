@@ -1,0 +1,267 @@
+{
+ "sugya": "arakhin_31b_met_hamocher_yigal_bno",
+ "tractate": "Arakhin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Arakhin.31a.3",
+  "end": "Arakhin.31b.2"
+ },
+ "voices": [
+  {
+   "id": "matnitin_31a",
+   "kind": "mishnah",
+   "note": "the anonymous tanna of the mishna at 31a.2-4 (מת המוכר יגאל בנו, 31a.3)"
+  },
+  {
+   "id": "stam_31b",
+   "kind": "stam",
+   "note": "anonymous redactorial voice of this piska"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishna_met_hamocher_yigal_bno",
+   "gloss_en": "the mishna: if the seller died, his son may redeem [the house]",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "ben_hamocher_beit_arei_choma",
+     "goel"
+    ]
+   },
+   "locus": "Arakhin.31a.3",
+   "daf": "31a",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_hava_amina_haben_lo_machar",
+   "gloss_en": "you might have said: the Merciful One said 'and a man who sells a dwelling house' (Lev 25:29), and this one [the son] did not sell -- [so he does not redeem]",
+   "content": {
+    "pred": "din",
+    "args": [
+     "ben_hamocher_beit_arei_choma",
+     "eino_goel"
+    ]
+   },
+   "locus": "Arakhin.31b.2",
+   "daf": "31b",
+   "sentenceId": 1
+  },
+  {
+   "id": "p_vehayta_geulato_mikol_makom",
+   "gloss_en": "it teaches us: 'and he shall have its redemption' (Lev 25:29) -- in any case",
+   "content": {
+    "pred": "teaches",
+    "args": [
+     "vehayta_geulato",
+     "geula_mikol_makom"
+    ]
+   },
+   "locus": "Arakhin.31b.2",
+   "daf": "31b",
+   "sentenceId": 1
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_31a",
+   "prop": "p_mishna_met_hamocher_yigal_bno",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.31a.3",
+   "daf": "31a",
+   "sentenceId": 2
+  },
+  {
+   "holder": "stam_31b",
+   "prop": "p_vehayta_geulato_mikol_makom",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.31b.2",
+   "daf": "31b",
+   "sentenceId": 1
+  },
+  {
+   "holder": "stam_31b",
+   "prop": "p_hava_amina_haben_lo_machar",
+   "stance": "entertain",
+   "ctx": "hyp(h_haben_lo_machar)",
+   "locus": "Arakhin.31b.2",
+   "daf": "31b",
+   "sentenceId": 1
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "h_haben_lo_machar",
+   "assumes": "p_hava_amina_haben_lo_machar",
+   "verdict": "abandoned",
+   "opened_by": "stam_31b",
+   "discharge_locus": "Arakhin.31b.2",
+   "discharge_concludes": null,
+   "entails_identity": null,
+   "quarantined": [
+    "p_hava_amina_haben_lo_machar"
+   ],
+   "locus": "Arakhin.31b.2",
+   "daf": "31b",
+   "sentenceId": 1
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/arakhin_31b_met_hamocher_yigal_bno.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishna_met_hamocher_yigal_bno",
+    "type": "prop",
+    "label_he": "מת המוכר -- יגאל בנו",
+    "label_en": "the mishna: if the seller died, his son may redeem [the house]",
+    "locus": "Arakhin.31a.3",
+    "daf": "31a",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "ben_hamocher_beit_arei_choma",
+       "goel"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     7
+    ]
+   },
+   {
+    "id": "prop:p_hava_amina_haben_lo_machar",
+    "type": "prop",
+    "label_he": "מהו דתימא: ואיש כי ימכר בית מושב אמר רחמנא, והאי לאו מכר",
+    "label_en": "you might have said: the Merciful One said 'and a man who sells a dwelling house' (Lev 25:29), and…",
+    "locus": "Arakhin.31b.2",
+    "daf": "31b",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "ben_hamocher_beit_arei_choma",
+       "eino_goel"
+      ]
+     }
+    },
+    "skel": [
+     19,
+     62
+    ]
+   },
+   {
+    "id": "prop:p_vehayta_geulato_mikol_makom",
+    "type": "prop",
+    "label_he": "קא משמע לן: והיתה גאלתו -- מכל מקום",
+    "label_en": "it teaches us: 'and he shall have its redemption' (Lev 25:29) -- in any case",
+    "locus": "Arakhin.31b.2",
+    "daf": "31b",
+    "sentenceId": 1,
+    "data": {
+     "content": {
+      "pred": "teaches",
+      "args": [
+       "vehayta_geulato",
+       "geula_mikol_makom"
+      ]
+     }
+    }
+   },
+   {
+    "id": "hypothesis:h_haben_lo_machar",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: you might have said: the Merciful One said 'and a man who sells a dwelling house' (Lev 25:…",
+    "locus": "Arakhin.31b.2",
+    "daf": "31b",
+    "sentenceId": 1,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_31b",
+     "discharge_locus": "Arakhin.31b.2"
+    }
+   },
+   {
+    "id": "voice:matnitin_31a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 31a",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_31b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 31b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:h_haben_lo_machar",
+    "target": "prop:p_hava_amina_haben_lo_machar",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_31b",
+    "target": "hypothesis:h_haben_lo_machar",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin_31a",
+    "target": "prop:p_mishna_met_hamocher_yigal_bno",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_31b",
+    "target": "prop:p_vehayta_geulato_mikol_makom",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_31b",
+    "target": "prop:p_hava_amina_haben_lo_machar",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_haben_lo_machar)"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7f2de226d374c2e9"
+}

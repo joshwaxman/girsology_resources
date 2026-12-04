@@ -1,0 +1,162 @@
+{
+ "sugya": "arakhin_8b_ein_benegaim_pachot_mishavua",
+ "tractate": "Arakhin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Arakhin.8b.9",
+  "end": "Arakhin.8b.9"
+ },
+ "voices": [
+  {
+   "id": "matnitin_8b_negaim",
+   "kind": "mishnah",
+   "note": "the mishna at 8b.9 on the bounds in negaim"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_ein_benegaim_pachot_mishavua",
+   "gloss_en": "in negaim there is not less than one week",
+   "content": {
+    "pred": "min_amount",
+    "args": [
+     "negaim",
+     "shavua_echad"
+    ]
+   },
+   "locus": "Arakhin.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  },
+  {
+   "id": "p_ein_benegaim_yoter_al_shalosh_shavuot",
+   "gloss_en": "and not more than three weeks",
+   "content": {
+    "pred": "max_amount",
+    "args": [
+     "negaim",
+     "shalosha_shavuot"
+    ]
+   },
+   "locus": "Arakhin.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_8b_negaim",
+   "prop": "p_ein_benegaim_pachot_mishavua",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  },
+  {
+   "holder": "matnitin_8b_negaim",
+   "prop": "p_ein_benegaim_yoter_al_shalosh_shavuot",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Arakhin.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/arakhin_8b_ein_benegaim_pachot_mishavua.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_ein_benegaim_pachot_mishavua",
+    "type": "prop",
+    "label_he": "אין בנגעים פחות משבוע אחד",
+    "label_en": "in negaim there is not less than one week",
+    "locus": "Arakhin.8b.9",
+    "daf": "8b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "min_amount",
+      "args": [
+       "negaim",
+       "shavua_echad"
+      ]
+     }
+    },
+    "skel": [
+     4,
+     25
+    ]
+   },
+   {
+    "id": "prop:p_ein_benegaim_yoter_al_shalosh_shavuot",
+    "type": "prop",
+    "label_he": "ולא יתר על שלשה שבועות",
+    "label_en": "and not more than three weeks",
+    "locus": "Arakhin.8b.9",
+    "daf": "8b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "max_amount",
+      "args": [
+       "negaim",
+       "shalosha_shavuot"
+      ]
+     }
+    },
+    "skel": [
+     25,
+     43
+    ]
+   },
+   {
+    "id": "voice:matnitin_8b_negaim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 8b negaim",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_8b_negaim",
+    "target": "prop:p_ein_benegaim_pachot_mishavua",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:matnitin_8b_negaim",
+    "target": "prop:p_ein_benegaim_yoter_al_shalosh_shavuot",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7f2de226d374c2e9"
+}
