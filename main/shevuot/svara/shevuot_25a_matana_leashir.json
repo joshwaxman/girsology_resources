@@ -1,0 +1,307 @@
+{
+ "sugya": "shevuot_25a_matana_leashir",
+ "tractate": "Shevuot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Shevuot.25a.13",
+  "end": "Shevuot.25a.14"
+ },
+ "voices": [
+  {
+   "id": "stam_25a_ateten",
+   "kind": "stam",
+   "note": "the Gemara's own voice: מאי אתן? אילימא... אלא (25a.13-14)"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_ateten_tzedaka_leani",
+   "gloss_en": "candidate: 'I will give' means charity to a poor man",
+   "content": {
+    "pred": "okimta",
+    "args": [
+     "shevua_sheeten_liploni",
+     "tzedaka_leani"
+    ]
+   },
+   "locus": "Shevuot.25a.13",
+   "daf": "25a",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_ateten_matana_leashir",
+   "gloss_en": "rather, 'I will give' means a gift to a rich man",
+   "content": {
+    "pred": "okimta",
+    "args": [
+     "shevua_sheeten_liploni",
+     "matana_leashir"
+    ]
+   },
+   "locus": "Shevuot.25a.14",
+   "daf": "25a",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam_25a_ateten",
+   "prop": "p_ateten_matana_leashir",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Shevuot.25a.14",
+   "daf": "25a",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [
+  {
+   "id": "f_mai_ateten",
+   "about": "shevua_sheeten_liploni",
+   "gloss_en": "מאי אתן -- what is the case of the mishna's 'on my oath I will give to so-and-so'?",
+   "exhaustive": false,
+   "exhaustive_gloss": null,
+   "supports": [],
+   "alternatives": [
+    {
+     "prop": "p_ateten_tzedaka_leani",
+     "gloss_en": "eliminated: he is already under oath from Sinai to give charity",
+     "status": "eliminated",
+     "eliminated_by": [
+      {
+       "id": "e_mushba_veomed_natun_titen",
+       "gloss_en": "מושבע ועומד מהר סיני הוא, שנאמר נתון תתן לו (Deut 15:10) -- charity to the poor is already sworn from Sinai",
+       "by": "stam_25a_ateten",
+       "aliba": null,
+       "withdrawn": false,
+       "live": true,
+       "live_for": [],
+       "rebuffed_by": null,
+       "locus": "Shevuot.25a.13",
+       "daf": "25a",
+       "sentenceId": 12
+      }
+     ]
+    },
+    {
+     "prop": "p_ateten_matana_leashir",
+     "gloss_en": "the stam's reading (אלא, 25a.14): a gift to a rich man",
+     "status": "live",
+     "eliminated_by": []
+    }
+   ],
+   "established": null,
+   "established_prop": null,
+   "locus": "Shevuot.25a.13",
+   "daf": "25a",
+   "sentenceId": 12
+  }
+ ],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "established_f_mai_ateten",
+   "kind": "support",
+   "subject": "f_mai_ateten",
+   "label_en": "Which reading survives the eliminations?",
+   "goal_display": "established_by_elimination(f_mai_ateten, R)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null,
+   "trace": {
+    "verdict": "open",
+    "conclusion": {
+     "term": null,
+     "gloss_en": "מאי אתן -- what is the case of the mishna's 'on my oath I will give to so-and-so'?"
+    },
+    "because": [
+     {
+      "role": "note",
+      "node": "frame:f_mai_ateten",
+      "text_en": "the frame is not declared exhaustive, so nothing is established no matter how many readings die"
+     },
+     {
+      "role": "alternative_eliminated",
+      "node": "prop:p_ateten_tzedaka_leani",
+      "elimination": "elimination:e_mushba_veomed_natun_titen",
+      "text_en": "the reading (eliminated: he is already under oath from Sinai to give charity) is ruled out: מושבע ועומד מהר סיני הוא, שנאמר נתון תתן לו (Deut 15:10) -- charity to the poor is already sworn from Sinai"
+     },
+     {
+      "role": "alternative_survives",
+      "node": "prop:p_ateten_matana_leashir",
+      "text_en": "the reading (the stam's reading (אלא, 25a.14): a gift to a rich man) survives every elimination"
+     }
+    ],
+    "would_change_if": [
+     {
+      "counterfactual": "cf_drop_e_mushba_veomed_natun_titen",
+      "drop": "e_mushba_veomed_natun_titen",
+      "drop_node": "elimination:e_mushba_veomed_natun_titen",
+      "outcome": "nothing_established",
+      "text_en": "no reading would be established -- while every position the frame supports stands untouched (support never establishes)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cf_drop_e_mushba_veomed_natun_titen",
+   "kind": "counterfactual",
+   "subject": "f_mai_ateten",
+   "label_en": "Had this elimination not stood, what reading would be established?",
+   "delta": {
+    "drop_ground": "e_mushba_veomed_natun_titen"
+   },
+   "goal_display": "established_by_elimination(f_mai_ateten, R)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null,
+   "note": "counterfactual — NOT the sugya's conclusion"
+  }
+ ],
+ "kb": "svara/shevuot_25a_matana_leashir.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_ateten_tzedaka_leani",
+    "type": "prop",
+    "label_he": "אילימא צדקה לעני",
+    "label_en": "candidate: 'I will give' means charity to a poor man",
+    "locus": "Shevuot.25a.13",
+    "daf": "25a",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "okimta",
+      "args": [
+       "shevua_sheeten_liploni",
+       "tzedaka_leani"
+      ]
+     }
+    },
+    "skel": [
+     35,
+     49
+    ]
+   },
+   {
+    "id": "prop:p_ateten_matana_leashir",
+    "type": "prop",
+    "label_he": "אלא מתנה לעשיר",
+    "label_en": "rather, 'I will give' means a gift to a rich man",
+    "locus": "Shevuot.25a.14",
+    "daf": "25a",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "okimta",
+      "args": [
+       "shevua_sheeten_liploni",
+       "matana_leashir"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     12
+    ]
+   },
+   {
+    "id": "frame:f_mai_ateten",
+    "type": "frame",
+    "label_he": "מאי אתן",
+    "label_en": "מאי אתן -- what is the case of the mishna's 'on my oath I will give to so-and-so'?",
+    "locus": "Shevuot.25a.13",
+    "daf": "25a",
+    "sentenceId": 12,
+    "data": {
+     "about": "shevua_sheeten_liploni",
+     "exhaustive": false
+    },
+    "skel": [
+     29,
+     35
+    ]
+   },
+   {
+    "id": "elimination:e_mushba_veomed_natun_titen",
+    "type": "elimination",
+    "label_he": "מושבע ועומד מהר סיני הוא, שנאמר נתון תתן לו",
+    "label_en": "מושבע ועומד מהר סיני הוא, שנאמר נתון תתן לו (Deut 15:10) -- charity to the poor is already sworn fr…",
+    "locus": "Shevuot.25a.13",
+    "daf": "25a",
+    "sentenceId": 12,
+    "data": {
+     "by": "stam_25a_ateten"
+    },
+    "skel": [
+     49,
+     83
+    ]
+   },
+   {
+    "id": "voice:stam_25a_ateten",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 25a ateten",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:stam_25a_ateten",
+    "target": "prop:p_ateten_matana_leashir",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "frame:f_mai_ateten",
+    "target": "prop:p_ateten_tzedaka_leani",
+    "type": "has_alternative",
+    "regime": "structural",
+    "status": "eliminated"
+   },
+   {
+    "source": "elimination:e_mushba_veomed_natun_titen",
+    "target": "prop:p_ateten_tzedaka_leani",
+    "type": "eliminates",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam_25a_ateten",
+    "target": "elimination:e_mushba_veomed_natun_titen",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "frame:f_mai_ateten",
+    "target": "prop:p_ateten_matana_leashir",
+    "type": "has_alternative",
+    "regime": "structural",
+    "status": "live"
+   }
+  ]
+ },
+ "kbVersion": "sha256-85dc779e601e36dc"
+}

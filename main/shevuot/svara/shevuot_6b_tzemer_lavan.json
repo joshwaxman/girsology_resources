@@ -1,0 +1,217 @@
+{
+ "sugya": "shevuot_6b_tzemer_lavan",
+ "tractate": "Shevuot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Shevuot.6b.7",
+  "end": "Shevuot.6b.7"
+ },
+ "voices": [
+  {
+   "id": "mishnah_negaim",
+   "kind": "mishnah",
+   "note": "the Negaim mishna (שאת כצמר לבן), cited as the lemma at 6b.7"
+  },
+  {
+   "id": "stam_6b",
+   "kind": "stam",
+   "note": "asks מאי צמר לבן"
+  },
+  {
+   "id": "rav_beivai",
+   "kind": "amora",
+   "note": "transmits in Rav Asi's name"
+  },
+  {
+   "id": "rav_asi",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_seet_ktzemer_lavan",
+   "gloss_en": "se'et is like white wool",
+   "content": {
+    "pred": "dome_le",
+    "args": [
+     "mareh_seet",
+     "tzemer_lavan"
+    ]
+   },
+   "locus": "Shevuot.6b.7",
+   "daf": "6b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_tzemer_lavan_ben_yomo",
+   "gloss_en": "what is 'white wool'? clean wool of a day-old [lamb], which is wrapped for meilat",
+   "content": {
+    "pred": "defined_as",
+    "args": [
+     "tzemer_lavan",
+     "tzemer_naki_ben_yomo_mechubban_lemeilat"
+    ]
+   },
+   "locus": "Shevuot.6b.7",
+   "daf": "6b",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishnah_negaim",
+   "prop": "p_seet_ktzemer_lavan",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Shevuot.6b.7",
+   "daf": "6b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "rav_asi",
+   "prop": "p_tzemer_lavan_ben_yomo",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Shevuot.6b.7",
+   "daf": "6b",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [
+  {
+   "reporter": "rav_beivai",
+   "subject": "rav_asi",
+   "prop": "p_tzemer_lavan_ben_yomo",
+   "locus": "Shevuot.6b.7",
+   "daf": "6b",
+   "sentenceId": 6
+  }
+ ],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [
+  {
+   "id": "split_rav_asi",
+   "kind": "attribution",
+   "subject": "rav_asi",
+   "label_en": "What does rav_asi hold? (by transmitting tradition)",
+   "goal_display": "split_attribution(rav_asi, P1, P2)",
+   "verdict": "no_models",
+   "answers": [],
+   "tree": null
+  }
+ ],
+ "kb": "svara/shevuot_6b_tzemer_lavan.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_seet_ktzemer_lavan",
+    "type": "prop",
+    "label_he": "שאת כצמר לבן",
+    "label_en": "se'et is like white wool",
+    "locus": "Shevuot.6b.7",
+    "daf": "6b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "dome_le",
+      "args": [
+       "mareh_seet",
+       "tzemer_lavan"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     10
+    ]
+   },
+   {
+    "id": "prop:p_tzemer_lavan_ben_yomo",
+    "type": "prop",
+    "label_he": "מאי צמר לבן? צמר נקי בן יומו שמכבנין בו למילת",
+    "label_en": "what is 'white wool'? clean wool of a day-old [lamb], which is wrapped for meilat",
+    "locus": "Shevuot.6b.7",
+    "daf": "6b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "defined_as",
+      "args": [
+       "tzemer_lavan",
+       "tzemer_naki_ben_yomo_mechubban_lemeilat"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:mishnah_negaim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishnah negaim",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rav_asi",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav asi",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:rav_beivai",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav beivai",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishnah_negaim",
+    "target": "prop:p_seet_ktzemer_lavan",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_asi",
+    "target": "prop:p_tzemer_lavan_ben_yomo",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_beivai",
+    "target": "prop:p_tzemer_lavan_ben_yomo",
+    "type": "attributes",
+    "regime": "structural",
+    "subject": "rav_asi"
+   }
+  ]
+ },
+ "kbVersion": "sha256-85dc779e601e36dc"
+}
