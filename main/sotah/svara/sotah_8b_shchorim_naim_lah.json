@@ -1,0 +1,176 @@
+{
+ "sugya": "sotah_8b_shchorim_naim_lah",
+ "tractate": "Sotah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Sotah.7a.22",
+  "end": "Sotah.8b.4"
+ },
+ "voices": [
+  {
+   "id": "matnitin_maalin",
+   "kind": "mishnah",
+   "note": "the mishna of 7a.16-7b.2, cited here by its lemma"
+  },
+  {
+   "id": "tanna_shchorim",
+   "kind": "baraita",
+   "note": "תנא, 8b.4"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_shchorim",
+   "gloss_en": "the mishna: if she was covered in white, he covers her in black",
+   "content": {
+    "pred": "din",
+    "args": [
+     "sota_mitkasah_bilvanim",
+     "kisui_bishchorim"
+    ]
+   },
+   "locus": "Sotah.7a.22",
+   "daf": "7a",
+   "sentenceId": 21
+  },
+  {
+   "id": "p_mechoarim",
+   "gloss_en": "a tanna taught: if black was becoming to her, they cover her in ugly clothes",
+   "content": {
+    "pred": "din",
+    "args": [
+     "sota_sheshchorim_naim_lah",
+     "kisui_bivgadim_mechoarim"
+    ]
+   },
+   "locus": "Sotah.8b.4",
+   "daf": "8b",
+   "sentenceId": 3
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_maalin",
+   "prop": "p_shchorim",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Sotah.7a.22",
+   "daf": "7a",
+   "sentenceId": 21
+  },
+  {
+   "holder": "tanna_shchorim",
+   "prop": "p_mechoarim",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Sotah.8b.4",
+   "daf": "8b",
+   "sentenceId": 3
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/sotah_8b_shchorim_naim_lah.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_shchorim",
+    "type": "prop",
+    "label_he": "היתה מתכסה בלבנים -- מכסה בשחורים",
+    "label_en": "the mishna: if she was covered in white, he covers her in black",
+    "locus": "Sotah.7a.22",
+    "daf": "7a",
+    "sentenceId": 21,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "sota_mitkasah_bilvanim",
+       "kisui_bishchorim"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     15
+    ]
+   },
+   {
+    "id": "prop:p_mechoarim",
+    "type": "prop",
+    "label_he": "אם היו שחורים נאים לה -- מכסין אותה בגדים מכוערים",
+    "label_en": "a tanna taught: if black was becoming to her, they cover her in ugly clothes",
+    "locus": "Sotah.8b.4",
+    "daf": "8b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "sota_sheshchorim_naim_lah",
+       "kisui_bivgadim_mechoarim"
+      ]
+     }
+    },
+    "skel": [
+     20,
+     37
+    ]
+   },
+   {
+    "id": "voice:matnitin_maalin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin maalin",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:tanna_shchorim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "tanna shchorim",
+    "data": {
+     "kind": "baraita"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_maalin",
+    "target": "prop:p_shchorim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:tanna_shchorim",
+    "target": "prop:p_mechoarim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-6e3078b7b11c9c53"
+}

@@ -1,0 +1,219 @@
+{
+ "sugya": "sotah_32b_krishma_bechol_lashon",
+ "tractate": "Sotah",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Sotah.32a.5",
+  "end": "Sotah.32b.18"
+ },
+ "voices": [
+  {
+   "id": "mishna_sotah_32a",
+   "kind": "mishnah",
+   "note": "the anonymous mishna, 32a.5"
+  },
+  {
+   "id": "stam_32b",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_kol_krishma",
+   "gloss_en": "the mishna: the recitation of the Shema is said in any language",
+   "content": {
+    "pred": "language_rule",
+    "args": [
+     "krishma",
+     "kol_lashon"
+    ]
+   },
+   "locus": "Sotah.32a.5",
+   "daf": "32a",
+   "sentenceId": 4
+  },
+  {
+   "id": "p_makor_krishma",
+   "gloss_en": "the recitation of the Shema, from where? as it is written: 'Hear, O Israel' (Deut 6:4)",
+   "content": {
+    "pred": "derived_from",
+    "args": [
+     "kol_lashon",
+     "shema"
+    ]
+   },
+   "locus": "Sotah.32b.18",
+   "daf": "32b",
+   "sentenceId": 17
+  },
+  {
+   "id": "p_shema_kol_lashon",
+   "gloss_en": "'hear' -- in any language that you hear",
+   "content": {
+    "pred": "verse_teaches",
+    "args": [
+     "shema",
+     "bekhol_lashon_sheata_shomea"
+    ]
+   },
+   "locus": "Sotah.32b.18",
+   "daf": "32b",
+   "sentenceId": 17
+  }
+ ],
+ "commits": [
+  {
+   "holder": "mishna_sotah_32a",
+   "prop": "p_kol_krishma",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Sotah.32a.5",
+   "daf": "32a",
+   "sentenceId": 4
+  },
+  {
+   "holder": "stam_32b",
+   "prop": "p_makor_krishma",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Sotah.32b.18",
+   "daf": "32b",
+   "sentenceId": 17
+  },
+  {
+   "holder": "stam_32b",
+   "prop": "p_shema_kol_lashon",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Sotah.32b.18",
+   "daf": "32b",
+   "sentenceId": 17
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/sotah_32b_krishma_bechol_lashon.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_kol_krishma",
+    "type": "prop",
+    "label_he": "אלו נאמרין בכל לשון: קריית שמע",
+    "label_en": "the mishna: the recitation of the Shema is said in any language",
+    "locus": "Sotah.32a.5",
+    "daf": "32a",
+    "sentenceId": 4,
+    "data": {
+     "content": {
+      "pred": "language_rule",
+      "args": [
+       "krishma",
+       "kol_lashon"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_makor_krishma",
+    "type": "prop",
+    "label_he": "קרית שמע מנלן? דכתיב שמע ישראל",
+    "label_en": "the recitation of the Shema, from where? as it is written: 'Hear, O Israel' (Deut 6:4)",
+    "locus": "Sotah.32b.18",
+    "daf": "32b",
+    "sentenceId": 17,
+    "data": {
+     "content": {
+      "pred": "derived_from",
+      "args": [
+       "kol_lashon",
+       "shema"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     24
+    ]
+   },
+   {
+    "id": "prop:p_shema_kol_lashon",
+    "type": "prop",
+    "label_he": "שמע -- בכל לשון שאתה שומע",
+    "label_en": "'hear' -- in any language that you hear",
+    "locus": "Sotah.32b.18",
+    "daf": "32b",
+    "sentenceId": 17,
+    "data": {
+     "content": {
+      "pred": "verse_teaches",
+      "args": [
+       "shema",
+       "bekhol_lashon_sheata_shomea"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:mishna_sotah_32a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "mishna sotah 32a",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_32b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 32b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:mishna_sotah_32a",
+    "target": "prop:p_kol_krishma",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_32b",
+    "target": "prop:p_makor_krishma",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_32b",
+    "target": "prop:p_shema_kol_lashon",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-6e3078b7b11c9c53"
+}
