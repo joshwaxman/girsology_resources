@@ -1,0 +1,218 @@
+{
+ "sugya": "nazir_8b_nazir_veachat",
+ "tractate": "Nazir",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Nazir.8b.9",
+  "end": "Nazir.8b.9"
+ },
+ "voices": [
+  {
+   "id": "baraita_nazir_veachat",
+   "kind": "baraita",
+   "note": "תנו רבנן at 8b.9"
+  },
+  {
+   "id": "stam_nazir_8b",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_veachat",
+   "gloss_en": "the baraita: 'I am hereby a nazirite and one' -- he counts two [terms]",
+   "content": {
+    "pred": "din",
+    "args": [
+     "nazir_veachat",
+     "nazir_shtayim"
+    ]
+   },
+   "locus": "Nazir.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  },
+  {
+   "id": "p_veod",
+   "gloss_en": "[if he added] 'and more' -- he counts three",
+   "content": {
+    "pred": "din",
+    "args": [
+     "nazir_veachat_veod",
+     "nazir_shalosh"
+    ]
+   },
+   "locus": "Nazir.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  },
+  {
+   "id": "p_veshuv",
+   "gloss_en": "[if he added] 'and again' -- he counts four",
+   "content": {
+    "pred": "din",
+    "args": [
+     "nazir_veachat_veod_veshuv",
+     "nazir_arba"
+    ]
+   },
+   "locus": "Nazir.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_nazir_veachat",
+   "prop": "p_veachat",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nazir.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  },
+  {
+   "holder": "baraita_nazir_veachat",
+   "prop": "p_veod",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nazir.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  },
+  {
+   "holder": "baraita_nazir_veachat",
+   "prop": "p_veshuv",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nazir.8b.9",
+   "daf": "8b",
+   "sentenceId": 8
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/nazir_8b_nazir_veachat.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_veachat",
+    "type": "prop",
+    "label_he": "הריני נזיר ואחת — מונה שתים",
+    "label_en": "the baraita: 'I am hereby a nazirite and one' -- he counts two [terms]",
+    "locus": "Nazir.8b.9",
+    "daf": "8b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "nazir_veachat",
+       "nazir_shtayim"
+      ]
+     }
+    },
+    "skel": [
+     7,
+     28
+    ]
+   },
+   {
+    "id": "prop:p_veod",
+    "type": "prop",
+    "label_he": "ועוד — מונה שלש",
+    "label_en": "[if he added] 'and more' -- he counts three",
+    "locus": "Nazir.8b.9",
+    "daf": "8b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "nazir_veachat_veod",
+       "nazir_shalosh"
+      ]
+     }
+    },
+    "skel": [
+     28,
+     39
+    ]
+   },
+   {
+    "id": "prop:p_veshuv",
+    "type": "prop",
+    "label_he": "ושוב — מונה ארבע",
+    "label_en": "[if he added] 'and again' -- he counts four",
+    "locus": "Nazir.8b.9",
+    "daf": "8b",
+    "sentenceId": 8,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "nazir_veachat_veod_veshuv",
+       "nazir_arba"
+      ]
+     }
+    },
+    "skel": [
+     39,
+     51
+    ]
+   },
+   {
+    "id": "voice:baraita_nazir_veachat",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita nazir veachat",
+    "data": {
+     "kind": "baraita"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:baraita_nazir_veachat",
+    "target": "prop:p_veachat",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_nazir_veachat",
+    "target": "prop:p_veod",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_nazir_veachat",
+    "target": "prop:p_veshuv",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7011bb1058fda14c"
+}

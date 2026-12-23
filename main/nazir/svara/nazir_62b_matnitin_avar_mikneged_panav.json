@@ -1,0 +1,204 @@
+{
+ "sugya": "nazir_62b_matnitin_avar_mikneged_panav",
+ "tractate": "Nazir",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Nazir.62b.10",
+  "end": "Nazir.62b.10"
+ },
+ "voices": [
+  {
+   "id": "r_meir",
+   "kind": "tanna"
+  },
+  {
+   "id": "r_yosei",
+   "kind": "tanna"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_meir_lo_yishteh",
+   "gloss_en": "if he [the slave under a nazirite vow] passed from before him [his master], R' Meir says: he does not drink [wine]",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "eved_nazir_sheavar_mikneged_panav",
+     "lo_yishteh"
+    ]
+   },
+   "locus": "Nazir.62b.10",
+   "daf": "62b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_yosei_yishteh",
+   "gloss_en": "and R' Yosei says: he drinks",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "eved_nazir_sheavar_mikneged_panav",
+     "yishteh"
+    ]
+   },
+   "locus": "Nazir.62b.10",
+   "daf": "62b",
+   "sentenceId": 9
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_meir",
+   "prop": "p_meir_lo_yishteh",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nazir.62b.10",
+   "daf": "62b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "r_yosei",
+   "prop": "p_yosei_yishteh",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nazir.62b.10",
+   "daf": "62b",
+   "sentenceId": 9
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "disp_avar_mikneged_panav",
+   "topic": "shtiyat_eved_nazir_sheavar_mikneged_panav",
+   "parties": [
+    "r_meir",
+    "r_yosei"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/nazir_62b_matnitin_avar_mikneged_panav.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_meir_lo_yishteh",
+    "type": "prop",
+    "label_he": "עבר מכנגד פניו, רבי מאיר אומר: לא ישתה",
+    "label_en": "if he [the slave under a nazirite vow] passed from before him [his master], R' Meir says: he does n…",
+    "locus": "Nazir.62b.10",
+    "daf": "62b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "eved_nazir_sheavar_mikneged_panav",
+       "lo_yishteh"
+      ]
+     }
+    },
+    "skel": [
+     4,
+     33
+    ]
+   },
+   {
+    "id": "prop:p_yosei_yishteh",
+    "type": "prop",
+    "label_he": "ורבי יוסי אומר: ישתה",
+    "label_en": "and R' Yosei says: he drinks",
+    "locus": "Nazir.62b.10",
+    "daf": "62b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "eved_nazir_sheavar_mikneged_panav",
+       "yishteh"
+      ]
+     }
+    },
+    "skel": [
+     33,
+     49
+    ]
+   },
+   {
+    "id": "dispute:disp_avar_mikneged_panav",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "shtiyat eved nazir sheavar mikneged panav",
+    "data": {
+     "topic": "shtiyat_eved_nazir_sheavar_mikneged_panav"
+    }
+   },
+   {
+    "id": "voice:r_meir",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r meir",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:r_yosei",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r yosei",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:disp_avar_mikneged_panav",
+    "target": "voice:r_meir",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:disp_avar_mikneged_panav",
+    "target": "voice:r_yosei",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_meir",
+    "target": "prop:p_meir_lo_yishteh",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:r_yosei",
+    "target": "prop:p_yosei_yishteh",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-7011bb1058fda14c"
+}
