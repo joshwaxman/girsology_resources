@@ -1,0 +1,377 @@
+{
+ "sugya": "gittin_80a_haya_bamizrach_man",
+ "tractate": "Gittin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Gittin.79b.15",
+  "end": "Gittin.80a.18"
+ },
+ "voices": [
+  {
+   "id": "matnitin_79b",
+   "kind": "mishnah",
+   "note": "the mishna of 79b.14-80a.9, its anonymous first clauses"
+  },
+  {
+   "id": "stam_80a",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_mishna_mizrach",
+   "gloss_en": "the mishna: he was in the east and wrote 'in the west' -- she must leave this one and that one",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "haya_bamizrach_vekatav_bamaarav",
+     "tetze_mizeh_umizeh"
+    ]
+   },
+   "locus": "Gittin.79b.15",
+   "daf": "79b",
+   "sentenceId": 14
+  },
+  {
+   "id": "p_mishna_shina",
+   "gloss_en": "the mishna: he changed his name and her name, the name of his town and the name of her town -- she must leave this one and that one",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "shina_shmo_ushmah_shem_iro_veshem_irah",
+     "tetze_mizeh_umizeh"
+    ]
+   },
+   "locus": "Gittin.80a.3",
+   "daf": "80a",
+   "sentenceId": 2
+  },
+  {
+   "id": "p_baal",
+   "gloss_en": "(proposed) the one who was in the east and wrote 'in the west' is the husband",
+   "content": {
+    "pred": "okimta",
+    "args": [
+     "haya_bamizrach_vekatav_bamaarav",
+     "baal"
+    ]
+   },
+   "locus": "Gittin.80a.17",
+   "daf": "80a",
+   "sentenceId": 16
+  },
+  {
+   "id": "p_sofer",
+   "gloss_en": "rather, is it not the scribe?",
+   "content": {
+    "pred": "okimta",
+    "args": [
+     "haya_bamizrach_vekatav_bamaarav",
+     "sofer"
+    ]
+   },
+   "locus": "Gittin.80a.18",
+   "daf": "80a",
+   "sentenceId": 17
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_79b",
+   "prop": "p_mishna_mizrach",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Gittin.79b.15",
+   "daf": "79b",
+   "sentenceId": 14
+  },
+  {
+   "holder": "matnitin_79b",
+   "prop": "p_mishna_shina",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Gittin.80a.3",
+   "daf": "80a",
+   "sentenceId": 2
+  },
+  {
+   "holder": "stam_80a",
+   "prop": "p_baal",
+   "stance": "entertain",
+   "ctx": "hyp(h_baal)",
+   "locus": "Gittin.80a.17",
+   "daf": "80a",
+   "sentenceId": 16
+  },
+  {
+   "holder": "stam_80a",
+   "prop": "p_sofer",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Gittin.80a.18",
+   "daf": "80a",
+   "sentenceId": 17
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "h_baal",
+   "assumes": "p_baal",
+   "verdict": "reductio",
+   "opened_by": "stam_80a",
+   "discharge_locus": "Gittin.80a.18",
+   "discharge_concludes": "p_sofer",
+   "entails_identity": null,
+   "quarantined": [
+    "p_baal"
+   ],
+   "locus": "Gittin.80a.17",
+   "daf": "80a",
+   "sentenceId": 16
+  }
+ ],
+ "challenges": [],
+ "objections": [
+  {
+   "id": "obj_hainu_shina",
+   "against": "p_baal",
+   "kind": "svara",
+   "by": "stam_80a",
+   "source": "p_mishna_shina",
+   "gloss_en": "היינו שינה שמו ושמה, שם עירו ושם עירה -- if it is the husband, this is the same as 'he changed his name and her name, the name of his town and the name of her town'",
+   "state": "live",
+   "withdrawn": false,
+   "answered_by": [],
+   "locus": "Gittin.80a.17",
+   "daf": "80a",
+   "sentenceId": 16
+  }
+ ],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/gittin_80a_haya_bamizrach_man.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_mishna_mizrach",
+    "type": "prop",
+    "label_he": "היה במזרח וכתב במערב ... תצא מזה ומזה",
+    "label_en": "the mishna: he was in the east and wrote 'in the west' -- she must leave this one and that one",
+    "locus": "Gittin.79b.15",
+    "daf": "79b",
+    "sentenceId": 14,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "haya_bamizrach_vekatav_bamaarav",
+       "tetze_mizeh_umizeh"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_mishna_shina",
+    "type": "prop",
+    "label_he": "שינה שמו ושמה, שם עירו ושם עירה -- תצא מזה ומזה",
+    "label_en": "the mishna: he changed his name and her name, the name of his town and the name of her town -- she…",
+    "locus": "Gittin.80a.3",
+    "daf": "80a",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "shina_shmo_ushmah_shem_iro_veshem_irah",
+       "tetze_mizeh_umizeh"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     24
+    ]
+   },
+   {
+    "id": "prop:p_baal",
+    "type": "prop",
+    "label_he": "מאן? אילימא בעל",
+    "label_en": "(proposed) the one who was in the east and wrote 'in the west' is the husband",
+    "locus": "Gittin.80a.17",
+    "daf": "80a",
+    "sentenceId": 16,
+    "data": {
+     "content": {
+      "pred": "okimta",
+      "args": [
+       "haya_bamizrach_vekatav_bamaarav",
+       "baal"
+      ]
+     }
+    },
+    "skel": [
+     17,
+     29
+    ]
+   },
+   {
+    "id": "prop:p_sofer",
+    "type": "prop",
+    "label_he": "אלא לאו סופר",
+    "label_en": "rather, is it not the scribe?",
+    "locus": "Gittin.80a.18",
+    "daf": "80a",
+    "sentenceId": 17,
+    "data": {
+     "content": {
+      "pred": "okimta",
+      "args": [
+       "haya_bamizrach_vekatav_bamaarav",
+       "sofer"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     10
+    ]
+   },
+   {
+    "id": "objection:obj_hainu_shina",
+    "type": "objection",
+    "label_he": "היינו שינה שמו ושמה, שם עירו ושם עירה",
+    "label_en": "היינו שינה שמו ושמה, שם עירו ושם עירה -- if it is the husband, this is the same as 'he changed his…",
+    "locus": "Gittin.80a.17",
+    "daf": "80a",
+    "sentenceId": 16,
+    "data": {
+     "kind": "svara",
+     "by": "stam_80a",
+     "source": "p_mishna_shina",
+     "state": "live"
+    },
+    "skel": [
+     29,
+     58
+    ]
+   },
+   {
+    "id": "hypothesis:h_baal",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: (proposed) the one who was in the east and wrote 'in the west' is the husband",
+    "locus": "Gittin.80a.17",
+    "daf": "80a",
+    "sentenceId": 16,
+    "data": {
+     "verdict": "reductio",
+     "opened_by": "stam_80a",
+     "discharge_locus": "Gittin.80a.18"
+    }
+   },
+   {
+    "id": "voice:matnitin_79b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 79b",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_80a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 80a",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "objection:obj_hainu_shina",
+    "target": "prop:p_baal",
+    "type": "objects_to",
+    "regime": "attack",
+    "live": true
+   },
+   {
+    "source": "voice:stam_80a",
+    "target": "objection:obj_hainu_shina",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "objection:obj_hainu_shina",
+    "target": "prop:p_mishna_shina",
+    "type": "cites",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_baal",
+    "target": "prop:p_baal",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_baal",
+    "target": "prop:p_sofer",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_80a",
+    "target": "hypothesis:h_baal",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin_79b",
+    "target": "prop:p_mishna_mizrach",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:matnitin_79b",
+    "target": "prop:p_mishna_shina",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_80a",
+    "target": "prop:p_baal",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_baal)"
+   },
+   {
+    "source": "voice:stam_80a",
+    "target": "prop:p_sofer",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-79fb68c791b14fe3"
+}

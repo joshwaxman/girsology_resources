@@ -1,0 +1,312 @@
+{
+ "sugya": "gittin_15a_ha_tu_lama_li",
+ "tractate": "Gittin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Gittin.2a.1",
+  "end": "Gittin.15a.10"
+ },
+ "voices": [
+  {
+   "id": "tanna_matnitin",
+   "kind": "tanna",
+   "note": "the anonymous tanna of the mishna (2a.1, 15a.8)"
+  },
+  {
+   "id": "stam_15a",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_tk_mimedinat_hayam",
+   "gloss_en": "the opening mishna: one who brings a bill of divorce from overseas must say: it was written in my presence and it was signed in my presence",
+   "content": {
+    "pred": "requires",
+    "args": [
+     "mevi_get_mimedinat_hayam",
+     "amirat_befanai_nichtav_uvefanai_nechtam"
+    ]
+   },
+   "locus": "Gittin.2a.1",
+   "daf": "2a",
+   "sentenceId": 0
+  },
+  {
+   "id": "p_nichtav_velo_nechtam",
+   "gloss_en": "this mishna: one who brings a bill of divorce from overseas and said 'it was written in my presence but not signed in my presence' -- it is invalid",
+   "content": {
+    "pred": "pasul",
+    "args": [
+     "get_omer_befanai_nichtav_velo_nechtam"
+    ]
+   },
+   "locus": "Gittin.15a.8",
+   "daf": "15a",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_hava_amina_kasher",
+   "gloss_en": "I would have said: he must [say it], but if he did not say it, it is valid",
+   "content": {
+    "pred": "kasher",
+    "args": [
+     "get_mimedinat_hayam_shelo_amar_befanai"
+    ]
+   },
+   "locus": "Gittin.15a.10",
+   "daf": "15a",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_lo_amar_pasul",
+   "gloss_en": "it teaches us [that if he did not say it, it is invalid]",
+   "content": {
+    "pred": "pasul",
+    "args": [
+     "get_mimedinat_hayam_shelo_amar_befanai"
+    ]
+   },
+   "locus": "Gittin.15a.10",
+   "daf": "15a",
+   "sentenceId": 9
+  }
+ ],
+ "commits": [
+  {
+   "holder": "tanna_matnitin",
+   "prop": "p_tk_mimedinat_hayam",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Gittin.2a.1",
+   "daf": "2a",
+   "sentenceId": 0
+  },
+  {
+   "holder": "tanna_matnitin",
+   "prop": "p_nichtav_velo_nechtam",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Gittin.15a.8",
+   "daf": "15a",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam_15a",
+   "prop": "p_hava_amina_kasher",
+   "stance": "entertain",
+   "ctx": "hyp(h_lo_amar_kasher)",
+   "locus": "Gittin.15a.10",
+   "daf": "15a",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam_15a",
+   "prop": "p_lo_amar_pasul",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Gittin.15a.10",
+   "daf": "15a",
+   "sentenceId": 9
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "h_lo_amar_kasher",
+   "assumes": "p_hava_amina_kasher",
+   "verdict": "abandoned",
+   "opened_by": "stam_15a",
+   "discharge_locus": "Gittin.15a.10",
+   "discharge_concludes": null,
+   "entails_identity": null,
+   "quarantined": [
+    "p_hava_amina_kasher"
+   ],
+   "locus": "Gittin.15a.10",
+   "daf": "15a",
+   "sentenceId": 9
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/gittin_15a_ha_tu_lama_li.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_tk_mimedinat_hayam",
+    "type": "prop",
+    "label_he": "המביא גט ממדינת הים צריך שיאמר בפני נכתב ובפני נחתם",
+    "label_en": "the opening mishna: one who brings a bill of divorce from overseas must say: it was written in my p…",
+    "locus": "Gittin.2a.1",
+    "daf": "2a",
+    "sentenceId": 0,
+    "data": {
+     "content": {
+      "pred": "requires",
+      "args": [
+       "mevi_get_mimedinat_hayam",
+       "amirat_befanai_nichtav_uvefanai_nechtam"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     42
+    ]
+   },
+   {
+    "id": "prop:p_nichtav_velo_nechtam",
+    "type": "prop",
+    "label_he": "המביא גט ממדינת הים, ואמר בפני נכתב אבל לא בפני נחתם ... פסול",
+    "label_en": "this mishna: one who brings a bill of divorce from overseas and said 'it was written in my presence…",
+    "locus": "Gittin.15a.8",
+    "daf": "15a",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "pasul",
+      "args": [
+       "get_omer_befanai_nichtav_velo_nechtam"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_hava_amina_kasher",
+    "type": "prop",
+    "label_he": "הוה אמינא: צריך, ואי לא אמר כשר",
+    "label_en": "I would have said: he must [say it], but if he did not say it, it is valid",
+    "locus": "Gittin.15a.10",
+    "daf": "15a",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "kasher",
+      "args": [
+       "get_mimedinat_hayam_shelo_amar_befanai"
+      ]
+     }
+    },
+    "skel": [
+     76,
+     99
+    ]
+   },
+   {
+    "id": "prop:p_lo_amar_pasul",
+    "type": "prop",
+    "label_he": "קא משמע לן",
+    "label_en": "it teaches us [that if he did not say it, it is invalid]",
+    "locus": "Gittin.15a.10",
+    "daf": "15a",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "pasul",
+      "args": [
+       "get_mimedinat_hayam_shelo_amar_befanai"
+      ]
+     }
+    },
+    "skel": [
+     99,
+     107
+    ]
+   },
+   {
+    "id": "hypothesis:h_lo_amar_kasher",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: I would have said: he must [say it], but if he did not say it, it is valid",
+    "locus": "Gittin.15a.10",
+    "daf": "15a",
+    "sentenceId": 9,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_15a",
+     "discharge_locus": "Gittin.15a.10"
+    }
+   },
+   {
+    "id": "voice:stam_15a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 15a",
+    "data": {
+     "kind": "stam"
+    }
+   },
+   {
+    "id": "voice:tanna_matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "tanna matnitin",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:h_lo_amar_kasher",
+    "target": "prop:p_hava_amina_kasher",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_15a",
+    "target": "hypothesis:h_lo_amar_kasher",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:tanna_matnitin",
+    "target": "prop:p_tk_mimedinat_hayam",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:tanna_matnitin",
+    "target": "prop:p_nichtav_velo_nechtam",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_15a",
+    "target": "prop:p_hava_amina_kasher",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_lo_amar_kasher)"
+   },
+   {
+    "source": "voice:stam_15a",
+    "target": "prop:p_lo_amar_pasul",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-79fb68c791b14fe3"
+}

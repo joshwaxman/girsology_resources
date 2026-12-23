@@ -1,0 +1,176 @@
+{
+ "sugya": "gittin_61a_likket_venatan_bayad",
+ "tractate": "Gittin",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Gittin.59b.4",
+  "end": "Gittin.61a.3"
+ },
+ "voices": [
+  {
+   "id": "tanna_matnitin",
+   "kind": "mishnah",
+   "note": "the anonymous mishna, Gittin 59b"
+  },
+  {
+   "id": "baraita_likket",
+   "kind": "baraita",
+   "note": "introduced by תנא (61a.3)"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_zayit",
+   "gloss_en": "what is under a poor man who beats the top of the olive tree: robbery, because of the ways of peace",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "ma_shetachat_ani_hamenakef_berosh_hazayit",
+     "gezel_mipnei_darkei_shalom"
+    ]
+   },
+   "locus": "Gittin.59b.4",
+   "daf": "59b",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_likket",
+   "gloss_en": "if he gathered and placed in the hand, this is full robbery",
+   "content": {
+    "pred": "din_baraita",
+    "args": [
+     "ani_hamenakef_shelikket_venatan_bayad",
+     "gezel_gamur"
+    ]
+   },
+   "locus": "Gittin.61a.3",
+   "daf": "61a",
+   "sentenceId": 2
+  }
+ ],
+ "commits": [
+  {
+   "holder": "tanna_matnitin",
+   "prop": "p_zayit",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Gittin.59b.4",
+   "daf": "59b",
+   "sentenceId": 3
+  },
+  {
+   "holder": "baraita_likket",
+   "prop": "p_likket",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Gittin.61a.3",
+   "daf": "61a",
+   "sentenceId": 2
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/gittin_61a_likket_venatan_bayad.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_zayit",
+    "type": "prop",
+    "label_he": "עני המנקף בראש הזית, מה שתחתיו גזל – מפני דרכי שלום",
+    "label_en": "what is under a poor man who beats the top of the olive tree: robbery, because of the ways of peace",
+    "locus": "Gittin.59b.4",
+    "daf": "59b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "ma_shetachat_ani_hamenakef_berosh_hazayit",
+       "gezel_mipnei_darkei_shalom"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     39
+    ]
+   },
+   {
+    "id": "prop:p_likket",
+    "type": "prop",
+    "label_he": "אם ליקט ונתן ביד – הרי זה גזל גמור",
+    "label_en": "if he gathered and placed in the hand, this is full robbery",
+    "locus": "Gittin.61a.3",
+    "daf": "61a",
+    "sentenceId": 2,
+    "data": {
+     "content": {
+      "pred": "din_baraita",
+      "args": [
+       "ani_hamenakef_shelikket_venatan_bayad",
+       "gezel_gamur"
+      ]
+     }
+    },
+    "skel": [
+     30,
+     55
+    ]
+   },
+   {
+    "id": "voice:baraita_likket",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita likket",
+    "data": {
+     "kind": "baraita"
+    }
+   },
+   {
+    "id": "voice:tanna_matnitin",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "tanna matnitin",
+    "data": {
+     "kind": "mishnah"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:tanna_matnitin",
+    "target": "prop:p_zayit",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_likket",
+    "target": "prop:p_likket",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-79fb68c791b14fe3"
+}
