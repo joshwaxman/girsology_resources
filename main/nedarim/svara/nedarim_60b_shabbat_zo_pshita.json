@@ -1,0 +1,225 @@
+{
+ "sugya": "nedarim_60b_shabbat_zo_pshita",
+ "tractate": "Nedarim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Nedarim.60a.4",
+  "end": "Nedarim.60b.4"
+ },
+ "voices": [
+  {
+   "id": "matnitin_60a",
+   "kind": "mishnah",
+   "note": "the anonymous mishna at 60a.4"
+  },
+  {
+   "id": "stam_60b",
+   "kind": "stam",
+   "note": "the Gemara's anonymous voice"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_shabbat_zo",
+   "gloss_en": "the mishna: 'this week' -- he is forbidden for the whole week",
+   "content": {
+    "pred": "din",
+    "args": [
+     "omer_konam_yayin_shabbat_zo",
+     "asur_bechol_hashabbat"
+    ]
+   },
+   "locus": "Nedarim.60a.4",
+   "daf": "60a",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_yomei_deshabta",
+   "gloss_en": "(what you might have said) he means the days of the week",
+   "content": {
+    "pred": "reading_of",
+    "args": [
+     "lashon_shabbat_zo",
+     "yomei_deshabta"
+    ]
+   },
+   "locus": "Nedarim.60b.4",
+   "daf": "60b",
+   "sentenceId": 3
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_60a",
+   "prop": "p_shabbat_zo",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nedarim.60a.4",
+   "daf": "60a",
+   "sentenceId": 3
+  },
+  {
+   "holder": "stam_60b",
+   "prop": "p_yomei_deshabta",
+   "stance": "entertain",
+   "ctx": "hyp(h_yomei_deshabta)",
+   "locus": "Nedarim.60b.4",
+   "daf": "60b",
+   "sentenceId": 3
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [
+  {
+   "id": "h_yomei_deshabta",
+   "assumes": "p_yomei_deshabta",
+   "verdict": "abandoned",
+   "opened_by": "stam_60b",
+   "discharge_locus": "Nedarim.60b.4",
+   "discharge_concludes": "p_shabbat_zo",
+   "entails_identity": null,
+   "quarantined": [
+    "p_yomei_deshabta"
+   ],
+   "locus": "Nedarim.60b.4",
+   "daf": "60b",
+   "sentenceId": 3
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/nedarim_60b_shabbat_zo_pshita.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_shabbat_zo",
+    "type": "prop",
+    "label_he": "שבת זו — אסור בכל השבת",
+    "label_en": "the mishna: 'this week' -- he is forbidden for the whole week",
+    "locus": "Nedarim.60a.4",
+    "daf": "60a",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "omer_konam_yayin_shabbat_zo",
+       "asur_bechol_hashabbat"
+      ]
+     }
+    },
+    "skel": [
+     37,
+     53
+    ]
+   },
+   {
+    "id": "prop:p_yomei_deshabta",
+    "type": "prop",
+    "label_he": "יומי דשבתא קאמר",
+    "label_en": "(what you might have said) he means the days of the week",
+    "locus": "Nedarim.60b.4",
+    "daf": "60b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "reading_of",
+      "args": [
+       "lashon_shabbat_zo",
+       "yomei_deshabta"
+      ]
+     }
+    },
+    "skel": [
+     33,
+     46
+    ]
+   },
+   {
+    "id": "hypothesis:h_yomei_deshabta",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: (what you might have said) he means the days of the week",
+    "locus": "Nedarim.60b.4",
+    "daf": "60b",
+    "sentenceId": 3,
+    "data": {
+     "verdict": "abandoned",
+     "opened_by": "stam_60b",
+     "discharge_locus": "Nedarim.60b.4"
+    }
+   },
+   {
+    "id": "voice:matnitin_60a",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 60a",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:stam_60b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 60b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "hypothesis:h_yomei_deshabta",
+    "target": "prop:p_yomei_deshabta",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_yomei_deshabta",
+    "target": "prop:p_shabbat_zo",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:stam_60b",
+    "target": "hypothesis:h_yomei_deshabta",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:matnitin_60a",
+    "target": "prop:p_shabbat_zo",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_60b",
+    "target": "prop:p_yomei_deshabta",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_yomei_deshabta)"
+   }
+  ]
+ },
+ "kbVersion": "sha256-5f1b085a926d5c28"
+}

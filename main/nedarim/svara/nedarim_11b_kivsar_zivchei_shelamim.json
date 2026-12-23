@@ -1,0 +1,175 @@
+{
+ "sugya": "nedarim_11b_kivsar_zivchei_shelamim",
+ "tractate": "Nedarim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Nedarim.10b.12",
+  "end": "Nedarim.11b.7"
+ },
+ "voices": [
+  {
+   "id": "matnitin_10b",
+   "kind": "mishnah",
+   "note": "the mishna of 10b.12, cited at 11b.7"
+  },
+  {
+   "id": "rami_bar_chama",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_tahor_tamei_notar_piggul",
+   "gloss_en": "the mishna: [one who says] 'pure' and 'impure', 'notar' and 'piggul' -- it is forbidden",
+   "content": {
+    "pred": "din",
+    "args": [
+     "omer_tahor_vetamei_notar_upiggul",
+     "asur"
+    ]
+   },
+   "locus": "Nedarim.10b.12",
+   "daf": "10b",
+   "sentenceId": 11
+  },
+  {
+   "id": "p_basar_shelamim",
+   "gloss_en": "(asked) one who says 'this is upon me like the meat of peace offerings after the sprinkling of the blood' -- it is forbidden",
+   "content": {
+    "pred": "din",
+    "args": [
+     "omer_harei_alai_kivsar_zivchei_shelamim_leachar_zerikat_damim",
+     "asur"
+    ]
+   },
+   "locus": "Nedarim.11b.7",
+   "daf": "11b",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "matnitin_10b",
+   "prop": "p_tahor_tamei_notar_piggul",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nedarim.10b.12",
+   "daf": "10b",
+   "sentenceId": 11
+  },
+  {
+   "holder": "rami_bar_chama",
+   "prop": "p_basar_shelamim",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Nedarim.11b.7",
+   "daf": "11b",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/nedarim_11b_kivsar_zivchei_shelamim.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_tahor_tamei_notar_piggul",
+    "type": "prop",
+    "label_he": "טהור וטמא, נותר ופיגול -- אסור",
+    "label_en": "the mishna: [one who says] 'pure' and 'impure', 'notar' and 'piggul' -- it is forbidden",
+    "locus": "Nedarim.10b.12",
+    "daf": "10b",
+    "sentenceId": 11,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "omer_tahor_vetamei_notar_upiggul",
+       "asur"
+      ]
+     }
+    },
+    "skel": [
+     33,
+     51
+    ]
+   },
+   {
+    "id": "prop:p_basar_shelamim",
+    "type": "prop",
+    "label_he": "הרי עלי כבשר זבחי שלמים לאחר זריקת דמים, מהו?",
+    "label_en": "(asked) one who says 'this is upon me like the meat of peace offerings after the sprinkling of the…",
+    "locus": "Nedarim.11b.7",
+    "daf": "11b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "omer_harei_alai_kivsar_zivchei_shelamim_leachar_zerikat_damim",
+       "asur"
+      ]
+     }
+    },
+    "skel": [
+     33,
+     68
+    ]
+   },
+   {
+    "id": "voice:matnitin_10b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "matnitin 10b",
+    "data": {
+     "kind": "mishnah"
+    }
+   },
+   {
+    "id": "voice:rami_bar_chama",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rami bar chama",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:matnitin_10b",
+    "target": "prop:p_tahor_tamei_notar_piggul",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rami_bar_chama",
+    "target": "prop:p_basar_shelamim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   }
+  ]
+ },
+ "kbVersion": "sha256-5f1b085a926d5c28"
+}

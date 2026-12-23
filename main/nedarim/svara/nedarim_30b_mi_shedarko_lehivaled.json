@@ -1,0 +1,220 @@
+{
+ "sugya": "nedarim_30b_mi_shedarko_lehivaled",
+ "tractate": "Nedarim",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Nedarim.30b.8",
+  "end": "Nedarim.30b.13"
+ },
+ "voices": [
+  {
+   "id": "chachamim",
+   "kind": "collective",
+   "note": "the Sages of the mishna, Nedarim 30b.8, cited again at 30b.13"
+  },
+  {
+   "id": "stam_30b",
+   "kind": "stam",
+   "note": "the anonymous Gemara: asks לאפוקי מאי and answers"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_chachamim",
+   "gloss_en": "the Sages: this one intended only whoever's way is to be born",
+   "content": {
+    "pred": "scope_limited_to",
+    "args": [
+     "kavanat_noder_min_hayeludim_vehanoladim",
+     "mi_shedarko_lehivaled"
+    ]
+   },
+   "locus": "Nedarim.30b.8",
+   "daf": "30b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_lo_dagim",
+   "gloss_en": "to exclude what? [the phrase 'whoever's way is to be born' comes] to exclude fish",
+   "content": {
+    "pred": "excludes",
+    "args": [
+     "mi_shedarko_lehivaled",
+     "dagim"
+    ]
+   },
+   "locus": "Nedarim.30b.13",
+   "daf": "30b",
+   "sentenceId": 12
+  },
+  {
+   "id": "p_lo_ofot",
+   "gloss_en": "[the phrase 'whoever's way is to be born' comes] to exclude birds",
+   "content": {
+    "pred": "excludes",
+    "args": [
+     "mi_shedarko_lehivaled",
+     "ofot"
+    ]
+   },
+   "locus": "Nedarim.30b.13",
+   "daf": "30b",
+   "sentenceId": 12
+  }
+ ],
+ "commits": [
+  {
+   "holder": "chachamim",
+   "prop": "p_chachamim",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nedarim.30b.8",
+   "daf": "30b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam_30b",
+   "prop": "p_lo_dagim",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nedarim.30b.13",
+   "daf": "30b",
+   "sentenceId": 12
+  },
+  {
+   "holder": "stam_30b",
+   "prop": "p_lo_ofot",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Nedarim.30b.13",
+   "daf": "30b",
+   "sentenceId": 12
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/nedarim_30b_mi_shedarko_lehivaled.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_chachamim",
+    "type": "prop",
+    "label_he": "לא נתכוין זה אלא ממי שדרכו להוולד",
+    "label_en": "the Sages: this one intended only whoever's way is to be born",
+    "locus": "Nedarim.30b.8",
+    "daf": "30b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "scope_limited_to",
+      "args": [
+       "kavanat_noder_min_hayeludim_vehanoladim",
+       "mi_shedarko_lehivaled"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_lo_dagim",
+    "type": "prop",
+    "label_he": "לאפוקי מאי -- לאפוקי דגים",
+    "label_en": "to exclude what? [the phrase 'whoever's way is to be born' comes] to exclude fish",
+    "locus": "Nedarim.30b.13",
+    "daf": "30b",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "excludes",
+      "args": [
+       "mi_shedarko_lehivaled",
+       "dagim"
+      ]
+     }
+    },
+    "skel": [
+     39,
+     48
+    ]
+   },
+   {
+    "id": "prop:p_lo_ofot",
+    "type": "prop",
+    "label_he": "לאפוקי... ועופות",
+    "label_en": "[the phrase 'whoever's way is to be born' comes] to exclude birds",
+    "locus": "Nedarim.30b.13",
+    "daf": "30b",
+    "sentenceId": 12,
+    "data": {
+     "content": {
+      "pred": "excludes",
+      "args": [
+       "mi_shedarko_lehivaled",
+       "ofot"
+      ]
+     }
+    }
+   },
+   {
+    "id": "voice:chachamim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "chachamim",
+    "data": {
+     "kind": "collective"
+    }
+   },
+   {
+    "id": "voice:stam_30b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 30b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:chachamim",
+    "target": "prop:p_chachamim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_30b",
+    "target": "prop:p_lo_dagim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_30b",
+    "target": "prop:p_lo_ofot",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-5f1b085a926d5c28"
+}
