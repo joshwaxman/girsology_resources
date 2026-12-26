@@ -1,0 +1,383 @@
+{
+ "sugya": "ketubot_61b_rashbag_hainu_tanna_kamma_batala",
+ "tractate": "Ketubot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Ketubot.59b.7",
+  "end": "Ketubot.61b.8"
+ },
+ "voices": [
+  {
+   "id": "r_eliezer",
+   "kind": "tanna",
+   "note": "the daf's תנא קמא here; see header"
+  },
+  {
+   "id": "rabban_shimon_ben_gamliel",
+   "kind": "tanna"
+  },
+  {
+   "id": "stam_61b",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_eliezer_zimah",
+   "gloss_en": "R' Eliezer: for idleness leads to licentiousness",
+   "content": {
+    "pred": "leads_to",
+    "args": [
+     "batala",
+     "zimah"
+    ]
+   },
+   "locus": "Ketubot.59b.7",
+   "daf": "59b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_rsbg_shiamum",
+   "gloss_en": "Rabban Shimon b. Gamliel: for idleness leads to dullness of mind",
+   "content": {
+    "pred": "leads_to",
+    "args": [
+     "batala",
+     "shiamum"
+    ]
+   },
+   "locus": "Ketubot.59b.7",
+   "daf": "59b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_rsbg_hainu_tk",
+   "gloss_en": "[Rabban Shimon b. Gamliel's view] is the first tanna's!",
+   "content": {
+    "pred": "collapse_of",
+    "args": [
+     "rabban_shimon_ben_gamliel",
+     "r_eliezer"
+    ]
+   },
+   "locus": "Ketubot.61b.8",
+   "daf": "61b",
+   "sentenceId": 7
+  },
+  {
+   "id": "p_nafka_mitalela",
+   "gloss_en": "there is [a difference] between them: one who amuses herself with guryata kitanyata and nadrashir",
+   "content": {
+    "pred": "nafka_mina",
+    "args": [
+     "m_batala",
+     "mitalela_begurayta_kitanyata_venadrashir"
+    ]
+   },
+   "locus": "Ketubot.61b.8",
+   "daf": "61b",
+   "sentenceId": 7
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_eliezer",
+   "prop": "p_eliezer_zimah",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.59b.7",
+   "daf": "59b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "rabban_shimon_ben_gamliel",
+   "prop": "p_rsbg_shiamum",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.59b.7",
+   "daf": "59b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "stam_61b",
+   "prop": "p_rsbg_hainu_tk",
+   "stance": "entertain",
+   "ctx": "hyp(h_rsbg_hainu_tk)",
+   "locus": "Ketubot.61b.8",
+   "daf": "61b",
+   "sentenceId": 7
+  },
+  {
+   "holder": "stam_61b",
+   "prop": "p_nafka_mitalela",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.61b.8",
+   "daf": "61b",
+   "sentenceId": 7
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "m_batala",
+   "topic": "batala",
+   "parties": [
+    "r_eliezer",
+    "rabban_shimon_ben_gamliel"
+   ]
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "h_rsbg_hainu_tk",
+   "assumes": "p_rsbg_hainu_tk",
+   "verdict": "reductio",
+   "opened_by": "stam_61b",
+   "discharge_locus": "Ketubot.61b.8",
+   "discharge_concludes": "p_nafka_mitalela",
+   "entails_identity": {
+    "frame": "m_batala",
+    "v1": "r_eliezer",
+    "v2": "rabban_shimon_ben_gamliel"
+   },
+   "quarantined": [
+    "p_rsbg_hainu_tk"
+   ],
+   "locus": "Ketubot.61b.8",
+   "daf": "61b",
+   "sentenceId": 7
+  }
+ ],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/ketubot_61b_rashbag_hainu_tanna_kamma_batala.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_eliezer_zimah",
+    "type": "prop",
+    "label_he": "שהבטלה מביאה לידי זימה",
+    "label_en": "R' Eliezer: for idleness leads to licentiousness",
+    "locus": "Ketubot.59b.7",
+    "daf": "59b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "leads_to",
+      "args": [
+       "batala",
+       "zimah"
+      ]
+     }
+    },
+    "skel": [
+     47,
+     66
+    ]
+   },
+   {
+    "id": "prop:p_rsbg_shiamum",
+    "type": "prop",
+    "label_he": "שהבטלה מביאה לידי שיעמום",
+    "label_en": "Rabban Shimon b. Gamliel: for idleness leads to dullness of mind",
+    "locus": "Ketubot.59b.7",
+    "daf": "59b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "leads_to",
+      "args": [
+       "batala",
+       "shiamum"
+      ]
+     }
+    },
+    "skel": [
+     124,
+     145
+    ]
+   },
+   {
+    "id": "prop:p_rsbg_hainu_tk",
+    "type": "prop",
+    "label_he": "היינו תנא קמא!",
+    "label_en": "[Rabban Shimon b. Gamliel's view] is the first tanna's!",
+    "locus": "Ketubot.61b.8",
+    "daf": "61b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "collapse_of",
+      "args": [
+       "rabban_shimon_ben_gamliel",
+       "r_eliezer"
+      ]
+     }
+    },
+    "skel": [
+     23,
+     34
+    ]
+   },
+   {
+    "id": "prop:p_nafka_mitalela",
+    "type": "prop",
+    "label_he": "איכא בינייהו דמיטללא בגורייתא קיטנייתא ונדרשיר",
+    "label_en": "there is [a difference] between them: one who amuses herself with guryata kitanyata and nadrashir",
+    "locus": "Ketubot.61b.8",
+    "daf": "61b",
+    "sentenceId": 7,
+    "data": {
+     "content": {
+      "pred": "nafka_mina",
+      "args": [
+       "m_batala",
+       "mitalela_begurayta_kitanyata_venadrashir"
+      ]
+     }
+    },
+    "skel": [
+     34,
+     75
+    ]
+   },
+   {
+    "id": "dispute:m_batala",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "batala",
+    "data": {
+     "topic": "batala"
+    }
+   },
+   {
+    "id": "hypothesis:h_rsbg_hainu_tk",
+    "type": "hypothesis",
+    "label_he": "סלקא דעתך",
+    "label_en": "suppose: [Rabban Shimon b. Gamliel's view] is the first tanna's!",
+    "locus": "Ketubot.61b.8",
+    "daf": "61b",
+    "sentenceId": 7,
+    "data": {
+     "verdict": "reductio",
+     "opened_by": "stam_61b",
+     "discharge_locus": "Ketubot.61b.8"
+    }
+   },
+   {
+    "id": "voice:r_eliezer",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r eliezer",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:rabban_shimon_ben_gamliel",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rabban shimon ben gamliel",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam_61b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 61b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:m_batala",
+    "target": "voice:r_eliezer",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:m_batala",
+    "target": "voice:rabban_shimon_ben_gamliel",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_rsbg_hainu_tk",
+    "target": "prop:p_rsbg_hainu_tk",
+    "type": "assumes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_rsbg_hainu_tk",
+    "target": "prop:p_nafka_mitalela",
+    "type": "discharge_concludes",
+    "regime": "structural"
+   },
+   {
+    "source": "hypothesis:h_rsbg_hainu_tk",
+    "target": "dispute:m_batala",
+    "type": "would_collapse",
+    "regime": "structural",
+    "v1": "r_eliezer",
+    "v2": "rabban_shimon_ben_gamliel"
+   },
+   {
+    "source": "voice:stam_61b",
+    "target": "hypothesis:h_rsbg_hainu_tk",
+    "type": "advances",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_eliezer",
+    "target": "prop:p_eliezer_zimah",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rabban_shimon_ben_gamliel",
+    "target": "prop:p_rsbg_shiamum",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_61b",
+    "target": "prop:p_rsbg_hainu_tk",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "entertain",
+    "ctx": "hyp(h_rsbg_hainu_tk)"
+   },
+   {
+    "source": "voice:stam_61b",
+    "target": "prop:p_nafka_mitalela",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-44a4b4675da8b404"
+}

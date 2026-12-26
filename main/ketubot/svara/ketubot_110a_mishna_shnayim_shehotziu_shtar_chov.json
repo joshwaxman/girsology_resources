@@ -1,0 +1,205 @@
+{
+ "sugya": "ketubot_110a_mishna_shnayim_shehotziu_shtar_chov",
+ "tractate": "Ketubot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Ketubot.110a.4",
+  "end": "Ketubot.110a.4"
+ },
+ "voices": [
+  {
+   "id": "admon",
+   "kind": "tanna"
+  },
+  {
+   "id": "chachamim",
+   "kind": "collective",
+   "note": "the Sages disputing Admon"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_admon_keitzad",
+   "gloss_en": "two who produced a promissory note against each other. Admon: [he says:] had I owed you, how do you borrow from me?!",
+   "content": {
+    "pred": "claims",
+    "args": [
+     "shnayim_shehotziu_shtar_chov_zeh_al_zeh",
+     "ilu_hayiti_chayav_keitzad_ata_loveh_mimeni"
+    ]
+   },
+   "locus": "Ketubot.110a.4",
+   "daf": "110a",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_ch_zeh_goveh",
+   "gloss_en": "the Sages: this one collects his promissory note, and this one collects his promissory note",
+   "content": {
+    "pred": "din",
+    "args": [
+     "shnayim_shehotziu_shtar_chov_zeh_al_zeh",
+     "zeh_goveh_vezeh_goveh"
+    ]
+   },
+   "locus": "Ketubot.110a.4",
+   "daf": "110a",
+   "sentenceId": 3
+  }
+ ],
+ "commits": [
+  {
+   "holder": "admon",
+   "prop": "p_admon_keitzad",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.110a.4",
+   "daf": "110a",
+   "sentenceId": 3
+  },
+  {
+   "holder": "chachamim",
+   "prop": "p_ch_zeh_goveh",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.110a.4",
+   "daf": "110a",
+   "sentenceId": 3
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "m_shnei_shtarot",
+   "topic": "din_shnayim_shehotziu_shtar_chov_zeh_al_zeh",
+   "parties": [
+    "admon",
+    "chachamim"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/ketubot_110a_mishna_shnayim_shehotziu_shtar_chov.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_admon_keitzad",
+    "type": "prop",
+    "label_he": "שנים שהוציאו שטר חוב זה על זה, אדמון אומר: אילו הייתי חייב לך — כיצד אתה לוה ממני",
+    "label_en": "two who produced a promissory note against each other. Admon: [he says:] had I owed you, how do you…",
+    "locus": "Ketubot.110a.4",
+    "daf": "110a",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "claims",
+      "args": [
+       "shnayim_shehotziu_shtar_chov_zeh_al_zeh",
+       "ilu_hayiti_chayav_keitzad_ata_loveh_mimeni"
+      ]
+     }
+    },
+    "skel": [
+     4,
+     65
+    ]
+   },
+   {
+    "id": "prop:p_ch_zeh_goveh",
+    "type": "prop",
+    "label_he": "וחכמים אומרים: זה גובה שטר חובו, וזה גובה שטר חובו",
+    "label_en": "the Sages: this one collects his promissory note, and this one collects his promissory note",
+    "locus": "Ketubot.110a.4",
+    "daf": "110a",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "shnayim_shehotziu_shtar_chov_zeh_al_zeh",
+       "zeh_goveh_vezeh_goveh"
+      ]
+     }
+    },
+    "skel": [
+     65,
+     104
+    ]
+   },
+   {
+    "id": "dispute:m_shnei_shtarot",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "din shnayim shehotziu shtar chov zeh al zeh",
+    "data": {
+     "topic": "din_shnayim_shehotziu_shtar_chov_zeh_al_zeh"
+    }
+   },
+   {
+    "id": "voice:admon",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "admon",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:chachamim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "chachamim",
+    "data": {
+     "kind": "collective"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:m_shnei_shtarot",
+    "target": "voice:admon",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:m_shnei_shtarot",
+    "target": "voice:chachamim",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:admon",
+    "target": "prop:p_admon_keitzad",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:chachamim",
+    "target": "prop:p_ch_zeh_goveh",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-44a4b4675da8b404"
+}

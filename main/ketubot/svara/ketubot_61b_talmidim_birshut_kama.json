@@ -1,0 +1,174 @@
+{
+ "sugya": "ketubot_61b_talmidim_birshut_kama",
+ "tractate": "Ketubot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Ketubot.61b.10",
+  "end": "Ketubot.61b.17"
+ },
+ "voices": [
+  {
+   "id": "r_eliezer",
+   "kind": "tanna"
+  },
+  {
+   "id": "stam_61b",
+   "kind": "stam"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_talmidim_shloshim",
+   "gloss_en": "R' Eliezer: the students go out for Torah study without permission for thirty days",
+   "content": {
+    "pred": "din_mishnah",
+    "args": [
+     "talmidim_yotzin_letalmud_torah_shelo_birshut",
+     "shloshim_yom"
+    ]
+   },
+   "locus": "Ketubot.61b.10",
+   "daf": "61b",
+   "sentenceId": 9
+  },
+  {
+   "id": "p_birshut_kama_dbaei",
+   "gloss_en": "with permission, how long? as long as he wants",
+   "content": {
+    "pred": "din",
+    "args": [
+     "talmidim_yotzin_letalmud_torah_birshut",
+     "kama_dbaei"
+    ]
+   },
+   "locus": "Ketubot.61b.17",
+   "daf": "61b",
+   "sentenceId": 16
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_eliezer",
+   "prop": "p_talmidim_shloshim",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.61b.10",
+   "daf": "61b",
+   "sentenceId": 9
+  },
+  {
+   "holder": "stam_61b",
+   "prop": "p_birshut_kama_dbaei",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.61b.17",
+   "daf": "61b",
+   "sentenceId": 16
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/ketubot_61b_talmidim_birshut_kama.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_talmidim_shloshim",
+    "type": "prop",
+    "label_he": "התלמידים יוצאין לתלמוד תורה שלא ברשות שלשים יום",
+    "label_en": "R' Eliezer: the students go out for Torah study without permission for thirty days",
+    "locus": "Ketubot.61b.10",
+    "daf": "61b",
+    "sentenceId": 9,
+    "data": {
+     "content": {
+      "pred": "din_mishnah",
+      "args": [
+       "talmidim_yotzin_letalmud_torah_shelo_birshut",
+       "shloshim_yom"
+      ]
+     }
+    },
+    "skel": [
+     0,
+     40
+    ]
+   },
+   {
+    "id": "prop:p_birshut_kama_dbaei",
+    "type": "prop",
+    "label_he": "ברשות כמה? כמה דבעי",
+    "label_en": "with permission, how long? as long as he wants",
+    "locus": "Ketubot.61b.17",
+    "daf": "61b",
+    "sentenceId": 16,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "talmidim_yotzin_letalmud_torah_birshut",
+       "kama_dbaei"
+      ]
+     }
+    },
+    "skel": [
+     23,
+     38
+    ]
+   },
+   {
+    "id": "voice:r_eliezer",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r eliezer",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:stam_61b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 61b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:r_eliezer",
+    "target": "prop:p_talmidim_shloshim",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:stam_61b",
+    "target": "prop:p_birshut_kama_dbaei",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-44a4b4675da8b404"
+}

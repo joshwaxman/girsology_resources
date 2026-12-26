@@ -1,0 +1,162 @@
+{
+ "sugya": "ketubot_52a_nishbet_umet_baalah",
+ "tractate": "Ketubot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Ketubot.52a.14",
+  "end": "Ketubot.52a.14"
+ },
+ "voices": [
+  {
+   "id": "baraita_hikir_bah",
+   "kind": "baraita",
+   "note": "תנו רבנן, 52a.14"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_hikir",
+   "gloss_en": "she was captured in her husband's lifetime and afterward he died: if her husband was aware of her, the heirs are obligated to redeem her",
+   "content": {
+    "pred": "din_baraita",
+    "args": [
+     "nishbet_bechayei_baalah_vamet_vehikir_bah",
+     "yorshim_chayavim_lifdotah"
+    ]
+   },
+   "locus": "Ketubot.52a.14",
+   "daf": "52a",
+   "sentenceId": 13
+  },
+  {
+   "id": "p_lo_hikir",
+   "gloss_en": "if her husband was not aware of her, the heirs are not obligated to redeem her",
+   "content": {
+    "pred": "din_baraita",
+    "args": [
+     "nishbet_bechayei_baalah_vamet_velo_hikir_bah",
+     "ein_yorshim_chayavim_lifdotah"
+    ]
+   },
+   "locus": "Ketubot.52a.14",
+   "daf": "52a",
+   "sentenceId": 13
+  }
+ ],
+ "commits": [
+  {
+   "holder": "baraita_hikir_bah",
+   "prop": "p_hikir",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.52a.14",
+   "daf": "52a",
+   "sentenceId": 13
+  },
+  {
+   "holder": "baraita_hikir_bah",
+   "prop": "p_lo_hikir",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.52a.14",
+   "daf": "52a",
+   "sentenceId": 13
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/ketubot_52a_nishbet_umet_baalah.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_hikir",
+    "type": "prop",
+    "label_he": "נשבית בחיי בעלה, ואחר כך מת בעלה. הכיר בה בעלה — יורשין חייבין לפדותה",
+    "label_en": "she was captured in her husband's lifetime and afterward he died: if her husband was aware of her,…",
+    "locus": "Ketubot.52a.14",
+    "daf": "52a",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "din_baraita",
+      "args": [
+       "nishbet_bechayei_baalah_vamet_vehikir_bah",
+       "yorshim_chayavim_lifdotah"
+      ]
+     }
+    },
+    "skel": [
+     25,
+     78
+    ]
+   },
+   {
+    "id": "prop:p_lo_hikir",
+    "type": "prop",
+    "label_he": "לא הכיר בה בעלה — אין יורשין חייבין לפדותה",
+    "label_en": "if her husband was not aware of her, the heirs are not obligated to redeem her",
+    "locus": "Ketubot.52a.14",
+    "daf": "52a",
+    "sentenceId": 13,
+    "data": {
+     "content": {
+      "pred": "din_baraita",
+      "args": [
+       "nishbet_bechayei_baalah_vamet_velo_hikir_bah",
+       "ein_yorshim_chayavim_lifdotah"
+      ]
+     }
+    },
+    "skel": [
+     78,
+     111
+    ]
+   },
+   {
+    "id": "voice:baraita_hikir_bah",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "baraita hikir bah",
+    "data": {
+     "kind": "baraita"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:baraita_hikir_bah",
+    "target": "prop:p_hikir",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:baraita_hikir_bah",
+    "target": "prop:p_lo_hikir",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-44a4b4675da8b404"
+}

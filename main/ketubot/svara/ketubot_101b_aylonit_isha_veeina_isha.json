@@ -1,0 +1,157 @@
+{
+ "sugya": "ketubot_101b_aylonit_isha_veeina_isha",
+ "tractate": "Ketubot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Ketubot.101b.4",
+  "end": "Ketubot.101b.4"
+ },
+ "voices": [
+  {
+   "id": "rav_huna",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_ailonit_status",
+   "gloss_en": "Rav Huna: an ailonit is a wife and is not a wife",
+   "content": {
+    "pred": "din",
+    "args": [
+     "aylonit",
+     "isha_veeina_isha"
+    ]
+   },
+   "locus": "Ketubot.101b.4",
+   "daf": "101b",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_huna_almana_gmura",
+   "gloss_en": "Rav Huna: a widow is entirely a wife",
+   "content": {
+    "pred": "din",
+    "args": [
+     "almana_lekohen_gadol",
+     "isha_gmura"
+    ]
+   },
+   "locus": "Ketubot.101b.4",
+   "daf": "101b",
+   "sentenceId": 3
+  }
+ ],
+ "commits": [
+  {
+   "holder": "rav_huna",
+   "prop": "p_ailonit_status",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.101b.4",
+   "daf": "101b",
+   "sentenceId": 3
+  },
+  {
+   "holder": "rav_huna",
+   "prop": "p_huna_almana_gmura",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.101b.4",
+   "daf": "101b",
+   "sentenceId": 3
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/ketubot_101b_aylonit_isha_veeina_isha.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_ailonit_status",
+    "type": "prop",
+    "label_he": "איילונית — אשה ואינה אשה",
+    "label_en": "Rav Huna: an ailonit is a wife and is not a wife",
+    "locus": "Ketubot.101b.4",
+    "daf": "101b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "aylonit",
+       "isha_veeina_isha"
+      ]
+     }
+    }
+   },
+   {
+    "id": "prop:p_huna_almana_gmura",
+    "type": "prop",
+    "label_he": "אלמנה — אשה גמורה",
+    "label_en": "Rav Huna: a widow is entirely a wife",
+    "locus": "Ketubot.101b.4",
+    "daf": "101b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "almana_lekohen_gadol",
+       "isha_gmura"
+      ]
+     }
+    },
+    "skel": [
+     40,
+     53
+    ]
+   },
+   {
+    "id": "voice:rav_huna",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav huna",
+    "data": {
+     "kind": "amora"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:rav_huna",
+    "target": "prop:p_ailonit_status",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:rav_huna",
+    "target": "prop:p_huna_almana_gmura",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-44a4b4675da8b404"
+}

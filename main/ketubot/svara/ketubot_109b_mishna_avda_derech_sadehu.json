@@ -1,0 +1,205 @@
+{
+ "sugya": "ketubot_109b_mishna_avda_derech_sadehu",
+ "tractate": "Ketubot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Ketubot.109b.7",
+  "end": "Ketubot.109b.7"
+ },
+ "voices": [
+  {
+   "id": "admon",
+   "kind": "tanna"
+  },
+  {
+   "id": "chachamim",
+   "kind": "collective",
+   "note": "the Sages disputing Admon"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_admon_bikatzara",
+   "gloss_en": "Admon: one who went overseas and the path to his field was lost -- let him go by the short way",
+   "content": {
+    "pred": "din",
+    "args": [
+     "halach_limdinat_hayam_veavda_derech_sadehu",
+     "yelech_lo_bikatzara"
+    ]
+   },
+   "locus": "Ketubot.109b.7",
+   "daf": "109b",
+   "sentenceId": 6
+  },
+  {
+   "id": "p_ch_yikneh",
+   "gloss_en": "the Sages: let him buy himself a path for a hundred maneh, or let him fly in the air",
+   "content": {
+    "pred": "din",
+    "args": [
+     "halach_limdinat_hayam_veavda_derech_sadehu",
+     "yikneh_lo_derech_o_yifrach_baavir"
+    ]
+   },
+   "locus": "Ketubot.109b.7",
+   "daf": "109b",
+   "sentenceId": 6
+  }
+ ],
+ "commits": [
+  {
+   "holder": "admon",
+   "prop": "p_admon_bikatzara",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.109b.7",
+   "daf": "109b",
+   "sentenceId": 6
+  },
+  {
+   "holder": "chachamim",
+   "prop": "p_ch_yikneh",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.109b.7",
+   "daf": "109b",
+   "sentenceId": 6
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "m_avda_derech_sadehu",
+   "topic": "din_halach_limdinat_hayam_veavda_derech_sadehu",
+   "parties": [
+    "admon",
+    "chachamim"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/ketubot_109b_mishna_avda_derech_sadehu.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_admon_bikatzara",
+    "type": "prop",
+    "label_he": "מי שהלך למדינת הים ואבדה דרך שדהו. אדמון אומר: ילך לו בקצרה",
+    "label_en": "Admon: one who went overseas and the path to his field was lost -- let him go by the short way",
+    "locus": "Ketubot.109b.7",
+    "daf": "109b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "halach_limdinat_hayam_veavda_derech_sadehu",
+       "yelech_lo_bikatzara"
+      ]
+     }
+    },
+    "skel": [
+     4,
+     50
+    ]
+   },
+   {
+    "id": "prop:p_ch_yikneh",
+    "type": "prop",
+    "label_he": "וחכמים אומרים: יקנה לו דרך במאה מנה, או יפרח באויר",
+    "label_en": "the Sages: let him buy himself a path for a hundred maneh, or let him fly in the air",
+    "locus": "Ketubot.109b.7",
+    "daf": "109b",
+    "sentenceId": 6,
+    "data": {
+     "content": {
+      "pred": "din",
+      "args": [
+       "halach_limdinat_hayam_veavda_derech_sadehu",
+       "yikneh_lo_derech_o_yifrach_baavir"
+      ]
+     }
+    },
+    "skel": [
+     50,
+     89
+    ]
+   },
+   {
+    "id": "dispute:m_avda_derech_sadehu",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "din halach limdinat hayam veavda derech sadehu",
+    "data": {
+     "topic": "din_halach_limdinat_hayam_veavda_derech_sadehu"
+    }
+   },
+   {
+    "id": "voice:admon",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "admon",
+    "data": {
+     "kind": "tanna"
+    }
+   },
+   {
+    "id": "voice:chachamim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "chachamim",
+    "data": {
+     "kind": "collective"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:m_avda_derech_sadehu",
+    "target": "voice:admon",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:m_avda_derech_sadehu",
+    "target": "voice:chachamim",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:admon",
+    "target": "prop:p_admon_bikatzara",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:chachamim",
+    "target": "prop:p_ch_yikneh",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-44a4b4675da8b404"
+}

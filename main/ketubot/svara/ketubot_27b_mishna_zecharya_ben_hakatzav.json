@@ -1,0 +1,203 @@
+{
+ "sugya": "ketubot_27b_mishna_zecharya_ben_hakatzav",
+ "tractate": "Ketubot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Ketubot.27b.17",
+  "end": "Ketubot.27b.17"
+ },
+ "voices": [
+  {
+   "id": "r_zecharya_ben_hakatzav",
+   "kind": "tanna"
+  },
+  {
+   "id": "chachamim",
+   "kind": "collective",
+   "note": "אמרו לו"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_lo_zaza",
+   "gloss_en": "by this abode! her hand did not move from my hand from the time the gentiles entered Jerusalem until they left",
+   "content": {
+    "pred": "narrative_speech",
+    "args": [
+     "r_zecharya_ben_hakatzav",
+     "lo_zaza_yadah_mitoch_yadi"
+    ]
+   },
+   "locus": "Ketubot.27b.17",
+   "daf": "27b",
+   "sentenceId": 16
+  },
+  {
+   "id": "p_ein_adam_meid",
+   "gloss_en": "a person does not testify about himself",
+   "content": {
+    "pred": "principle",
+    "args": [
+     "ein_adam_meid_al_atzmo"
+    ]
+   },
+   "locus": "Ketubot.27b.17",
+   "daf": "27b",
+   "sentenceId": 16
+  }
+ ],
+ "commits": [
+  {
+   "holder": "r_zecharya_ben_hakatzav",
+   "prop": "p_lo_zaza",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.27b.17",
+   "daf": "27b",
+   "sentenceId": 16
+  },
+  {
+   "holder": "chachamim",
+   "prop": "p_ein_adam_meid",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.27b.17",
+   "daf": "27b",
+   "sentenceId": 16
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [
+  {
+   "id": "m_edut_r_zecharya",
+   "topic": "edut_adam_al_ishto_shenishbet",
+   "parties": [
+    "r_zecharya_ben_hakatzav",
+    "chachamim"
+   ]
+  }
+ ],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/ketubot_27b_mishna_zecharya_ben_hakatzav.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_lo_zaza",
+    "type": "prop",
+    "label_he": "המעון הזה! לא זזה ידה מתוך ידי משעה שנכנסו גוים לירושלים ועד שיצאו",
+    "label_en": "by this abode! her hand did not move from my hand from the time the gentiles entered Jerusalem unti…",
+    "locus": "Ketubot.27b.17",
+    "daf": "27b",
+    "sentenceId": 16,
+    "data": {
+     "content": {
+      "pred": "narrative_speech",
+      "args": [
+       "r_zecharya_ben_hakatzav",
+       "lo_zaza_yadah_mitoch_yadi"
+      ]
+     }
+    },
+    "skel": [
+     21,
+     74
+    ]
+   },
+   {
+    "id": "prop:p_ein_adam_meid",
+    "type": "prop",
+    "label_he": "אין אדם מעיד על עצמו",
+    "label_en": "a person does not testify about himself",
+    "locus": "Ketubot.27b.17",
+    "daf": "27b",
+    "sentenceId": 16,
+    "data": {
+     "content": {
+      "pred": "principle",
+      "args": [
+       "ein_adam_meid_al_atzmo"
+      ]
+     }
+    },
+    "skel": [
+     80,
+     96
+    ]
+   },
+   {
+    "id": "dispute:m_edut_r_zecharya",
+    "type": "dispute",
+    "label_he": "מחלוקת",
+    "label_en": "edut adam al ishto shenishbet",
+    "data": {
+     "topic": "edut_adam_al_ishto_shenishbet"
+    }
+   },
+   {
+    "id": "voice:chachamim",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "chachamim",
+    "data": {
+     "kind": "collective"
+    }
+   },
+   {
+    "id": "voice:r_zecharya_ben_hakatzav",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "r zecharya ben hakatzav",
+    "data": {
+     "kind": "tanna"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "dispute:m_edut_r_zecharya",
+    "target": "voice:r_zecharya_ben_hakatzav",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "dispute:m_edut_r_zecharya",
+    "target": "voice:chachamim",
+    "type": "party",
+    "regime": "structural"
+   },
+   {
+    "source": "voice:r_zecharya_ben_hakatzav",
+    "target": "prop:p_lo_zaza",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   },
+   {
+    "source": "voice:chachamim",
+    "target": "prop:p_ein_adam_meid",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-44a4b4675da8b404"
+}

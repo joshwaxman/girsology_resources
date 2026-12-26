@@ -1,0 +1,160 @@
+{
+ "sugya": "ketubot_17b_kisanei_armalta",
+ "tractate": "Ketubot",
+ "assurance": {
+  "authoredBy": "llm",
+  "humanReviewed": false,
+  "querySuite": false
+ },
+ "range": {
+  "start": "Ketubot.17b.4",
+  "end": "Ketubot.17b.4"
+ },
+ "voices": [
+  {
+   "id": "stam_17b",
+   "kind": "stam"
+  },
+  {
+   "id": "rav_yosef",
+   "kind": "amora"
+  }
+ ],
+ "props": [
+  {
+   "id": "p_q_armalta",
+   "gloss_en": "a widow, what [is done for her]?",
+   "content": null,
+   "locus": "Ketubot.17b.4",
+   "daf": "17b",
+   "sentenceId": 3
+  },
+  {
+   "id": "p_ein_kisanei",
+   "gloss_en": "Rav Yosef taught: a widow has no kisanei [roasted grain]",
+   "content": {
+    "pred": "ein_lo",
+    "args": [
+     "almana",
+     "kisanei"
+    ]
+   },
+   "locus": "Ketubot.17b.4",
+   "daf": "17b",
+   "sentenceId": 3
+  }
+ ],
+ "commits": [
+  {
+   "holder": "stam_17b",
+   "prop": "p_q_armalta",
+   "stance": "query",
+   "ctx": "actual",
+   "locus": "Ketubot.17b.4",
+   "daf": "17b",
+   "sentenceId": 3
+  },
+  {
+   "holder": "rav_yosef",
+   "prop": "p_ein_kisanei",
+   "stance": "assert",
+   "ctx": "actual",
+   "locus": "Ketubot.17b.4",
+   "daf": "17b",
+   "sentenceId": 3
+  }
+ ],
+ "schemas": [],
+ "questions": [],
+ "attributions": [],
+ "supports": [],
+ "frames": [],
+ "disputes": [],
+ "hypotheses": [],
+ "challenges": [],
+ "objections": [],
+ "rulings": [],
+ "queries": [],
+ "kb": "svara/ketubot_17b_kisanei_armalta.pl",
+ "graph": {
+  "version": 1,
+  "semantics": {
+   "attack": "unanswered => the target falls; `live` reports whether the move currently defeats, per the solver",
+   "evidence": "records only; NO state of an evidence edge ever changes any verdict (lint-enforced theorem, report 014) -- do not render as the mirror of attack",
+   "structural": "composition; no dialectical force"
+  },
+  "nodes": [
+   {
+    "id": "prop:p_q_armalta",
+    "type": "prop",
+    "label_he": "ארמלתא מאי?",
+    "label_en": "a widow, what [is done for her]?",
+    "locus": "Ketubot.17b.4",
+    "daf": "17b",
+    "sentenceId": 3,
+    "data": {},
+    "skel": [
+     0,
+     9
+    ]
+   },
+   {
+    "id": "prop:p_ein_kisanei",
+    "type": "prop",
+    "label_he": "ארמלתא לית לה כיסני",
+    "label_en": "Rav Yosef taught: a widow has no kisanei [roasted grain]",
+    "locus": "Ketubot.17b.4",
+    "daf": "17b",
+    "sentenceId": 3,
+    "data": {
+     "content": {
+      "pred": "ein_lo",
+      "args": [
+       "almana",
+       "kisanei"
+      ]
+     }
+    },
+    "skel": [
+     19,
+     35
+    ]
+   },
+   {
+    "id": "voice:rav_yosef",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "rav yosef",
+    "data": {
+     "kind": "amora"
+    }
+   },
+   {
+    "id": "voice:stam_17b",
+    "type": "voice",
+    "label_he": null,
+    "label_en": "stam 17b",
+    "data": {
+     "kind": "stam"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "source": "voice:stam_17b",
+    "target": "prop:p_q_armalta",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "query"
+   },
+   {
+    "source": "voice:rav_yosef",
+    "target": "prop:p_ein_kisanei",
+    "type": "commit",
+    "regime": "structural",
+    "stance": "assert"
+   }
+  ]
+ },
+ "kbVersion": "sha256-44a4b4675da8b404"
+}
